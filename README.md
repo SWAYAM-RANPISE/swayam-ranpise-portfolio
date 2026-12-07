@@ -1,43 +1,46 @@
-{
-  "version": 1,
-  "generated": "2026-12-07",
-  "source": "Notion export; page content embedded locally",
-  "total": 42,
-  "counts": {
-    "documentary": 21,
-    "editorial": 10,
-    "brand": 7,
-    "feature-film": 2,
-    "short-film": 2
-  },
-  "chunks": [
-    {
-      "path": "data/manuscripts-01.json",
-      "sha": "5cc370f3453f995f4e037507de3892bb1a3b1e69"
-    },
-    {
-      "path": "data/manuscripts-02.json",
-      "sha": "891c9b23dfd6d1d234893b6c8fa3fffea0edb84d"
-    },
-    {
-      "path": "data/manuscripts-03.json",
-      "sha": "7e97e8d92341356a39320b8312e5c2620f16c9b3"
-    },
-    {
-      "path": "data/manuscripts-04.json",
-      "sha": "25e7ca2be8d488d1d4ff1e016e702ab61250ed26"
-    },
-    {
-      "path": "data/manuscripts-05.json",
-      "sha": "fd11b77a320db3020859ac64bd86d70986bdcc2a"
-    },
-    {
-      "path": "data/manuscripts-06.json",
-      "sha": "2f8b3494334d76a0cd9827dc66b4beeb0fa5dd9f"
-    },
-    {
-      "path": "data/manuscripts-07.json",
-      "sha": "17deb9dcafc9d15c0a9d2dbed49fa58ec4fa7c11"
-    }
-  ]
-}
+# The Archive — Swayam Ranpise
+
+A cinematic archive of ideas, stories, investigations and imagination.
+
+## Experience
+
+The site opens with an original cinematic title sequence, then reveals the archive homepage and five independent department rooms:
+
+- **The Documentary Room** — 21 scripts: International English, Indian Hinglish and Indian Marathi.
+- **The Editorial Room** — 10 articles: International English and Indian Marathi.
+- **The Brand Studio** — 7 independent speculative campaign concepts: international and Indian brands.
+- **The Feature Film Vault** — 2 feature-film development projects.
+- **The Short Film Room** — 2 short-film projects.
+
+The archive retains the line **“Not a portfolio. A world of work.”** and the **“Choose your entrance”** navigation.
+
+## Local manuscript architecture
+
+All 42 manuscript bodies are stored in the repository under `data/`. The browser loads a small manifest and seven JSON content batches. Manuscript reading is entirely on-site; Notion is the editorial source of record, not a runtime dependency.
+
+- `data/manifest.json` — archive counts and content batch paths
+- `data/manuscripts-01.json` … `data/manuscripts-07.json` — complete manuscript records
+- `js/archive.js` — internal department routing and manuscript reader
+
+Each manuscript record retains its source page ID and source URL as provenance metadata. Manuscripts are exported without editorial rewriting.
+
+## Run locally
+
+Open `index.html` in a browser or run:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Design and sound
+
+The visual language is an original, dark, operatic cinematic treatment influenced by noir and large-scale thriller title design. It does not use Batman logos, film footage, or the copyrighted score from Christopher Nolan's trilogy. The opening is silent by default; an original ambient score can be enabled by the visitor.
+
+## Representation
+
+- Advertising concepts are independent speculative studies, not commissioned, endorsed or official brand campaigns.
+- Feature-film entries are development dossiers, not completed shooting screenplays.
+- Short-film entries are concepts and treatments.
+- Manuscripts are rendered from local repository files; Notion is retained as provenance only.
