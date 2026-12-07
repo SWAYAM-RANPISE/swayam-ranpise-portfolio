@@ -405,3 +405,23 @@ body{background:var(--bat-ink);color:var(--bat-paper)}
  .reader-title-scene:after{inset:18px 4vw}
 }
 @media(prefers-reduced-motion:reduce){.batman-beam,.batman-crest{animation:none}}
+
+
+/* Keep the Brand Studio's colourful campaign tiles, but carry the same dark tactical shell */
+.brand-department{background:radial-gradient(ellipse at 50% 0%,#1b2730 0%,#080c10 48%,#020406 100%);color:#e8e5dc}
+.brand-department .subpage-nav{background:#030609f5;color:#aeb7bd;border-color:#4b5861}
+.brand-department .subpage-nav button{color:#e1e2de}
+.brand-hero{color:#e8e5dc}
+.brand-hero .micro-label{color:#c4a15c}
+.brand-hero h1{color:#f0eee8;font-family:var(--display);font-weight:600;letter-spacing:.01em;text-transform:uppercase}
+.brand-hero h1 em{color:#c4a15c}
+.brand-hero>p{color:#aeb7be}
+.brand-tools{border-color:#4b5861}
+.brand-tools label span,.brand-collection-count,.brand-market-heading>span{color:#a0aab1}
+.brand-tools input{background:#080d12;border-color:#52606a;color:#f0eee8}
+.brand-tools input:focus{border-color:#c4a15c}
+.brand-market-heading h2{color:#f0eee8;font-family:var(--display);font-weight:600;text-transform:uppercase}
+.brand-disclaimer{color:#98a2a9}
+.brand-department .dept-footer{background:#030609;border-color:#4b5861;color:#929da5}
+.brand-department .dept-footer button{color:#e1e2de}
+.brand-department .dept-footer span{color:#929da5}
