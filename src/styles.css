@@ -425,3 +425,8 @@ body{background:var(--bat-ink);color:var(--bat-paper)}
 .brand-department .dept-footer{background:#030609;border-color:#4b5861;color:#929da5}
 .brand-department .dept-footer button{color:#e1e2de}
 .brand-department .dept-footer span{color:#929da5}
+
+
+/* Slightly increase the visual separation between S and W in the first-name wordmark */
+.name-sw{margin-right:.085em!important}
+@media(max-width:760px){.name-sw{margin-right:.07em!important}}
