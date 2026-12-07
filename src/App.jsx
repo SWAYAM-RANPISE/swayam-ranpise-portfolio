@@ -20,7 +20,7 @@ function Intro(){return <section className="opening" aria-label="Cinematic intro
 <div className="opening-rule"><span/></div>
 <p className="opening-role">INDEPENDENT WRITER <i>·</i> COMMERCIAL SCRIPTWRITER <i>·</i> EDITORIAL WRITER</p>
 <p className="opening-disciplines">DOCUMENTARY <b>—</b> EDITORIAL <b>—</b> ADVERTISING <b>—</b> SCREENWRITING</p></div>
-<div className="opening-bottom"><span>DISCIPLINE · INTELLIGENCE · PURPOSE</span><a href="#manifesto">SCROLL TO DESCEND <span className="scroll-chevron">↓</span></a><span>BATMAN / VISUAL INFLUENCE</span></div><div className="opening-edge">SR — ARCHIVE / 001</div>
+<div className="opening-bottom"><span>DISCIPLINE · INTELLIGENCE · PURPOSE</span><a href="#manifesto">SCROLL TO DESCEND <span className="scroll-chevron">↓</span></a></div><div className="opening-edge">SR — ARCHIVE / 001</div>
 </section>}
 function Manifesto(){return <section className="manifesto-section" id="manifesto"><div className="section-index">01 <span>/ THE POSITION</span></div>
 <div className="manifesto-layout"><div className="manifesto-stamp"><span className="manifesto-stamp-mark">SR</span><small>THE ARCHIVE</small><i>01 / 05</i></div><div><p className="manifesto-kicker">DISCIPLINE. INTELLIGENCE. PURPOSE.</p>
