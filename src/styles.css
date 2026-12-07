@@ -235,7 +235,7 @@ body{background:#050608;color:var(--batman-text)}
 
 
 /* Social profile directory — part of the closing contact scene */
-.contact-socials{width:100%;margin-top:10px;padding-top:17px;border-top:1px solid #46515c}
+.contact-socials{width:100%;margin-top:10px;padding-top:17px;border-top:0}
 .contact-socials-label{font:8px var(--mono);letter-spacing:.18em;color:#c39a50;margin-bottom:12px}
 .contact-socials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .contact-socials-grid a{min-width:0;display:flex;flex-direction:column;gap:7px;padding:11px 12px;border:1px solid #394650;background:linear-gradient(135deg,#182129,#0a0e12);text-decoration:none;color:#e2e2dc;font:8px var(--mono);letter-spacing:.13em;transition:transform .25s,border-color .25s,background .25s}
@@ -427,6 +427,6 @@ body{background:var(--bat-ink);color:var(--bat-paper)}
 .brand-department .dept-footer span{color:#929da5}
 
 
-/* Slightly increase the visual separation between S and W in the first-name wordmark */
-.name-sw{margin-right:.085em!important}
-@media(max-width:760px){.name-sw{margin-right:.07em!important}}
+/* Increase the visual separation between S and W in the first-name wordmark */
+.name-sw{margin-right:.11em!important}
+@media(max-width:760px){.name-sw{margin-right:.09em!important}}
