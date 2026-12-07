@@ -137,3 +137,89 @@
 .bat-guide-note{text-align:center;margin:0 0 10px;color:#7f8b97;font:6px var(--mono);letter-spacing:.13em}
 @keyframes bat-panel-in{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
 @media(max-width:600px){.bat-guide{right:13px;bottom:13px}.bat-guide-launch{min-height:58px;padding-right:12px}.bat-guide-avatar{width:43px;height:43px}.bat-guide-panel{height:min(520px,calc(100svh - 100px));bottom:69px}}
+
+
+/* GOTHAM REDESIGN — global cinematic system */
+:root{--gotham-ink:#050608;--gotham-panel:#0b0e12;--gotham-steel:#202a33;--gotham-line:#46515c;--gotham-amber:#c39a50;--gotham-blood:#8f382d;--gotham-text:#e8e6df}
+body{background:#050608;color:var(--gotham-text)}
+::selection{background:#b28a48;color:#08090b}
+.site-shell,.department-page,.reader-page{background-color:#050608}
+.film-grain{opacity:.11;mix-blend-mode:screen}
+.opening{background:#020304}
+.opening-sky{background:radial-gradient(ellipse at 50% 58%,#29333b 0%,#11171d 27%,#07090d 58%,#010203 82%)}
+.opening-vignette{background:linear-gradient(90deg,#020304ed,transparent 23%,transparent 77%,#020304ed),linear-gradient(0deg,#020304,transparent 34%,#010203b5)}
+.cityline{height:42%;opacity:.78;filter:contrast(1.2)}
+.cityline-back{opacity:.35;filter:blur(3px) contrast(1.15)}
+.rain{opacity:.2;background-image:repeating-linear-gradient(103deg,transparent 0 62px,#aab9c7 63px,transparent 64px,transparent 125px);animation-duration:1.15s}
+.rain-two{opacity:.09;animation-duration:1.8s}
+.rain-three{opacity:.055;animation-duration:2.6s}
+.opening-crosshair{border-color:#c39a5012}
+.opening-crosshair:before,.opening-crosshair:after{background:#c39a5010}
+.opening-overline,.micro-label,.section-index{color:#c39a50}
+.name-first{color:#f0eee8;text-shadow:0 5px 45px #c6d4df22}
+.name-last{color:#9d4133;text-shadow:0 5px 45px #8e382d33}
+.opening-rule span{background:linear-gradient(90deg,transparent,#c39a50,transparent)}
+.opening-role i,.opening-disciplines b,.scroll-chevron,.manifesto-bottom b,.entrance-open b{color:#c39a50}
+.manifesto-section{background:linear-gradient(110deg,#0d1115,#080a0d 54%,#111820);border-color:#303a42}
+.manifesto-section:before{background:linear-gradient(120deg,transparent 25%,#c39a5010 50%,transparent 72%)}
+.manifesto-stamp{border-color:#9b7b465c;box-shadow:0 0 55px #b68b3c12,inset 0 0 35px #b68b3c0c}
+.manifesto-layout h2 em{color:#c39a50}
+.entrances-section{background:radial-gradient(ellipse at 50% 0%,#26313a 0%,#0b1015 43%,#030405 85%)}
+.entrances-section:before{background:linear-gradient(90deg,transparent 49.95%,#c39a5010 50%,transparent 50.05%),linear-gradient(#b7c4cf0a 1px,transparent 1px)}
+.entrance-card{background:linear-gradient(145deg,#29343d 0%,#10161c 50%,#07090c 100%);border-color:#64717b55;box-shadow:inset 0 1px #ffffff0b}
+.entrance-card:hover{border-color:#c39a50;box-shadow:0 24px 70px #000c,0 0 24px #c39a5010}
+.entrance-card:before{background:linear-gradient(125deg,transparent 25%,#c39a5014 48%,transparent 68%)}
+.entrance-editorial{background:linear-gradient(145deg,#343b40,#111519 72%)}
+.entrance-brand{background:linear-gradient(145deg,#52302b,#171216 72%)}
+.entrance-feature{background:linear-gradient(145deg,#303b46,#090c10 72%)}
+.entrance-short{background:linear-gradient(145deg,#384044,#101418 72%)}
+.entrance-open{border-color:#8a775b66}
+.entrances-footer,.home-footer{border-color:#3b444b}
+.department-page{background:radial-gradient(ellipse at 50% 5%,#202b34 0%,#090c10 48%,#040506 100%)}
+.dept-atmosphere{background:radial-gradient(ellipse at 50% 10%,#4b59662e,transparent 68%),linear-gradient(180deg,#10182040,transparent)}
+.subpage-nav,.reader-nav{background:#050709f2;border-color:#4b535b;backdrop-filter:blur(16px)}
+.subpage-nav i{color:#c39a50}
+.dept-hero{background:linear-gradient(180deg,#11182045,transparent 70%);border-color:#515b64}
+.dept-hero h1,.reader-title-scene h1{ text-shadow:0 18px 55px #000c}
+.dept-intro,.entrances-aside{color:#aab2b8}
+.collection-list{position:relative}
+.language-heading{border-color:#5b6268}
+.work-list{border-color:#303a43}
+.work-row{border-color:#303a43}
+.work-row:hover{background:linear-gradient(90deg,#c39a5010,transparent);padding-left:16px}
+.work-arrow{color:#c39a50}
+.reader-page{background:radial-gradient(ellipse at 50% 0%,#25323b 0%,#0a0e12 43%,#030405 85%)}
+.reader-title-scene{background:linear-gradient(180deg,#1b252d55,transparent);border-color:#4a555e}
+.reader-title-scene:before{background:linear-gradient(115deg,transparent 20%,#c39a5010 50%,transparent 80%)}
+.reader-title-watermark{color:#d5e0e808}
+.reader-body h2{border-color:#4b555d}
+.reader-body blockquote{border-color:#c39a50;background:linear-gradient(90deg,#c39a5012,transparent)}
+.reader-body a{color:#d5ad66}
+.reader-body .manuscript-callout{border-color:#806b46;background:linear-gradient(120deg,#1d2327,#0d1115)}
+.reader-pagination{border-color:#515b63}
+.reader-pagination button+button{border-color:#515b63}
+.reader-pagination button span{color:#c39a50}
+.reader-footer,.dept-footer{border-color:#4b555d}
+.contact-cta{background:radial-gradient(ellipse at 18% 55%,#293640 0%,#0b1015 43%,#030405 85%);border-color:#4b555d}
+.contact-cta:before{background:linear-gradient(115deg,transparent 18%,#c39a5010 48%,transparent 72%)}
+.contact-cta-heading h2 em{color:#c39a50}
+.contact-cta-details>a:hover{color:#d9b56e;border-color:#c39a50}
+.contact-cta-details>a span{color:#c39a50}
+/* A more dimensional, tactical archive guide */
+.bat-guide-launch{background:linear-gradient(145deg,#29343d,#070a0e 72%);border-color:#92784b;box-shadow:0 14px 44px #000d,0 0 20px #c39a5010}
+.bat-guide-launch:hover{border-color:#e0bb70;box-shadow:0 18px 55px #000e,0 0 28px #c39a5025}
+.bat-guide-avatar{width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 50% 22%,#64717a 0%,#273039 35%,#07090c 75%);border:1px solid #c39a50;box-shadow:inset 0 0 16px #000c,0 0 18px #c39a5015}
+.bat-guide-avatar svg{width:53px;height:56px;transform:scale(1.08);filter:drop-shadow(0 3px 5px #000)}
+.bat-guide-pulse{background:#d4ae61;box-shadow:0 0 12px #d4ae61}
+.bat-guide-panel{background:linear-gradient(155deg,#18222b,#06090d 78%);border-color:#8d784f;box-shadow:0 28px 90px #000e,0 0 35px #c39a5010}
+.bat-guide-panel>header{background:linear-gradient(110deg,#1b252d,#0c1116);border-color:#59616a}
+.bat-guide-mini{color:#d4ae61}
+.bat-message{border-color:#4a5660;background:linear-gradient(135deg,#18222a,#0c1116)}
+.bat-message.you{background:#26333c;border-color:#77818a}
+.bat-actions button,.bat-quick button{border-color:#8c7449;background:#202a31;color:#e6c983}
+.bat-actions button:hover,.bat-quick button:hover{background:#35414a;border-color:#d0aa5c}
+.bat-guide-form{border-color:#65717b;background:#070a0d}
+.bat-guide-form button{background:linear-gradient(145deg,#d0aa5c,#8f692b);color:#08090a}
+.bat-guide-note{color:#9aa3a9}
+@media(max-width:760px){.opening-sky{background:radial-gradient(ellipse at 50% 50%,#26323b 0%,#0b1015 50%,#020304 90%)}.entrance-card{background:linear-gradient(145deg,#26323b,#0a0e12)}}
+@media(hover:none),(pointer:coarse){body,button,a,input{cursor:auto}}
