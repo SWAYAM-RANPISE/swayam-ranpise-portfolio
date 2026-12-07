@@ -54,7 +54,17 @@ function ContactCTA(){return <section className="contact-cta" id="contact">
 <div className="contact-cta-heading"><p className="micro-label">THE NEXT STORY STARTS HERE</p><h2>Have an idea?<br/><em>Let's build its world.</em></h2></div>
 <div className="contact-cta-details"><p>For documentary commissions, advertising projects, editorial assignments, screenwriting and creative collaborations.</p>
 <a href="mailto:swayamranpise.in31@gmail.com">SWAYAMRANPISE.IN31@GMAIL.COM <span>↗</span></a>
-<a href="https://www.linkedin.com/in/ranpise-swayam-31872b219/" target="_blank" rel="noreferrer">LINKEDIN PROFILE <span>↗</span></a>
+<a href="https://www.linkedin.com/in/ranpise-swayam-31872b219/" target="_blank" rel="noopener noreferrer">LINKEDIN PROFILE <span>↗</span></a>
+<div className="contact-socials" aria-label="Social profiles">
+<div className="contact-socials-label">ELSEWHERE ON THE INTERNET</div>
+<div className="contact-socials-grid">
+<a href="https://www.instagram.com/swayam_ranpise_/?hl=en" target="_blank" rel="noopener noreferrer">INSTAGRAM <span>@SWAYAM_RANPISE_ ↗</span></a>
+<a href="https://x.com/SWAYAMRANPISE31" target="_blank" rel="noopener noreferrer">X <span>@SWAYAMRANPISE31 ↗</span></a>
+<a href="https://www.reddit.com/user/SXVIII/" target="_blank" rel="noopener noreferrer">REDDIT <span>u/SXVIII ↗</span></a>
+<a href="https://substack.com/@swayamwrites" target="_blank" rel="noopener noreferrer">SUBSTACK <span>@SWAYAMWRITES ↗</span></a>
+<a href="https://www.wattpad.com/user/RanpiseSwayam" target="_blank" rel="noopener noreferrer">WATTPAD <span>RANPISESWAYAM ↗</span></a>
+</div>
+</div>
 <p className="contact-cta-signoff">SWAYAM RANPISE / INDEPENDENT WRITER</p></div>
 </div></section>}
 function BrandDepartment({department,items,onBack,onRead}){const [filter,setFilter]=useState("");const palettes=["gold","brick","forest","slate","ochre","teal","wine"];const markets=[{label:"International Brands",key:"International brand",note:"GLOBAL CAMPAIGN CONCEPTS"},{label:"Indian Brands",key:"Indian brand",note:"INDIAN CAMPAIGN CONCEPTS"}];
