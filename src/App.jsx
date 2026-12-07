@@ -30,6 +30,14 @@ function Manifesto(){return <section className="manifesto-section" id="manifesto
 function EntranceGrid({onOpen}){return <section className="entrances-section" id="entrances"><div className="entrances-heading"><div><div className="section-index">02 <span>/ THE ARCHIVE DIRECTORY</span></div><p className="micro-label">FIVE DOORS. FIVE DISTINCT WORLDS.</p><h2>Choose your <em>entrance.</em></h2></div><p className="entrances-aside">Enter a room. Explore the work.<br/>Read at your own pace.</p></div>
 <div className="entrance-grid">{DEPARTMENTS.map((d,i)=><button className={"entrance-card entrance-"+d.key} key={d.key} onClick={()=>onOpen(d.key)}><span className="entrance-index">{d.navLabel}</span><span className="entrance-glyph" aria-hidden="true">{["◈","▤","✳","▰","◌"][i]}</span><span className="entrance-content"><span className="entrance-descriptor">{d.navLabel}</span><strong>{d.name}</strong><p>{d.descriptor}</p><span className="entrance-open">{d.enterLabel} <b>↘</b></span></span></button>)}</div>
 <div className="entrances-footer"><span>ALL WORKS ARE PRESENTED IN THEIR ORIGINAL LANGUAGE</span><span>THE ARCHIVE / SR</span></div></section>}
+function ContactCTA(){return <section className="contact-cta" id="contact">
+<div className="contact-cta-inner">
+<div className="contact-cta-heading"><p className="micro-label">THE NEXT STORY STARTS HERE</p><h2>Have an idea?<br/><em>Let's build its world.</em></h2></div>
+<div className="contact-cta-details"><p>For documentary commissions, advertising projects, editorial assignments, screenwriting and creative collaborations.</p>
+<a href="mailto:swayamranpise.in31@gmail.com">SWAYAMRANPISE.IN31@GMAIL.COM <span>↗</span></a>
+<a href="https://www.linkedin.com/in/ranpise-swayam-31872b219/" target="_blank" rel="noreferrer">LINKEDIN PROFILE <span>↗</span></a>
+<p className="contact-cta-signoff">SWAYAM RANPISE / INDEPENDENT WRITER</p></div>
+</div></section>}
 function Department({department,items,onBack,onRead}){const [filter,setFilter]=useState("");const groups=department.groups.map(([label,section])=>({label,section,works:items.filter(x=>x.kind===department.kind&&(x.section===section||x.market===section))}));
 return <main className={"department-page dept-"+department.key}><div className="dept-atmosphere"/><header className="subpage-nav"><button onClick={onBack}>← THE ARCHIVE</button><span>SWAYAM RANPISE <i>/</i> {department.short.toUpperCase()}</span><span>GOTHAM CITY / ARCHIVE</span></header>
 <section className="dept-hero"><div className="dept-hero-meta"><span>{department.short.toUpperCase()} / COLLECTION</span><span>{items.length.toString().padStart(2,"0")} WORKS IN THE ARCHIVE</span></div><p className="micro-label">ENTERING THE ROOM</p><h1>{department.name}</h1><p className="dept-intro">{department.intro}</p><div className="dept-hero-bottom"><span>{department.descriptor}</span><span>SCROLL TO EXPLORE ↓</span></div></section>
@@ -51,4 +59,4 @@ if(loading)return <div className="loading-screen"><div className="loading-mark">
 if(error)return <div className="loading-screen"><div className="loading-mark">SR<span>.</span></div><p>{error}</p><button onClick={()=>location.reload()}>RETRY</button></div>;
 if(selected)return <Reader work={selected} allItems={items} onBack={()=>open(DEPARTMENTS.find(d=>d.kind===selected.kind)?.key||"")} onNavigate={id=>open("read/"+id)}/>;
 if(department)return <Department department={department} items={deptItems} onBack={()=>open("")} onRead={id=>open("read/"+id)}/>;
-return <div className="site-shell"><div className="film-grain" aria-hidden="true"/><Intro/><Manifesto/><EntranceGrid onOpen={open}/><footer className="home-footer"><span>SWAYAM RANPISE © 2026</span><span>AN INDEPENDENT CREATIVE ARCHIVE</span><a href="#entrances">BACK TO THE ENTRANCES ↑</a></footer></div>}
+return <div className="site-shell"><div className="film-grain" aria-hidden="true"/><Intro/><Manifesto/><EntranceGrid onOpen={open}/><ContactCTA/><footer className="home-footer"><span>SWAYAM RANPISE © 2026</span><span>AN INDEPENDENT CREATIVE ARCHIVE</span><a href="#entrances">BACK TO THE ENTRANCES ↑</a></footer></div>}

@@ -49,3 +49,19 @@
 .entrance-brand .entrance-content strong{color:#fff0e5}
 .entrance-card:focus-visible{outline:2px solid #bd6a50;outline-offset:4px}
 @media(max-width:760px){.entrance-card p{font-size:11px}.entrance-card{min-height:275px}.entrance-card:nth-child(n){grid-column:auto}}
+
+/* Closing contact scene — the final chapter after Choose your entrance */
+.contact-cta{position:relative;overflow:hidden;padding:112px 7vw 120px;background:radial-gradient(ellipse at 18% 55%,#202b38 0%,#0b1017 42%,#05070a 82%);border-top:1px solid #34404c;border-bottom:1px solid #29333e;isolation:isolate}
+.contact-cta:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 18%,#b8c7d20c 48%,transparent 72%);transform:translateX(-100%);animation:light-sweep 13s 1s infinite}
+.contact-cta:after{content:"SR";position:absolute;right:3vw;bottom:-.42em;z-index:-1;font:800 clamp(180px,34vw,490px)/.8 var(--display);letter-spacing:-.04em;color:#d5e0ed07;pointer-events:none}
+.contact-cta-inner{width:min(1320px,100%);margin:0 auto;display:grid;grid-template-columns:1.12fr .88fr;gap:8vw;align-items:center;position:relative}
+.contact-cta-heading .micro-label{margin:0 0 30px;letter-spacing:.23em}
+.contact-cta-heading h2{font:500 clamp(58px,8vw,112px)/.91 var(--serif);letter-spacing:-.065em;color:#ecebe6;margin:0}
+.contact-cta-heading h2 em{color:#b85a43;font-style:italic}
+.contact-cta-details{max-width:490px;display:flex;flex-direction:column;align-items:flex-start;gap:22px;padding-top:24px}
+.contact-cta-details>p:first-child{font-size:14px;line-height:1.9;color:#9ca8b5;margin:0 0 10px;max-width:430px}
+.contact-cta-details>a{font:10px var(--mono);letter-spacing:.15em;color:#e0e2e3;text-decoration:none;border-bottom:1px solid #53606d;padding:0 0 12px;width:100%;display:flex;justify-content:space-between;transition:color .25s,border-color .25s}
+.contact-cta-details>a span{color:#b85a43;font-size:15px}
+.contact-cta-details>a:hover{color:#d17a5e;border-color:#b85a43}
+.contact-cta-signoff{font:10px var(--mono)!important;letter-spacing:.17em;color:#7f8b98!important;margin:4px 0 0!important}
+@media(max-width:760px){.contact-cta{padding:78px 7vw 85px}.contact-cta-inner{grid-template-columns:1fr;gap:42px}.contact-cta-heading h2{font-size:clamp(52px,12vw,78px)}.contact-cta-details{padding-top:0;gap:19px}.contact-cta-details>p:first-child{font-size:13px}.contact-cta-details>a{font-size:9px}.contact-cta:after{font-size:65vw;right:-8vw}}
