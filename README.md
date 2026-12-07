@@ -1,42 +1,43 @@
-# The Archive — Swayam Ranpise
-
-A cinematic archive of ideas, stories, investigations and imagination.
-
-## Concept
-
-Five departments. Five different worlds. One creative archive.
-
-- **The Documentary Room** — investigative, intelligence-archive visual language for 21 documentary scripts across English, Hinglish and Marathi.
-- **The Editorial Room** — newspaper and journal-inspired presentation for 10 English and Marathi articles.
-- **The Brand Studio** — campaign-board presentation for 7 speculative brand concepts.
-- **The Feature Film Vault** — dark theatrical presentation for 2 feature-film development dossiers.
-- **The Short Film Room** — independent-cinema presentation for 2 short-film concepts and treatments.
-
-Each department has its own palette, typography, composition and archive layout while sharing a common cinematic identity.
-
-## Technical
-
-- Static website: HTML, CSS and vanilla JavaScript
-- Responsive layout
-- Client-side search and language filters in the first three departments
-- No backend or build step required
-- Original manuscripts open from their Notion source pages; the site currently presents catalogue entries and department-specific archive experiences, not full manuscript text embedded locally.
-
-## Local preview
-
-Open `index.html` in a browser, or run:
-
-```sh
-python3 -m http.server 8000
-```
-
-## Cloudflare
-
-The repository is intended to deploy from the `main` branch. The current Cloudflare endpoint was created as a Workers project using the Git repository integration. A commit to `main` should trigger a new deployment when that integration is active.
-
-## Portfolio status and representation
-
-- Advertising concepts are independent speculative studies, not commissioned, endorsed or official brand campaigns.
-- The two feature-film entries are development dossiers, not completed shooting screenplays.
-- The two short-film entries are concepts and treatments.
-- Original manuscripts remain hosted in Notion and are opened from the archive links.
+{
+  "version": 1,
+  "generated": "2026-12-07",
+  "source": "Notion export; page content embedded locally",
+  "total": 42,
+  "counts": {
+    "documentary": 21,
+    "editorial": 10,
+    "brand": 7,
+    "feature-film": 2,
+    "short-film": 2
+  },
+  "chunks": [
+    {
+      "path": "data/manuscripts-01.json",
+      "sha": "5cc370f3453f995f4e037507de3892bb1a3b1e69"
+    },
+    {
+      "path": "data/manuscripts-02.json",
+      "sha": "891c9b23dfd6d1d234893b6c8fa3fffea0edb84d"
+    },
+    {
+      "path": "data/manuscripts-03.json",
+      "sha": "7e97e8d92341356a39320b8312e5c2620f16c9b3"
+    },
+    {
+      "path": "data/manuscripts-04.json",
+      "sha": "25e7ca2be8d488d1d4ff1e016e702ab61250ed26"
+    },
+    {
+      "path": "data/manuscripts-05.json",
+      "sha": "fd11b77a320db3020859ac64bd86d70986bdcc2a"
+    },
+    {
+      "path": "data/manuscripts-06.json",
+      "sha": "2f8b3494334d76a0cd9827dc66b4beeb0fa5dd9f"
+    },
+    {
+      "path": "data/manuscripts-07.json",
+      "sha": "17deb9dcafc9d15c0a9d2dbed49fa58ec4fa7c11"
+    }
+  ]
+}
