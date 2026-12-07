@@ -1,46 +1,39 @@
 # The Archive — Swayam Ranpise
 
-A cinematic archive of ideas, stories, investigations and imagination.
+A React-powered cinematic archive of documentary scripts, editorial writing, advertising concepts and film projects.
 
 ## Experience
 
-The site opens with an original cinematic title sequence, then reveals the archive homepage and five independent department rooms:
+The homepage is one continuous scroll: an animated, silent cinematic title sequence flows into the manifesto and then the single **Choose your entrance** directory. There are no intro buttons, sound controls, repeated department indexes or duplicate department lists.
 
-- **The Documentary Room** — 21 scripts: International English, Indian Hinglish and Indian Marathi.
-- **The Editorial Room** — 10 articles: International English and Indian Marathi.
-- **The Brand Studio** — 7 independent speculative campaign concepts: international and Indian brands.
-- **The Feature Film Vault** — 2 feature-film development projects.
-- **The Short Film Room** — 2 short-film projects.
+Each entrance opens its own internal collection page. Documentary scripts and editorial articles are grouped by language; brand concepts are grouped by market; film projects are presented in their own rooms. Every manuscript opens in the on-site cinematic reader.
 
-The archive retains the line **“Not a portfolio. A world of work.”** and the **“Choose your entrance”** navigation.
+## Stack
 
-## Local manuscript architecture
+- React 19
+- Vite
+- DOMPurify + Marked for safe manuscript rendering
+- Local JSON manuscript batches — no Notion runtime dependency
+- GitHub Actions + GitHub Pages deployment
 
-All 42 manuscript bodies are stored in the repository under `data/`. The browser loads a small manifest and seven JSON content batches. Manuscript reading is entirely on-site; Notion is the editorial source of record, not a runtime dependency.
+## Manuscript data
 
-- `data/manifest.json` — archive counts and content batch paths
-- `data/manuscripts-01.json` … `data/manuscripts-07.json` — complete manuscript records
-- `js/archive.js` — internal department routing and manuscript reader
+The 42 source manuscripts remain in data/ and are copied to public/data/ for the Vite build. Their contents are not rewritten by the UI.
 
-Each manuscript record retains its source page ID and source URL as provenance metadata. Manuscripts are exported without editorial rewriting.
+## Local development
 
-## Run locally
+    npm install
+    npm run dev
 
-Open `index.html` in a browser or run:
+## Production build
 
-```sh
-python3 -m http.server 8000
-```
+    npm run build
+    npm run preview
 
-Then visit `http://localhost:8000`.
+## Deploy
 
-## Design and sound
+GitHub Pages must use **GitHub Actions** as its publishing source. The workflow at .github/workflows/pages.yml builds the React app and deploys dist/.
 
-The visual language is an original, dark, operatic cinematic treatment influenced by noir and large-scale thriller title design. It does not use Batman logos, film footage, or the copyrighted score from Christopher Nolan's trilogy. The opening is silent by default; an original ambient score can be enabled by the visitor.
+## Art direction
 
-## Representation
-
-- Advertising concepts are independent speculative studies, not commissioned, endorsed or official brand campaigns.
-- Feature-film entries are development dossiers, not completed shooting screenplays.
-- Short-film entries are concepts and treatments.
-- Manuscripts are rendered from local repository files; Notion is retained as provenance only.
+Original Gotham-noir visual language: rain, architectural silhouettes, steel-blue shadows, deep blacks, restrained rust-red accents, cinematic typography, animated light sweeps and atmospheric manuscript reading. This is an original homage to urban noir cinema; it does not use Batman logos, film footage or the copyrighted trilogy soundtrack. The website is intentionally silent.
