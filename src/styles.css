@@ -244,3 +244,7 @@ body{background:#050608;color:var(--gotham-text)}
 .contact-socials-grid a:focus-visible{outline:2px solid #c39a50;outline-offset:3px}
 @media(max-width:760px){.contact-socials-grid{grid-template-columns:1fr 1fr;gap:7px}.contact-socials-grid a{padding:10px;font-size:7px}.contact-socials-grid a span{font-size:6px}}
 @media(max-width:380px){.contact-socials-grid{grid-template-columns:1fr}}
+
+
+/* Fine-tune the first-name wordmark: open the S–W pair */
+.name-first{letter-spacing:-.025em!important}
