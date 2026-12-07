@@ -16,8 +16,9 @@ function safeMarkup(raw){
 function Intro(){return <section className="opening" aria-label="Cinematic introduction">
 <div className="opening-sky"/><div className="opening-vignette"/><div className="cityline cityline-back"/><div className="cityline cityline-front"/>
 <div className="rain rain-one"/><div className="rain rain-two"/><div className="rain rain-three"/><div className="opening-crosshair"/>
-<div className="opening-copy"><div className="opening-overline">AN INDEPENDENT CREATIVE ARCHIVE <span>· EST. 2026</span></div>
-<div className="name-lockup"><div className="name-first">SWAYAM</div><div className="name-last">RANPISE</div></div>
+<div className="opening-signal" aria-hidden="true"/>
+<div className="opening-copy"><div className="opening-theme">A DARK KNIGHT–INSPIRED CREATIVE ARCHIVE</div><div className="opening-overline">AN INDEPENDENT CREATIVE ARCHIVE <span>· EST. 2026</span></div>
+<div className="name-lockup"><div className="name-first"><span className="name-sw">S</span>WAYAM</div><div className="name-last">RANPISE</div></div>
 <div className="opening-rule"><span/></div>
 <p className="opening-role">INDEPENDENT WRITER <i>·</i> COMMERCIAL SCRIPTWRITER <i>·</i> EDITORIAL WRITER</p>
 <p className="opening-disciplines">DOCUMENTARY <b>—</b> EDITORIAL <b>—</b> ADVERTISING <b>—</b> SCREENWRITING</p></div>
