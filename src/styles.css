@@ -65,3 +65,75 @@
 .contact-cta-details>a:hover{color:#d17a5e;border-color:#b85a43}
 .contact-cta-signoff{font:10px var(--mono)!important;letter-spacing:.17em;color:#7f8b98!important;margin:4px 0 0!important}
 @media(max-width:760px){.contact-cta{padding:78px 7vw 85px}.contact-cta-inner{grid-template-columns:1fr;gap:42px}.contact-cta-heading h2{font-size:clamp(52px,12vw,78px)}.contact-cta-details{padding-top:0;gap:19px}.contact-cta-details>p:first-child{font-size:13px}.contact-cta-details>a{font-size:9px}.contact-cta:after{font-size:65vw;right:-8vw}}
+
+/* Brand Studio — bold campaign-board rectangles in a cinematic colour system */
+.brand-department{background:#eee7d8;color:#171713}
+.brand-department .subpage-nav{background:#090a0b;color:#c9c4b9;border-color:#282725}
+.brand-department .subpage-nav button{color:#e9e2d5}
+.brand-department .dept-atmosphere{display:none}
+.brand-hero{width:min(1180px,88vw);margin:0 auto;padding:76px 0 36px;display:grid;grid-template-columns:1.15fr .65fr;gap:9vw;align-items:end;color:#171713}
+.brand-hero .micro-label{font-size:9px;color:#9a4b39;margin:0 0 20px}
+.brand-hero h1{font:500 clamp(54px,7vw,88px)/.86 var(--serif);letter-spacing:-.065em;margin:0}
+.brand-hero h1 em{color:#a43d2a;font-style:italic}
+.brand-hero>p{max-width:360px;color:#655f54;font-size:13px;line-height:1.85;margin:0 0 7px}
+.brand-collection{width:min(1180px,88vw);margin:0 auto;padding:0 0 92px}
+.brand-tools{display:flex;justify-content:space-between;align-items:end;padding:0 0 24px;border-bottom:1px solid #c9c0af}
+.brand-tools label{display:flex;flex-direction:column;gap:8px}
+.brand-tools label span,.brand-collection-count{font:8px var(--mono);letter-spacing:.15em;color:#81796c}
+.brand-tools input{width:260px;background:transparent;border:1px solid #c6bca9;padding:12px 13px;color:#201e1a;font:11px var(--mono);outline:none}
+.brand-tools input:focus{border-color:#9b4a36}
+.brand-market{padding-top:35px}
+.brand-market-heading{display:grid;grid-template-columns:180px 1fr auto;gap:18px;align-items:center;margin-bottom:17px}
+.brand-market-heading>span{font:8px var(--mono);letter-spacing:.14em;color:#81796c}
+.brand-market-heading h2{font:500 30px var(--serif);margin:0;color:#1d1a16}
+.brand-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.brand-card{min-height:205px;position:relative;overflow:hidden;border:0;padding:20px 22px 17px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;color:#f8f0e5;isolation:isolate;transition:transform .35s ease,filter .35s ease,box-shadow .35s ease}
+.brand-card:hover{transform:translateY(-4px);filter:saturate(1.1);box-shadow:0 15px 28px #17130f30}
+.brand-card:focus-visible{outline:3px solid #201d18;outline-offset:3px}
+.brand-card-brand{font:8px var(--mono);letter-spacing:.15em;color:#fff9e1d9;position:relative;z-index:2}
+.brand-card strong{font:500 clamp(27px,3vw,39px)/1.02 var(--serif);max-width:88%;position:relative;z-index:2;letter-spacing:-.025em}
+.brand-card-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff65;padding-top:12px;position:relative;z-index:2}
+.brand-card-bottom i,.brand-card-bottom b{font:7px var(--mono);letter-spacing:.1em;font-style:normal;color:#fff8e9}
+.brand-card-bottom b{font-weight:400}
+.brand-card-mark{position:absolute;right:14px;bottom:-35px;font:140px/1 var(--serif);color:#fff2;z-index:0;transition:transform .5s}
+.brand-card:hover .brand-card-mark{transform:rotate(35deg) scale(1.08)}
+.brand-card-gold{background:#c49a39;color:#17140e}.brand-card-gold .brand-card-brand,.brand-card-gold .brand-card-bottom i,.brand-card-gold .brand-card-bottom b{color:#fff9e8}
+.brand-card-brick{background:#ae3824}.brand-card-forest{background:#145345}.brand-card-slate{background:#344b5b}.brand-card-ochre{background:#a87828}.brand-card-teal{background:#176b69}.brand-card-wine{background:#773c46}
+.brand-disclaimer{font:8px/1.8 var(--mono);letter-spacing:.04em;color:#827a6c;margin:24px 0 0}
+.brand-department .dept-footer{background:#eee7d8;border-color:#c9c0af;color:#81796c}
+.brand-department .dept-footer button{color:#3a332a}
+.brand-department .dept-footer span{color:#81796c}
+@media(max-width:760px){.brand-hero{grid-template-columns:1fr;gap:25px;padding:58px 0 28px}.brand-hero h1{font-size:65px}.brand-tools{align-items:start;flex-direction:column;gap:13px}.brand-tools input{width:100%;min-width:80vw}.brand-market-heading{grid-template-columns:1fr auto;gap:8px}.brand-market-heading>span:first-child{grid-column:1/-1}.brand-market-heading h2{font-size:26px}.brand-card-grid{grid-template-columns:1fr}.brand-card{min-height:180px}.brand-card strong{font-size:32px}}
+/* Give the N–P join in RANPISE clear breathing room */
+.name-last{letter-spacing:.035em!important;transform:translateX(.012em)}
+/* Floating brick-built night-guardian archive chatbot */
+.bat-guide{position:fixed;right:26px;bottom:24px;z-index:70;font-family:'DM Sans',sans-serif}
+.bat-guide-launch{border:1px solid #657383;background:linear-gradient(145deg,#1e2a35,#080d13);color:#e9e8e4;border-radius:50px;min-height:66px;padding:7px 16px 7px 8px;display:flex;align-items:center;gap:11px;cursor:pointer;box-shadow:0 12px 40px #0009;transition:transform .25s,border-color .25s}
+.bat-guide-launch:hover{transform:translateY(-3px);border-color:#c29b4e}
+.bat-guide-avatar{width:49px;height:49px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 25%,#3b4a57,#111820 70%);border:1px solid #c09b50;overflow:hidden}
+.bat-guide-avatar svg{width:46px;height:50px;filter:drop-shadow(0 2px 3px #000)}
+.bat-guide-launch-label{font:8px var(--mono);letter-spacing:.16em}
+.bat-guide-pulse{width:6px;height:6px;border-radius:50%;background:#c49a39;box-shadow:0 0 10px #c49a39}
+.bat-guide-panel{position:absolute;right:0;bottom:78px;width:min(370px,calc(100vw - 28px));height:530px;max-height:calc(100svh - 125px);display:flex;flex-direction:column;background:linear-gradient(155deg,#141e29,#080c12 75%);border:1px solid #566474;box-shadow:0 22px 75px #000c;color:#e8e7e1;animation:bat-panel-in .24s ease both}
+.bat-guide-panel>header{padding:17px 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #465361;background:#111923}
+.bat-guide-panel>header>div{display:flex;flex-direction:column;gap:4px}
+.bat-guide-mini{font:7px var(--mono);letter-spacing:.2em;color:#c19a4c}
+.bat-guide-panel>header strong{font:500 20px var(--serif)}
+.bat-guide-panel>header small{font:7px var(--mono);letter-spacing:.13em;color:#8996a4}
+.bat-guide-panel>header button{background:transparent;border:0;color:#c7cdd2;font-size:25px;cursor:pointer}
+.bat-guide-messages{padding:17px;display:flex;flex-direction:column;gap:13px;overflow:auto;flex:1}
+.bat-message{max-width:91%;padding:12px 13px;border:1px solid #394653;background:#121b25}
+.bat-message.you{align-self:flex-end;background:#27343e;border-color:#566575}
+.bat-message p{margin:0;color:#d2d7dc;font-size:12px;line-height:1.65}
+.bat-actions{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.bat-actions button,.bat-quick button{border:1px solid #7c6a45;background:#222b32;color:#e5d4a6;padding:8px 10px;text-align:left;font:8px var(--mono);letter-spacing:.04em;cursor:pointer}
+.bat-actions button:hover,.bat-quick button:hover{background:#39434a}
+.bat-quick{padding:0 14px 12px;display:flex;flex-wrap:wrap;gap:6px}
+.bat-quick button{font-size:7px;padding:7px 8px}
+.bat-guide-form{display:flex;margin:0 14px 8px;border:1px solid #536171;background:#080d13}
+.bat-guide-form input{min-width:0;flex:1;background:transparent;border:0;outline:0;padding:12px;color:#f1eee7;font-size:12px}
+.bat-guide-form input::placeholder{color:#778594}
+.bat-guide-form button{width:42px;border:0;background:#a57e36;color:#fff;font-size:19px;cursor:pointer}
+.bat-guide-note{text-align:center;margin:0 0 10px;color:#7f8b97;font:6px var(--mono);letter-spacing:.13em}
+@keyframes bat-panel-in{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:600px){.bat-guide{right:13px;bottom:13px}.bat-guide-launch{min-height:58px;padding-right:12px}.bat-guide-avatar{width:43px;height:43px}.bat-guide-panel{height:min(520px,calc(100svh - 100px));bottom:69px}}
