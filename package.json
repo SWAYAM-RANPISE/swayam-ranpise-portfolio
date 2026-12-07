@@ -9,7 +9,7 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
+    "@vitejs/plugin-react": "^5.0.4",
     "dompurify": "^3.2.6",
     "marked": "^15.0.12",
     "react": "^19.1.0",
