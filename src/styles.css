@@ -248,3 +248,14 @@ body{background:#050608;color:var(--gotham-text)}
 
 /* Fine-tune the first-name wordmark: open the S–W pair */
 .name-first{letter-spacing:-.025em!important}
+
+
+/* Make the noir / Dark Knight inspiration legible from the first five seconds */
+.opening-signal{position:absolute;z-index:2;top:-8%;right:7%;width:min(58vw,760px);height:76%;pointer-events:none;opacity:.62;filter:blur(1px);background:linear-gradient(155deg,#d9e2ed20 0%,#9eafc31a 35%,transparent 72%);clip-path:polygon(77% 0,100% 0,18% 100%,0 100%);transform:rotate(-7deg);transform-origin:top right;animation:signal-breathe 8s ease-in-out infinite alternate}
+.opening-theme{display:inline-flex;align-items:center;gap:12px;margin:0 auto 18px;padding:10px 16px;border:1px solid #b88d4b88;background:linear-gradient(90deg,#111923dd,#202a35bb,#111923dd);color:#d8bd83;font:9px var(--mono);letter-spacing:.24em;text-transform:uppercase;box-shadow:0 0 34px #c49a5018;animation:fade-up 1.4s .05s both}
+.opening-theme:before,.opening-theme:after{content:"";display:block;width:19px;height:1px;background:#bd9655}
+.name-first{letter-spacing:-.055em}
+.name-sw{display:inline-block;margin-right:.055em}
+@keyframes signal-breathe{from{opacity:.28;transform:rotate(-9deg) translateX(1%)}to{opacity:.72;transform:rotate(-4deg) translateX(-1%)}}
+@media(max-width:760px){.opening-theme{font-size:7px;letter-spacing:.16em;padding:9px 11px;margin-bottom:14px}.opening-signal{width:95vw;height:58%;right:-18%;top:2%;opacity:.4}.name-sw{margin-right:.045em}}
+@media(prefers-reduced-motion:reduce){.opening-signal{animation:none}}
