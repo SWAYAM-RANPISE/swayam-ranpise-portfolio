@@ -428,5 +428,5 @@ body{background:var(--bat-ink);color:var(--bat-paper)}
 
 
 /* Increase the visual separation between S and W in the first-name wordmark */
-.name-sw{margin-right:.11em!important}
-@media(max-width:760px){.name-sw{margin-right:.09em!important}}
+.name-sw{margin-right:.035em!important}
+@media(max-width:760px){.name-sw{margin-right:.025em!important}}
