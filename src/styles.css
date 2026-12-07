@@ -232,3 +232,15 @@ body{background:#050608;color:var(--gotham-text)}
 .bat-guide-launch-label{letter-spacing:.19em}
 .bat-guide-panel>header small{color:#b4a17a}
 @keyframes typing-pulse{from{opacity:.3}to{opacity:1}}
+
+
+/* Social profile directory — part of the closing contact scene */
+.contact-socials{width:100%;margin-top:10px;padding-top:17px;border-top:1px solid #46515c}
+.contact-socials-label{font:8px var(--mono);letter-spacing:.18em;color:#c39a50;margin-bottom:12px}
+.contact-socials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.contact-socials-grid a{min-width:0;display:flex;flex-direction:column;gap:7px;padding:11px 12px;border:1px solid #394650;background:linear-gradient(135deg,#182129,#0a0e12);text-decoration:none;color:#e2e2dc;font:8px var(--mono);letter-spacing:.13em;transition:transform .25s,border-color .25s,background .25s}
+.contact-socials-grid a span{color:#9aa6ae;font-size:7px;letter-spacing:.045em;overflow-wrap:anywhere}
+.contact-socials-grid a:hover{transform:translateY(-2px);border-color:#c39a50;background:linear-gradient(135deg,#222d35,#10151a)}
+.contact-socials-grid a:focus-visible{outline:2px solid #c39a50;outline-offset:3px}
+@media(max-width:760px){.contact-socials-grid{grid-template-columns:1fr 1fr;gap:7px}.contact-socials-grid a{padding:10px;font-size:7px}.contact-socials-grid a span{font-size:6px}}
+@media(max-width:380px){.contact-socials-grid{grid-template-columns:1fr}}
