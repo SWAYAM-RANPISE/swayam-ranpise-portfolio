@@ -139,9 +139,9 @@
 @media(max-width:600px){.bat-guide{right:13px;bottom:13px}.bat-guide-launch{min-height:58px;padding-right:12px}.bat-guide-avatar{width:43px;height:43px}.bat-guide-panel{height:min(520px,calc(100svh - 100px));bottom:69px}}
 
 
-/* GOTHAM REDESIGN — global cinematic system */
-:root{--gotham-ink:#050608;--gotham-panel:#0b0e12;--gotham-steel:#202a33;--gotham-line:#46515c;--gotham-amber:#c39a50;--gotham-blood:#8f382d;--gotham-text:#e8e6df}
-body{background:#050608;color:var(--gotham-text)}
+/* Earlier noir base layer; overridden by the Batman-inspired tactical design system below */
+:root{--batman-ink:#050608;--batman-panel:#0b0e12;--batman-steel:#202a33;--batman-line:#46515c;--batman-amber:#c39a50;--batman-blood:#8f382d;--batman-text:#e8e6df}
+body{background:#050608;color:var(--batman-text)}
 ::selection{background:#b28a48;color:#08090b}
 .site-shell,.department-page,.reader-page{background-color:#050608}
 .film-grain{opacity:.11;mix-blend-mode:screen}
@@ -224,9 +224,9 @@ body{background:#050608;color:var(--gotham-text)}
 @media(max-width:760px){.opening-sky{background:radial-gradient(ellipse at 50% 50%,#26323b 0%,#0b1015 50%,#020304 90%)}.entrance-card{background:linear-gradient(145deg,#26323b,#0a0e12)}}
 @media(hover:none),(pointer:coarse){body,button,a,input{cursor:auto}}
 
-/* Restrained Gotham cursor trail — graphite core, amber edge light */
-.gotham-cursor-point{position:fixed;left:0;top:0;width:calc(7px - var(--trail-index)*.34px);height:calc(7px - var(--trail-index)*.34px);border-radius:50%;pointer-events:none;z-index:9999;opacity:calc(1 - var(--trail-index)*.065);background:radial-gradient(circle,#d7c18e 0%,#b28a48 42%,#71808b 72%,transparent 100%);box-shadow:0 0 9px #c39a5040;will-change:transform}
-@media(hover:none),(pointer:coarse){.gotham-cursor-point{display:none}}
+/* Batman-inspired cursor trail — graphite core, muted gold edge light */
+.batman-cursor-point{position:fixed;left:0;top:0;width:calc(7px - var(--trail-index)*.34px);height:calc(7px - var(--trail-index)*.34px);border-radius:50%;pointer-events:none;z-index:9999;opacity:calc(1 - var(--trail-index)*.065);background:radial-gradient(circle,#d7c18e 0%,#b28a48 42%,#71808b 72%,transparent 100%);box-shadow:0 0 9px #c39a5040;will-change:transform}
+@media(hover:none),(pointer:coarse){.batman-cursor-point{display:none}}
 .bat-typing p span{color:#c39a50;letter-spacing:.15em;animation:typing-pulse 1s ease-in-out infinite alternate}
 .bat-guide-form button:disabled{opacity:.45;cursor:default}
 .bat-guide-launch-label{letter-spacing:.19em}
