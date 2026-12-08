@@ -14,7 +14,8 @@
     "marked": "^15.0.12",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "motion": "^12.23.24"
+    "motion": "^12.23.24",
+    "animejs": "^5.0.0"
   },
   "devDependencies": {
     "vite": "^6.3.5"

@@ -1,0 +1,69 @@
+/* SR immersive animation system — Anime.js v5 */
+.opening.sr-intro-pending .opening-copy,
+.opening.sr-intro-pending .opening-bottom,
+.opening.sr-intro-pending .opening-edge,
+.opening.sr-intro-pending .batman-beam,
+.opening.sr-intro-pending .batman-crest,
+.opening.sr-intro-pending .batman-grid{visibility:hidden;opacity:0}
+
+.opening.sr-intro-controlled .opening-copy,
+.opening.sr-intro-controlled .opening-overline,
+.opening.sr-intro-controlled .name-first,
+.opening.sr-intro-controlled .name-last,
+.opening.sr-intro-controlled .opening-rule span,
+.opening.sr-intro-controlled .opening-role,
+.opening.sr-intro-controlled .opening-disciplines,
+.opening.sr-intro-controlled .opening-bottom,
+.opening.sr-intro-controlled .opening-edge,
+.opening.sr-intro-controlled .batman-beam,
+.opening.sr-intro-controlled .batman-crest,
+.opening.sr-intro-controlled .batman-grid{animation:none!important}
+
+.opening.sr-intro-controlled .opening-overline,
+.opening.sr-intro-controlled .name-first,
+.opening.sr-intro-controlled .name-last,
+.opening.sr-intro-controlled .opening-rule span,
+.opening.sr-intro-controlled .opening-role,
+.opening.sr-intro-controlled .opening-disciplines,
+.opening.sr-intro-controlled .opening-bottom,
+.opening.sr-intro-controlled .opening-edge,
+.opening.sr-intro-controlled .batman-beam,
+.opening.sr-intro-controlled .batman-crest,
+.opening.sr-intro-controlled .batman-grid{opacity:0}
+
+.opening.sr-intro-controlled .opening-copy{opacity:1}
+.opening.sr-intro-controlled .opening-rule span{width:0;transform:none}
+.sr-name-char{display:inline-block;transform-origin:50% 100%;will-change:transform,opacity}
+.opening.sr-intro-controlled .bat-flight{animation-play-state:running}
+.opening.sr-intro-complete .batman-crest{opacity:.105;animation:sr-crest-drift 16s ease-in-out infinite alternate}
+.opening.sr-intro-complete .batman-beam{opacity:.45;animation:sr-beam-breathe 8s ease-in-out infinite alternate}
+.opening.sr-intro-complete .opening-copy{animation:none}
+.opening.sr-intro-complete .opening-overline,
+.opening.sr-intro-complete .name-first,
+.opening.sr-intro-complete .name-last,
+.opening.sr-intro-complete .opening-role,
+.opening.sr-intro-complete .opening-disciplines{animation:none}
+.opening.sr-intro-complete .opening-rule span{animation:none;width:100%;transform:none;opacity:1}
+
+.sr-reveal-page [data-sr-reveal]{transform-origin:50% 50%}
+.sr-reveal-enabled [data-sr-reveal]{will-change:opacity,transform}
+
+.opening.sr-intro-reduced *{animation:none!important;transition:none!important}
+.opening.sr-intro-reduced .opening-copy,
+.opening.sr-intro-reduced .opening-overline,
+.opening.sr-intro-reduced .name-first,
+.opening.sr-intro-reduced .name-last,
+.opening.sr-intro-reduced .opening-rule span,
+.opening.sr-intro-reduced .opening-role,
+.opening.sr-intro-reduced .opening-disciplines,
+.opening.sr-intro-reduced .opening-bottom,
+.opening.sr-intro-reduced .opening-edge{visibility:visible!important;opacity:1!important;transform:none!important}
+.opening.sr-intro-reduced .batman-crest{visibility:visible;opacity:.08}
+.opening.sr-intro-reduced .batman-beam{visibility:visible;opacity:.25}
+.opening.sr-intro-reduced .batman-grid{visibility:visible;opacity:.35}
+.opening.sr-intro-reduced .sr-name-char{transform:none!important}
+
+@media(prefers-reduced-motion:reduce){
+  .sr-reveal-enabled [data-sr-reveal]{opacity:1!important;transform:none!important;will-change:auto!important}
+  .sr-name-char{will-change:auto}
+}
