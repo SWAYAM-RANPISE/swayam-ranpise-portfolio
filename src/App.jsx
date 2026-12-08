@@ -32,6 +32,47 @@ function Manifesto(){return <section className="manifesto-section" id="manifesto
 <div className="manifesto-layout" data-sr-reveal><div className="manifesto-stamp"><span className="manifesto-stamp-mark"><SRMark/></span><small>THE ARCHIVE</small><i>01 / 05</i></div><div><p className="manifesto-kicker">DISCIPLINE. INTELLIGENCE. PURPOSE.</p>
 <h2>Not a portfolio.<br/><em>A world of work.</em></h2><p className="manifesto-copy">A collection of investigations, ideas, campaigns and stories. Different disciplines, connected by one intent: to make work that holds attention and leaves something behind.</p></div></div>
 <div className="manifesto-bottom" data-sr-reveal><span>02 / SELECT YOUR PATH</span><a href="#entrances">CONTINUE DOWN <b>↓</b></a></div></section>}
+
+const DIRECTOR_LENSES=[
+ {id:"chronology",number:"01",name:"Chronology",word:"TIME",statement:"Begin at the beginning. Follow the sequence. Watch one decision become the next.",steps:["THE FIRST FRAME","THE TURNING POINT","THE AFTERMATH"],detail:"A story is not only what happened. It is the order in which the truth is revealed.",room:"documentary",roomLabel:"ENTER DOCUMENTARY"},
+ {id:"memory",number:"02",name:"Memory",word:"RECALL",statement:"Memory edits reality. What remains, what disappears, and what changes with every retelling?",steps:["WHAT REMAINS","WHAT IS LOST","WHAT IS REWRITTEN"],detail:"The past is never just behind us. It is reconstructed every time we look back.",room:"editorial",roomLabel:"ENTER EDITORIAL"},
+ {id:"causality",number:"03",name:"Cause & Effect",word:"IMPACT",statement:"Follow the decision upstream. Trace its consequences downstream. Find the moment everything changed.",steps:["THE DECISION","THE CONSEQUENCE","THE NEW REALITY"],detail:"Every visible event has an invisible chain of causes. Follow it far enough and the whole picture changes.",room:"documentary",roomLabel:"TRACE THE STORY"},
+ {id:"scale",number:"04",name:"The Bigger Picture",word:"SCALE",statement:"Pull back from the individual. Reveal the institution, incentive or system shaping the frame.",steps:["THE INDIVIDUAL","THE SYSTEM","THE WORLD"],detail:"The most important character in a story is sometimes the system no one can see.",room:"brand",roomLabel:"ENTER BRAND STUDIO"}
+];
+function DirectorLens({onOpen}){
+ const [active,setActive]=useState(0);
+ const panelRef=useRef(null);
+ const lens=DIRECTOR_LENSES[active];
+ useEffect(()=>{
+  if(!panelRef.current||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const scope=createScope({root:panelRef.current}).add(()=>{
+   animate(".director-lens-reveal",{opacity:[0,1],y:[18,0],duration:620,delay:stagger(75),ease:"out(3)"});
+   animate(".director-lens-orbit",{rotate:[-18,0],scale:[.88,1],opacity:[0,1],duration:900,ease:"out(3)"});
+  });
+  return()=>scope.revert();
+ },[active]);
+ return <section className="director-lens-section" aria-label="The Director's Lens">
+  <div className="director-lens-top"><div><div className="section-index">02 <span>/ TIME & PERSPECTIVE</span></div><p className="micro-label">THE DIRECTOR'S LENS / AN EXERCISE IN STORYTELLING</p><h2>Change the angle.<br/><em>Change the story.</em></h2></div><p className="director-lens-aside">A story can be entered from more than one direction. Choose a lens and see what changes.</p></div>
+  <div className="director-lens-console" ref={panelRef}>
+   <div className="director-lens-selector" role="tablist" aria-label="Choose a storytelling perspective">
+    {DIRECTOR_LENSES.map((item,i)=><button key={item.id} role="tab" aria-selected={active===i} className={active===i?"is-active":""} onClick={()=>setActive(i)}><span>{item.number}</span><strong>{item.name}</strong><b>↗</b></button>)}
+   </div>
+   <div className="director-lens-stage" key={lens.id}>
+    <div className="director-lens-orbit" aria-hidden="true"><span className="director-orbit-ring ring-one"/><span className="director-orbit-ring ring-two"/><span className="director-orbit-core">{lens.word}</span><i className="director-orbit-dot dot-one"/><i className="director-orbit-dot dot-two"/></div>
+    <div className="director-lens-copy">
+     <div className="director-lens-meta director-lens-reveal"><span>SELECTED PERSPECTIVE / {lens.number}</span><span>SR · DIRECTOR'S STUDY</span></div>
+     <h3 className="director-lens-reveal">{lens.name}</h3>
+     <p className="director-lens-statement director-lens-reveal">{lens.statement}</p>
+     <div className="director-sequence director-lens-reveal">{lens.steps.map((step,i)=><div className="director-sequence-step" key={step}><span>0{i+1}</span><strong>{step}</strong></div>)}</div>
+     <p className="director-lens-detail director-lens-reveal">{lens.detail}</p>
+     <button className="director-lens-cta director-lens-reveal" onClick={()=>onOpen(lens.room)}>{lens.roomLabel} <span>↗</span></button>
+    </div>
+   </div>
+   <div className="director-lens-footer"><span>ONE ARCHIVE / FOUR WAYS TO SEE IT</span><span>USE THE INDEX TO CHANGE YOUR PERSPECTIVE <b>↓</b></span></div>
+  </div>
+ </section>
+}
+
 function EntranceGrid({onOpen}){return <section className="entrances-section" id="entrances"><div className="entrances-heading" data-sr-reveal><div><div className="section-index">02 <span>/ THE ARCHIVE DIRECTORY</span></div><p className="micro-label">FIVE DOORS. FIVE DISTINCT WORLDS.</p><h2>Choose your <em>entrance.</em></h2></div><p className="entrances-aside">Enter a room. Explore the work.<br/>Read at your own pace.</p></div>
 <div className="entrance-grid">{DEPARTMENTS.map((d,i)=><button className={"entrance-card entrance-"+d.key} data-sr-reveal key={d.key} onClick={()=>onOpen(d.key)}><span className="entrance-index">{d.navLabel}</span><span className="entrance-glyph" aria-hidden="true">{["◈","▤","✳","▰","◌"][i]}</span><span className="entrance-content"><span className="entrance-descriptor">{d.navLabel}</span><strong>{d.name}</strong><p>{d.descriptor}</p><span className="entrance-open">{d.enterLabel} <b>↘</b></span></span></button>)}</div>
 <div className="entrances-footer"><span>ALL WORKS ARE PRESENTED IN THEIR ORIGINAL LANGUAGE</span><span>THE ARCHIVE / SR</span></div></section>}
@@ -126,4 +167,4 @@ if(loading)return <div className="loading-screen"><div className="loading-mark">
 if(error)return <div className="loading-screen"><div className="loading-mark">SR<span>.</span></div><p>{error}</p><button onClick={()=>location.reload()}>RETRY</button></div>;
 if(selected)return <RevealPage key={route}><Reader work={selected} allItems={items} collectionRoute={group} onBack={()=>open(department?.key+(group?"/"+group.slug:""))} onNavigate={id=>open("read/"+id+"/"+(group?.slug||""))}/></RevealPage>;
 if(department)return <RevealPage key={route}>{group?<DepartmentCollection department={department} group={group} items={deptItems} onBack={()=>open(department.key)} onRead={readWork}/>:<DepartmentHub department={department} items={deptItems} onBack={()=>open("")} onOpen={open}/>}</RevealPage>;
-return <RevealPage key="home"><div className="site-shell"><div className="film-grain" aria-hidden="true"/><Intro/><Manifesto/><EntranceGrid onOpen={open}/><ContactCTA/><BatGuide items={items} onOpen={open}/><footer className="home-footer" data-sr-reveal><span>SWAYAM RANPISE © 2026</span><span>AN INDEPENDENT CREATIVE ARCHIVE</span><a href="#entrances">BACK TO THE ENTRANCES ↑</a></footer></div></RevealPage>}
+return <RevealPage key="home"><div className="site-shell"><div className="film-grain" aria-hidden="true"/><Intro/><Manifesto/><DirectorLens onOpen={open}/><EntranceGrid onOpen={open}/><ContactCTA/><BatGuide items={items} onOpen={open}/><footer className="home-footer" data-sr-reveal><span>SWAYAM RANPISE © 2026</span><span>AN INDEPENDENT CREATIVE ARCHIVE</span><a href="#entrances">BACK TO THE ENTRANCES ↑</a></footer></div></RevealPage>}
