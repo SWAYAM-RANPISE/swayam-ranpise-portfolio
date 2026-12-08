@@ -75,7 +75,7 @@ function ContactCTA(){const socials=[
 {type:"email",label:"Email",handle:"SWAYAMRANPISE.IN31@GMAIL.COM",href:"mailto:swayamranpise.in31@gmail.com",note:"DIRECT CONTACT"}
 ];return <section className="contact-cta" id="contact">
 <div className="contact-cta-inner">
-<div className="contact-cta-heading"><p className="micro-label">THE NEXT STORY STARTS HERE</p><h2>Have an idea?<br/><em>Let's build its world.</em></h2><div className="contact-circular-seal"><CircularText text="DISCIPLINE • INTELLIGENCE • PURPOSE •" onHover="speedUp" direction="clockwise" spinDuration={32} size={156} fontSize={8} fontWeight={700} color="#c4a15c" ring ringColor="#56616a" hoverTilt={8} draggable><span className="contact-seal-center">SR</span></CircularText></div></div>
+<div className="contact-cta-heading"><p className="micro-label">THE NEXT STORY STARTS HERE</p><div className="contact-circular-seal contact-circular-headline" aria-label="Have an idea? Let’s build its world."><CircularText text="HAVE AN IDEA? • LET’S BUILD ITS WORLD. •" onHover="speedUp" direction="clockwise" spinDuration={30} size={340} fontSize={13} fontWeight={700} color="#c4a15c" ring ringColor="#56616a" hoverTilt={6} draggable><span className="contact-seal-center">SR</span></CircularText></div></div>
 <div className="contact-cta-details"><p>For documentary commissions, advertising projects, editorial assignments, screenwriting and creative collaborations.</p>
 <div className="contact-socials" aria-label="Social profiles and direct contact">
 <div className="contact-socials-label">ELSEWHERE ON THE INTERNET / DIRECT CONTACT</div>
