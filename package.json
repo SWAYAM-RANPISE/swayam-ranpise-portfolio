@@ -18,6 +18,10 @@
     "animejs": "^5.0.0"
   },
   "devDependencies": {
-    "vite": "^6.3.5"
+    "vite": "^6.3.5",
+    "@rollup/rollup-linux-x64-gnu": "4.70.0"
+  },
+  "overrides": {
+    "rollup": "4.70.0"
   }
 }
