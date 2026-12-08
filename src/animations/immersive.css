@@ -1,5 +1,6 @@
 /* SR immersive animation system — Anime.js v5 */
 .opening.sr-intro-pending .opening-copy,
+.opening.sr-intro-pending .bat-flight-background,
 .opening.sr-intro-pending .opening-bottom,
 .opening.sr-intro-pending .opening-edge,
 .opening.sr-intro-pending .batman-beam,
@@ -8,8 +9,6 @@
 
 .opening.sr-intro-controlled .opening-copy,
 .opening.sr-intro-controlled .opening-overline,
-.opening.sr-intro-controlled .name-first,
-.opening.sr-intro-controlled .name-last,
 .opening.sr-intro-controlled .opening-rule span,
 .opening.sr-intro-controlled .opening-role,
 .opening.sr-intro-controlled .opening-disciplines,
@@ -20,8 +19,6 @@
 .opening.sr-intro-controlled .batman-grid{animation:none!important}
 
 .opening.sr-intro-controlled .opening-overline,
-.opening.sr-intro-controlled .name-first,
-.opening.sr-intro-controlled .name-last,
 .opening.sr-intro-controlled .opening-rule span,
 .opening.sr-intro-controlled .opening-role,
 .opening.sr-intro-controlled .opening-disciplines,
@@ -33,7 +30,8 @@
 
 .opening.sr-intro-controlled .opening-copy{opacity:1}
 .opening.sr-intro-controlled .opening-rule span{width:0;transform:none}
-.sr-name-char{display:inline-block;transform-origin:50% 100%;will-change:transform,opacity}
+.sr-name-char{display:inline-block;opacity:0;transform-origin:50% 100%;will-change:transform,opacity}
+.opening.sr-intro-controlled .name-first,.opening.sr-intro-controlled .name-last{opacity:1}
 .opening.sr-intro-controlled .bat-flight{animation-play-state:running}
 .opening.sr-intro-complete .batman-crest{opacity:.105;animation:sr-crest-drift 16s ease-in-out infinite alternate}
 .opening.sr-intro-complete .batman-beam{opacity:.45;animation:sr-beam-breathe 8s ease-in-out infinite alternate}
