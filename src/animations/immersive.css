@@ -8,6 +8,8 @@
 .opening.sr-intro-pending .batman-grid{visibility:hidden;opacity:0}
 
 .opening.sr-intro-controlled .opening-copy,
+.opening.sr-intro-controlled .name-first,
+.opening.sr-intro-controlled .name-last,
 .opening.sr-intro-controlled .opening-overline,
 .opening.sr-intro-controlled .opening-rule span,
 .opening.sr-intro-controlled .opening-role,
@@ -30,8 +32,9 @@
 
 .opening.sr-intro-controlled .opening-copy{opacity:1}
 .opening.sr-intro-controlled .opening-rule span{width:0;transform:none}
-.sr-name-char{display:inline-block;opacity:0;transform-origin:50% 100%;will-change:transform,opacity}
+.sr-name-char{display:inline-block;transform-origin:50% 100%;will-change:transform,opacity}
 .opening.sr-intro-controlled .name-first,.opening.sr-intro-controlled .name-last{opacity:1}
+.opening.sr-intro-controlled .sr-name-char{opacity:0}
 .opening.sr-intro-controlled .bat-flight{animation-play-state:running}
 .opening.sr-intro-complete .batman-crest{opacity:.105;animation:sr-crest-drift 16s ease-in-out infinite alternate}
 .opening.sr-intro-complete .batman-beam{opacity:.45;animation:sr-beam-breathe 8s ease-in-out infinite alternate}
@@ -59,7 +62,7 @@
 .opening.sr-intro-reduced .batman-crest{visibility:visible;opacity:.08}
 .opening.sr-intro-reduced .batman-beam{visibility:visible;opacity:.25}
 .opening.sr-intro-reduced .batman-grid{visibility:visible;opacity:.35}
-.opening.sr-intro-reduced .sr-name-char{transform:none!important}
+.opening.sr-intro-reduced .sr-name-char{opacity:1!important;transform:none!important}
 
 @media(prefers-reduced-motion:reduce){
   .sr-reveal-enabled [data-sr-reveal]{opacity:1!important;transform:none!important;will-change:auto!important}
