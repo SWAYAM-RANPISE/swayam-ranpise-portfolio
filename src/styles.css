@@ -430,3 +430,51 @@ body{background:var(--bat-ink);color:var(--bat-paper)}
 /* Increase the visual separation between S and W in the first-name wordmark */
 .name-sw{margin-right:.035em!important}
 @media(max-width:760px){.name-sw{margin-right:.025em!important}}
+
+
+/* SR SIGNATURE SYSTEM — original monogram, disciplined cinematic lighting */
+:root{
+ --sr-ink:#030507;--sr-carbon:#090e13;--sr-steel:#697783;--sr-steel-dim:#3d4a54;
+ --sr-gold:#c4a15c;--sr-gold-light:#e2c982;--sr-paper:#efeee9;--sr-muted:#a1abb2;
+ --sr-display:var(--display);--sr-editorial:var(--serif);--sr-interface:var(--mono);
+}
+body{background:var(--sr-ink);color:var(--sr-paper)}
+.opening{isolation:isolate}
+.opening-sky{background:radial-gradient(ellipse at 50% 43%,#35434c 0%,#172129 24%,#080d12 56%,#010203 82%)}
+.batman-grid{opacity:.18;background-size:88px 88px;background-image:linear-gradient(#c4a15c0a 1px,transparent 1px),linear-gradient(90deg,#c4a15c0a 1px,transparent 1px)}
+.batman-beam{width:min(58vw,760px);background:linear-gradient(180deg,#d9e1e718 0%,#c4a15c0b 38%,transparent 82%);filter:blur(22px);animation:sr-beam-breathe 8s ease-in-out infinite alternate}
+.batman-crest{width:clamp(210px,29vw,420px);right:7vw;top:12%;opacity:.105;transform-origin:50% 50%;animation:sr-crest-arrive 2.2s .25s both,sr-crest-drift 16s 2.5s ease-in-out infinite alternate}
+.batman-crest svg{filter:drop-shadow(0 0 35px #c4a15c22)}
+.opening-copy{animation:cinema-arrive 2.1s cubic-bezier(.16,.8,.25,1) both}
+.opening-overline{color:#c4a15c}
+.name-lockup{font-family:var(--sr-display);letter-spacing:-.065em}
+.name-first{color:#f0f0ec}
+.name-last{color:var(--sr-gold-light)}
+.opening-rule span{background:linear-gradient(90deg,transparent,var(--sr-gold-light),transparent)}
+.opening-role{color:#e0e3e3}
+.opening-disciplines{color:#aab4bb}
+.opening-bottom{color:#909da6}
+.opening-bottom a{color:#e5e5df}
+.manifesto-stamp{border-color:#c4a15c55;color:var(--sr-gold);box-shadow:0 0 50px #c4a15c12,inset 0 0 30px #c4a15c0a}
+.manifesto-stamp-mark{display:grid;place-items:center;width:76px;height:84px;color:var(--sr-gold)}
+.manifesto-stamp-mark svg{width:100%;height:100%}
+.manifesto-stamp small{color:#a9a18c}
+.entrance-card{border-color:#68778355}
+.entrance-card:hover{border-color:var(--sr-gold);box-shadow:0 22px 65px #000a,0 0 28px #c4a15c0b}
+.entrance-open b,.work-arrow,.reader-pagination button span{color:var(--sr-gold-light)}
+.subpage-nav,.reader-nav{border-color:#46525b}
+.subpage-nav i{color:var(--sr-gold)}
+.reader-nav span:nth-child(2){letter-spacing:.2em;color:var(--sr-gold-light)}
+.loading-emblem{width:58px;height:66px;color:var(--sr-gold);vertical-align:middle}
+.loading-mark{display:flex;align-items:center;gap:12px}
+@keyframes sr-beam-breathe{from{opacity:.28;transform:translateX(-50%) scaleX(.88)}to{opacity:.62;transform:translateX(-50%) scaleX(1.08)}}
+@keyframes sr-crest-arrive{from{opacity:0;transform:rotate(16deg) scale(.82)}to{opacity:.105;transform:rotate(7deg) scale(1)}}
+@keyframes sr-crest-drift{from{transform:rotate(6deg) translateY(-7px)}to{transform:rotate(9deg) translateY(9px)}}
+@media(max-width:760px){
+ .batman-crest{right:-7vw;top:10%;width:58vw;opacity:.08}
+ .batman-beam{width:96vw}
+ .manifesto-stamp-mark{width:62px;height:70px}
+}
+@media(prefers-reduced-motion:reduce){
+ .batman-beam,.batman-crest{animation:none}
+}
