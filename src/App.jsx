@@ -31,13 +31,13 @@ function Intro(){const rootRef=useRef(null);useIntroExperience(rootRef);return <
 function Manifesto(){return <section className="manifesto-section" id="manifesto"><div className="section-index">01 <span>/ THE POSITION</span></div>
 <div className="manifesto-layout" data-sr-reveal><div className="manifesto-stamp"><span className="manifesto-stamp-mark"><SRMark/></span><small>THE ARCHIVE</small><i>01 / 05</i></div><div><p className="manifesto-kicker">DISCIPLINE. INTELLIGENCE. PURPOSE.</p>
 <h2>Not a portfolio.<br/><em>A world of work.</em></h2><p className="manifesto-copy">A collection of investigations, ideas, campaigns and stories. Different disciplines, connected by one intent: to make work that holds attention and leaves something behind.</p></div></div>
-<div className="manifesto-bottom" data-sr-reveal><span>02 / SELECT YOUR PATH</span><a href="#entrances">CONTINUE DOWN <b>↓</b></a></div></section>}
+<div className="manifesto-bottom" data-sr-reveal><span>02 / CHOOSE A CREATIVE WORLD</span><a href="#director-lens">CONTINUE DOWN <b>↓</b></a></div></section>}
 
 const DIRECTOR_LENSES=[
- {id:"chronology",number:"01",name:"Chronology",word:"TIME",statement:"Begin at the beginning. Follow the sequence. Watch one decision become the next.",steps:["THE FIRST FRAME","THE TURNING POINT","THE AFTERMATH"],detail:"A story is not only what happened. It is the order in which the truth is revealed.",room:"documentary",roomLabel:"ENTER DOCUMENTARY"},
- {id:"memory",number:"02",name:"Memory",word:"RECALL",statement:"Memory edits reality. What remains, what disappears, and what changes with every retelling?",steps:["WHAT REMAINS","WHAT IS LOST","WHAT IS REWRITTEN"],detail:"The past is never just behind us. It is reconstructed every time we look back.",room:"editorial",roomLabel:"ENTER EDITORIAL"},
- {id:"causality",number:"03",name:"Cause & Effect",word:"IMPACT",statement:"Follow the decision upstream. Trace its consequences downstream. Find the moment everything changed.",steps:["THE DECISION","THE CONSEQUENCE","THE NEW REALITY"],detail:"Every visible event has an invisible chain of causes. Follow it far enough and the whole picture changes.",room:"documentary",roomLabel:"TRACE THE STORY"},
- {id:"scale",number:"04",name:"The Bigger Picture",word:"SCALE",statement:"Pull back from the individual. Reveal the institution, incentive or system shaping the frame.",steps:["THE INDIVIDUAL","THE SYSTEM","THE WORLD"],detail:"The most important character in a story is sometimes the system no one can see.",room:"brand",roomLabel:"ENTER BRAND STUDIO"}
+ {id:"chronology",number:"01",tab:"DOCUMENTARY ROOM",name:"The Documentary Room",word:"TIME",statement:"Start with the first frame. Follow the sequence. Watch evidence, decisions and consequences become a story.",steps:["THE FIRST FRAME","THE TURNING POINT","THE AFTERMATH"],detail:"Chronology gives an investigation its pulse. Every event changes the meaning of the one that follows.",room:"documentary",roomLabel:"ENTER THE DOCUMENTARY ROOM"},
+ {id:"memory",number:"02",tab:"EDITORIAL ROOM",name:"The Editorial Room",word:"RECALL",statement:"Memory is never a perfect recording. It selects, reshapes and gives meaning to what remains.",steps:["WHAT REMAINS","WHAT IS LOST","WHAT IS REWRITTEN"],detail:"An editorial begins with a point of view: what deserves to be remembered, questioned or reconsidered.",room:"editorial",roomLabel:"ENTER THE EDITORIAL ROOM"},
+ {id:"causality",number:"03",tab:"BRAND CAMPAIGNS",name:"Brand Campaigns",word:"IMPACT",statement:"Find the human tension. Trace the decision. See how one clear idea can change what an audience feels or does.",steps:["THE HUMAN INSIGHT","THE CREATIVE IDEA","THE IMPACT"],detail:"Strong campaigns connect cause to effect: insight becomes an idea, and an idea becomes a response.",room:"brand",roomLabel:"EXPLORE BRAND CAMPAIGNS"},
+ {id:"scale",number:"04",tab:"FEATURE & SHORT FILMS",name:"Feature & Short Films",word:"SCALE",statement:"Move between the intimate and the immense. One character, one moment or an entire world can hold a story.",steps:["THE CHARACTER","THE STORY WORLD","THE FINAL FRAME"],detail:"Cinema changes scale without losing focus. Enter the combined film room to explore both feature and short-form storytelling.",room:"cinema",roomLabel:"ENTER THE CINEMA ROOM"}
 ];
 function DirectorLens({onOpen}){
  const [active,setActive]=useState(0);
@@ -51,16 +51,16 @@ function DirectorLens({onOpen}){
   });
   return()=>scope.revert();
  },[active]);
- return <section className="director-lens-section" aria-label="The Director's Lens">
-  <div className="director-lens-top"><div><div className="section-index">02 <span>/ TIME & PERSPECTIVE</span></div><p className="micro-label">THE DIRECTOR'S LENS / AN EXERCISE IN STORYTELLING</p><h2>Change the angle.<br/><em>Change the story.</em></h2></div><p className="director-lens-aside">A story can be entered from more than one direction. Choose a lens and see what changes.</p></div>
+ return <section className="director-lens-section" id="director-lens" aria-label="The Director's Lens">
+  <div className="director-lens-top"><div><div className="section-index">02 <span>/ FOUR CREATIVE WORLDS</span></div><p className="micro-label">THE DIRECTOR'S LENS / CHOOSE YOUR CREATIVE WORLD</p><h2>Change the angle.<br/><em>Enter the story.</em></h2></div><p className="director-lens-aside">Four creative worlds. Four distinct ways to investigate, interpret, persuade and imagine.</p></div>
   <div className="director-lens-console" ref={panelRef}>
-   <div className="director-lens-selector" role="tablist" aria-label="Choose a storytelling perspective">
-    {DIRECTOR_LENSES.map((item,i)=><button key={item.id} role="tab" aria-selected={active===i} className={active===i?"is-active":""} onClick={()=>setActive(i)}><span>{item.number}</span><strong>{item.name}</strong><b>↗</b></button>)}
+   <div className="director-lens-selector" role="tablist" aria-label="Choose an archive room">
+    {DIRECTOR_LENSES.map((item,i)=><button key={item.id} role="tab" aria-selected={active===i} className={active===i?"is-active":""} onClick={()=>setActive(i)}><span>{item.number}</span><strong>{item.tab}</strong><b>↗</b></button>)}
    </div>
-   <div className="director-lens-stage" key={lens.id}>
-    <div className="director-lens-orbit" aria-hidden="true"><span className="director-orbit-ring ring-one"/><span className="director-orbit-ring ring-two"/><span className="director-orbit-core">{lens.word}</span><i className="director-orbit-dot dot-one"/><i className="director-orbit-dot dot-two"/></div>
+   <div className={"director-lens-stage lens-"+lens.id} key={lens.id} data-lens={lens.id}>
+    <div className="director-lens-orbit" aria-hidden="true"><span className="director-orbit-ring ring-one"/><span className="director-orbit-ring ring-two"/><span className="director-orbit-core"><span>{lens.word}</span></span><i className="director-orbit-dot dot-one"/><i className="director-orbit-dot dot-two"/></div>
     <div className="director-lens-copy">
-     <div className="director-lens-meta director-lens-reveal"><span>SELECTED PERSPECTIVE / {lens.number}</span><span>SR · DIRECTOR'S STUDY</span></div>
+     <div className="director-lens-meta director-lens-reveal"><span>SELECTED WORLD / {lens.number}</span><span>SR · DIRECTOR'S STUDY</span></div>
      <h3 className="director-lens-reveal">{lens.name}</h3>
      <p className="director-lens-statement director-lens-reveal">{lens.statement}</p>
      <div className="director-sequence director-lens-reveal">{lens.steps.map((step,i)=><div className="director-sequence-step" key={step}><span>0{i+1}</span><strong>{step}</strong></div>)}</div>
@@ -68,14 +68,10 @@ function DirectorLens({onOpen}){
      <button className="director-lens-cta director-lens-reveal" onClick={()=>onOpen(lens.room)}>{lens.roomLabel} <span>↗</span></button>
     </div>
    </div>
-   <div className="director-lens-footer"><span>ONE ARCHIVE / FOUR WAYS TO SEE IT</span><span>USE THE INDEX TO CHANGE YOUR PERSPECTIVE <b>↓</b></span></div>
+   <div className="director-lens-footer"><span>ONE ARCHIVE / FOUR CREATIVE WORLDS</span><span>SELECT A WORLD TO ENTER <b>↓</b></span></div>
   </div>
  </section>
 }
-
-function EntranceGrid({onOpen}){return <section className="entrances-section" id="entrances"><div className="entrances-heading" data-sr-reveal><div><div className="section-index">02 <span>/ THE ARCHIVE DIRECTORY</span></div><p className="micro-label">FIVE DOORS. FIVE DISTINCT WORLDS.</p><h2>Choose your <em>entrance.</em></h2></div><p className="entrances-aside">Enter a room. Explore the work.<br/>Read at your own pace.</p></div>
-<div className="entrance-grid">{DEPARTMENTS.map((d,i)=><button className={"entrance-card entrance-"+d.key} data-sr-reveal key={d.key} onClick={()=>onOpen(d.key)}><span className="entrance-index">{d.navLabel}</span><span className="entrance-glyph" aria-hidden="true">{["◈","▤","✳","▰","◌"][i]}</span><span className="entrance-content"><span className="entrance-descriptor">{d.navLabel}</span><strong>{d.name}</strong><p>{d.descriptor}</p><span className="entrance-open">{d.enterLabel} <b>↘</b></span></span></button>)}</div>
-<div className="entrances-footer"><span>ALL WORKS ARE PRESENTED IN THEIR ORIGINAL LANGUAGE</span><span>THE ARCHIVE / SR</span></div></section>}
 function BatGuide({items,onOpen}){const [expanded,setExpanded]=useState(false);const [draft,setDraft]=useState("");const [messages,setMessages]=useState([{from:"guide",text:"Evening. I'm the Archive Guide. Tell me what you're looking for. I can search the files, find a department, or point you towards a story."}]);const [busy,setBusy]=useState(false);const messagesEnd=React.useRef(null);const panelRef=React.useRef(null);
 useEffect(()=>{messagesEnd.current?.scrollIntoView({behavior:"smooth",block:"end"})},[messages,busy]);
 useEffect(()=>{if(!expanded||!panelRef.current)return;const panel=panelRef.current;const scope=createScope({root:panel}).add(()=>{animate(panel,{opacity:[0,1],y:[18,0],scale:[.985,1],duration:360,ease:"out(3)"});animate([panel.querySelector("header"),panel.querySelector(".bat-guide-messages"),panel.querySelector(".bat-quick"),panel.querySelector(".bat-guide-form")],{opacity:[0,1],y:[12,0],delay:stagger(65),duration:390,ease:"out(3)"});});return()=>scope.revert()},[expanded]);
@@ -148,6 +144,13 @@ function DepartmentCollection({department,group,items,onBack,onRead}){
  <section className="language-group" data-sr-reveal><div className="language-heading"><span>01 / {group.field==="market"?"CAMPAIGNS":"COLLECTION"}</span><h3>{group.label}</h3><span>{works.length.toString().padStart(2,"0")} ENTRIES</span></div>{works.length?<div className="work-list">{works.map((work,i)=><button className="work-row" key={work.id} data-sr-reveal onClick={()=>onRead(work.id)}><span className="work-number">{String(i+1).padStart(2,"0")}</span><span className="work-title">{work.title}</span><span className="work-type">{department.short.toUpperCase()}</span><span className="work-arrow">↗</span></button>)}</div>:<p className="empty-group">No matching titles in this collection.</p>}</section></section>
  <footer className="dept-footer"><button onClick={onBack}>← BACK TO {department.short.toUpperCase()} COLLECTIONS</button><span>END OF COLLECTION / THE ARCHIVE</span></footer></main>
 }
+function CinemaHub({items,onOpen}){
+ const films=[{key:"feature",number:"01",name:"Feature Film Vault",description:"Feature-length story worlds, screenplays and development projects.",kind:"feature-film",mark:"FEATURE"},{key:"short",number:"02",name:"Short Film Room",description:"Contained stories, visual experiments and independent film treatments.",kind:"short-film",mark:"SHORT FORM"}];
+ return <main className="cinema-hub"><div className="dept-atmosphere"/><header className="subpage-nav" data-sr-reveal><button onClick={()=>onOpen("")}>← THE ARCHIVE</button><span>SWAYAM RANPISE <i>/</i> CINEMA</span><span>FEATURE & SHORT FILMS / INDEX</span></header>
+ <section className="cinema-hub-hero" data-sr-reveal><p className="micro-label">THE CINEMA ROOM / TWO FORMATS · ONE STORYTELLING PRACTICE</p><h1>Stories built<br/><em>for the frame.</em></h1><p>From contained short-form experiments to expansive feature-length worlds. Choose a format and enter the work.</p><div className="cinema-hub-meta"><span>01 / CHARACTER</span><span>02 / CONFLICT</span><span>03 / CONSEQUENCE</span></div></section>
+ <section className="cinema-format-grid">{films.map((film,i)=><button className={"cinema-format-card cinema-"+film.key} key={film.key} onClick={()=>onOpen(film.key)} data-sr-reveal><span className="cinema-format-index">{film.number} / {film.mark}</span><span className="cinema-format-glyph" aria-hidden="true">{i===0?"▰":"◌"}</span><strong>{film.name}</strong><p>{film.description}</p><span className="cinema-format-count">{String(items.filter(x=>x.kind===film.kind).length).padStart(2,"0")} PROJECTS <b>↗</b></span></button>)}</section>
+ <footer className="dept-footer"><button onClick={()=>onOpen("")}>← RETURN TO THE ARCHIVE</button><span>END OF CINEMA DIRECTORY / SR</span></footer></main>
+}
 function Reader({work,allItems,onBack,onNavigate,collectionRoute}){
  const [progress,setProgress]=useState(0);
  useEffect(()=>{const update=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;setProgress(max>0?Math.min(100,Math.max(0,window.scrollY/max*100)):0)};window.addEventListener("scroll",update,{passive:true});update();return()=>window.removeEventListener("scroll",update)},[work.id]);
@@ -166,5 +169,6 @@ const parts=route.split("/"),selected=parts[0]==="read"?items.find(x=>x.id===par
 if(loading)return <div className="loading-screen"><div className="loading-mark"><SRMark className="loading-emblem"/> <span>.</span></div><p>RETRIEVING THE ARCHIVE</p><div className="loading-line"/></div>;
 if(error)return <div className="loading-screen"><div className="loading-mark">SR<span>.</span></div><p>{error}</p><button onClick={()=>location.reload()}>RETRY</button></div>;
 if(selected)return <RevealPage key={route}><Reader work={selected} allItems={items} collectionRoute={group} onBack={()=>open(department?.key+(group?"/"+group.slug:""))} onNavigate={id=>open("read/"+id+"/"+(group?.slug||""))}/></RevealPage>;
+if(parts[0]==="cinema")return <RevealPage key={route}><CinemaHub items={items} onOpen={open}/></RevealPage>;
 if(department)return <RevealPage key={route}>{group?<DepartmentCollection department={department} group={group} items={deptItems} onBack={()=>open(department.key)} onRead={readWork}/>:<DepartmentHub department={department} items={deptItems} onBack={()=>open("")} onOpen={open}/>}</RevealPage>;
-return <RevealPage key="home"><div className="site-shell"><div className="film-grain" aria-hidden="true"/><Intro/><Manifesto/><DirectorLens onOpen={open}/><EntranceGrid onOpen={open}/><ContactCTA/><BatGuide items={items} onOpen={open}/><footer className="home-footer" data-sr-reveal><span>SWAYAM RANPISE © 2026</span><span>AN INDEPENDENT CREATIVE ARCHIVE</span><a href="#entrances">BACK TO THE ENTRANCES ↑</a></footer></div></RevealPage>}
+return <RevealPage key="home"><div className="site-shell"><div className="film-grain" aria-hidden="true"/><Intro/><Manifesto/><DirectorLens onOpen={open}/><ContactCTA/><BatGuide items={items} onOpen={open}/><footer className="home-footer" data-sr-reveal><span>SWAYAM RANPISE © 2026</span><span>AN INDEPENDENT CREATIVE ARCHIVE</span><a href="#director-lens">BACK TO THE DIRECTOR’S LENS ↑</a></footer></div></RevealPage>}
