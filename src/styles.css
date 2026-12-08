@@ -538,3 +538,31 @@ MIT License, Copyright (c) vikas7754 (Vikas), mRcOol7 (Nehal Chauhan) */
 .opening-copy,.opening-bottom,.opening-edge{position:relative;z-index:3}
 @media(max-width:760px){.bat-flight-background{opacity:.62}.bat-flight:nth-child(3n){display:none}.bat-flight{filter:drop-shadow(0 0 5px #c4a15c20)}}
 @media(prefers-reduced-motion:reduce){.bat-flight{animation:none;opacity:.12;translate:0 0}}
+
+
+/* SR collection architecture — clear language and market entry points */
+.collection-index,.brand-collection-index{margin:0 0 56px;padding:0 0 28px;border-bottom:1px solid #4b5861}
+.collection-index-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.collection-index-heading .micro-label{margin:0;color:#c4a15c}
+.collection-index-heading>span{font:8px var(--mono);letter-spacing:.14em;color:#9ca8b0}
+.collection-index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.collection-index-card{min-height:122px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:16px 17px;border:1px solid #4b5861;background:linear-gradient(145deg,#17222b,#080d12 78%);color:#eeeae0;text-decoration:none;transition:transform .25s,border-color .25s,background .25s,box-shadow .25s}
+.collection-index-card:hover,.collection-index-card:focus-visible{transform:translateY(-3px);border-color:#c4a15c;background:linear-gradient(145deg,#202c34,#090e13 78%);box-shadow:0 12px 32px #0008,0 0 18px #c4a15c12;outline:none}
+.collection-index-card>span{font:8px var(--mono);letter-spacing:.15em;color:#a7b0b5}
+.collection-index-card strong{font:500 clamp(16px,1.8vw,22px)/1.15 var(--display);letter-spacing:.015em;text-transform:uppercase;color:#f0eee8}
+.collection-index-card small{display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid #ffffff20;font:8px var(--mono);letter-spacing:.12em;color:#c4a15c}
+.collection-index-card small b{font-size:14px;font-weight:400}
+.language-group,.brand-market{scroll-margin-top:28px}
+.language-heading h3{max-width:100%;line-height:1.15}
+.brand-collection-index{margin:0 0 34px}
+.brand-collection-index .collection-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.brand-collection-index .collection-index-card{min-height:112px}
+.brand-collection-index .collection-index-card strong{font-size:clamp(19px,2.3vw,28px)}
+@media(max-width:760px){
+ .collection-index,.brand-collection-index{margin-bottom:38px;padding-bottom:22px}
+ .collection-index-grid{grid-template-columns:1fr;gap:8px}
+ .collection-index-card{min-height:94px;padding:13px 14px}
+ .collection-index-card strong{font-size:20px}
+ .brand-collection-index .collection-index-grid{grid-template-columns:1fr}
+ .collection-index-heading>span{font-size:7px;text-align:right}
+}
