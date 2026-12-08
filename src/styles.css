@@ -528,3 +528,13 @@ MIT License, Copyright (c) vikas7754 (Vikas), mRcOol7 (Nehal Chauhan) */
 .contact-circular-headline .contact-seal-center{width:76px;height:76px;font-size:30px}
 @media(max-width:760px){.contact-circular-headline{margin-top:20px}.contact-circular-headline .circular-text{width:270px!important;height:270px!important}.contact-circular-headline .circular-text__letter{font-size:10px!important}.contact-circular-headline .contact-seal-center{width:58px;height:58px;font-size:24px}}
 @media(prefers-reduced-motion:reduce){.contact-circular-seal .circular-text{filter:none}}
+
+
+/* SR bat-flight background — original bat silhouettes, replacing shard particles */
+.bat-flight-background{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;color:#c4a15c;opacity:.9;mask-image:linear-gradient(180deg,transparent 0%,#000 12%,#000 82%,transparent 100%)}
+.bat-flight{position:absolute;left:var(--bat-x);top:var(--bat-y);width:var(--bat-size);height:auto;opacity:var(--bat-opacity);filter:drop-shadow(0 0 8px #c4a15c24);animation:sr-bat-cross var(--bat-duration) linear var(--bat-delay) infinite, sr-bat-wing 1.1s ease-in-out infinite alternate;transform-origin:center}
+@keyframes sr-bat-cross{0%{translate:-12vw 0;rotate:-7deg;scale:.82}25%{rotate:4deg}50%{translate:8vw -18px;scale:1.08}75%{rotate:-3deg}100%{translate:34vw 12px;rotate:8deg;scale:.9}}
+@keyframes sr-bat-wing{from{filter:drop-shadow(0 0 3px #c4a15c18)}to{filter:drop-shadow(0 0 10px #c4a15c40)}}
+.opening-copy,.opening-bottom,.opening-edge{position:relative;z-index:3}
+@media(max-width:760px){.bat-flight-background{opacity:.62}.bat-flight:nth-child(3n){display:none}.bat-flight{filter:drop-shadow(0 0 5px #c4a15c20)}}
+@media(prefers-reduced-motion:reduce){.bat-flight{animation:none;opacity:.12;translate:0 0}}
