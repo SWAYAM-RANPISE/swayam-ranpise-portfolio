@@ -49,21 +49,36 @@ const send=(raw)=>{const q=String(raw||"").trim();if(!q||busy)return;setMessages
 const quick=[{label:"Find a documentary",q:"documentary scripts"},{label:"Search the archive",q:"What is in the archive?"},{label:"Recommend a story",q:"Surprise me with a story"},{label:"Brand concepts",q:"brand studio"},{label:"Languages",q:"What languages are available?"},{label:"Contact",q:"contact Swayam"}];
 return <div className={"bat-guide "+(expanded?"is-open":"")}><button className="bat-guide-launch" aria-label={expanded?"Close Archive Guide":"Open Archive Guide"} onClick={()=>setExpanded(v=>!v)}><span className="bat-guide-avatar"><svg viewBox="0 0 100 110" role="img" aria-label="Cinematic masked night guardian"><defs><linearGradient id="cowl" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#64717a"/><stop offset=".35" stopColor="#222b32"/><stop offset="1" stopColor="#050709"/></linearGradient><linearGradient id="jaw" x1="0" y1="0" x2="0" y2="1"><stop stopColor="#d0a783"/><stop offset="1" stopColor="#765a49"/></linearGradient><linearGradient id="cape" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#35414a"/><stop offset="1" stopColor="#080b0e"/></linearGradient></defs><path d="M8 105 L17 72 L27 59 L73 59 L83 72 L92 105Z" fill="url(#cape)" stroke="#8d784e" strokeWidth="1.2"/><path d="M23 65 L28 56 L72 56 L77 65 L70 78 L30 78Z" fill="#202a31" stroke="#69747c"/><path d="M22 34 L14 3 L37 21 L63 21 L86 3 L78 37 L76 57 L66 75 L50 83 L34 75 L24 57Z" fill="url(#cowl)" stroke="#87919a" strokeWidth="1.4"/><path d="M23 34 L19 11 L35 25 M77 34 L81 11 L65 25" fill="none" stroke="#0a0d10" strokeWidth="4"/><path d="M23 43 Q36 35 49 43 Q63 35 77 43 L72 56 Q62 61 50 58 Q37 61 28 56Z" fill="#080b0e"/><path d="M28 45 L43 43 L39 49 L29 49Z M57 43 L72 45 L71 49 L61 49Z" fill="#d5c7a5"/><path d="M43 45 L50 42 L57 45 L54 51 L50 53 L46 51Z" fill="#11171b"/><path d="M29 58 Q50 64 71 58 L67 74 Q50 88 33 74Z" fill="url(#jaw)" stroke="#4d4037" strokeWidth="1"/><path d="M38 70 Q50 73 62 70" fill="none" stroke="#3d3029" strokeWidth="2"/><path d="M28 81 L50 89 L72 81 L82 104 L18 104Z" fill="#11171c" stroke="#5d6870"/><path d="M37 82 L50 91 L63 82" fill="none" stroke="#b18a4d" strokeWidth="2"/></svg></span><span className="bat-guide-launch-label">THE ARCHIVE GUIDE</span><span className="bat-guide-pulse"/></button>
 {expanded&&<section className="bat-guide-panel" aria-label="Archive Guide chat"><header><div><span className="bat-guide-mini">SR / MANUSCRIPT ARCHIVE SYSTEM</span><strong>The Archive Guide</strong><small>ARCHIVE INTELLIGENCE · ONLINE</small></div><button onClick={()=>setExpanded(false)} aria-label="Close chat">×</button></header><div className="bat-guide-messages" aria-live="polite">{messages.map((m,i)=><div className={"bat-message "+m.from} key={i}><p>{m.text}</p>{m.actions?.length>0&&<div className="bat-actions">{m.actions.map((a,j)=><button key={j} onClick={a.run}>{a.label} ↗</button>)}</div>}</div>)}{busy&&<div className="bat-message guide bat-typing"><p>Searching the archive<span> · · ·</span></p></div>}<div ref={messagesEnd}/></div><div className="bat-quick">{quick.map(x=><button key={x.q} onClick={()=>send(x.q)}>{x.label}</button>)}</div><form className="bat-guide-form" onSubmit={e=>{e.preventDefault();send(draft)}}><input value={draft} onChange={e=>setDraft(e.target.value)} placeholder="Ask about a story, subject or department…" aria-label="Message the Archive Guide"/><button type="submit" aria-label="Send message" disabled={busy||!draft.trim()}>↗</button></form><p className="bat-guide-note">LOCAL ARCHIVE SEARCH · NO LIVE AI CONNECTION</p></section>}</div>}
-function ContactCTA(){return <section className="contact-cta" id="contact">
+/* From Uiverse.io by mRcOol7 - https://uiverse.io/mRcOol7/wet-bullfrog-66
+MIT License, Copyright (c) vikas7754 (Vikas), mRcOol7 (Nehal Chauhan) */
+function SRSocialIcon({type}){switch(type){
+case "instagram":return <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="9" fill="none" stroke="currentColor" strokeWidth="3"/><circle cx="20" cy="20" r="7" fill="none" stroke="currentColor" strokeWidth="3"/><circle cx="29" cy="11" r="2" fill="currentColor"/></svg>;
+case "x":return <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 6h8.5l17.5 28h-8.5L7 6Zm0 28L31 6M7 6l17.5 28" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="square"/></svg>;
+case "reddit":return <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 15c-3 0-5 2-5 5v3c0 6 5 10 12 10s12-4 12-10v-3c0-3-2-5-5-5-3-3-7-4-11-3l2-7 7 2" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"/><circle cx="15" cy="22" r="2" fill="currentColor"/><circle cx="25" cy="22" r="2" fill="currentColor"/><path d="M15 27c3 2 7 2 10 0" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/><circle cx="31" cy="11" r="3" fill="none" stroke="currentColor" strokeWidth="2"/></svg>;
+case "substack":return <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 8h26M7 14h26M9 19h22v17L20 29 9 36V19Z" fill="none" stroke="currentColor" strokeWidth="3" strokeLinejoin="round"/></svg>;
+case "wattpad":return <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 8h7l5 16 5-12 5 12 6-16h7L29 34h-5l-5-12-5 12h-5L5 8Z" fill="currentColor"/></svg>;
+case "linkedin":return <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 15h6v18H8zM11 7a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM19 15h6v2.5c1.2-2 3-3 5.5-3 4.5 0 6.5 3 6.5 8V33h-6v-9c0-2.5-.8-4-3-4s-3 1.5-3 4v9h-6V15Z" fill="currentColor"/></svg>;
+default:return <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="8" width="32" height="24" rx="3" fill="none" stroke="currentColor" strokeWidth="2.8"/><path d="m6 11 14 11 14-11" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinejoin="round"/></svg>;
+}}
+function SRSocialTooltip({type,label,handle,href,note}){return <a className="sr-tip-container" href={href} target={type==="email"?"_self":"_blank"} rel={type==="email"?undefined:"noopener noreferrer"} aria-label={label+" — "+handle}>
+<div className="sr-tip-card"><div className="sr-tip-profile"><div className="sr-tip-user"><div className="sr-tip-avatar">{label.slice(0,2).toUpperCase()}</div><div className="sr-tip-details"><div className="sr-tip-name">{label}</div><div className="sr-tip-handle">{handle}</div></div></div><div className="sr-tip-about">{note}</div></div></div>
+<div className="sr-tip-link"><div className="sr-tip-layer"><span/><span/><span/><span/><span className="sr-tip-brand"><SRSocialIcon type={type}/></span></div><span className="sr-tip-caption">{label}</span></div>
+</a>}
+function ContactCTA(){const socials=[
+{type:"instagram",label:"Instagram",handle:"@SWAYAM_RANPISE_",href:"https://www.instagram.com/swayam_ranpise_/?hl=en",note:"CREATOR PROFILE"},
+{type:"x",label:"X",handle:"@SWAYAMRANPISE31",href:"https://x.com/SWAYAMRANPISE31",note:"SOCIAL PROFILE"},
+{type:"reddit",label:"Reddit",handle:"u/SXVIII",href:"https://www.reddit.com/user/SXVIII/",note:"COMMUNITY PROFILE"},
+{type:"substack",label:"Substack",handle:"@SWAYAMWRITES",href:"https://substack.com/@swayamwrites",note:"WRITING & NEWSLETTER"},
+{type:"wattpad",label:"Wattpad",handle:"RANPISESWAYAM",href:"https://www.wattpad.com/user/RanpiseSwayam",note:"STORYTELLING PROFILE"},
+{type:"linkedin",label:"LinkedIn",handle:"/in/ranpise-swayam",href:"https://www.linkedin.com/in/ranpise-swayam-31872b219/",note:"PROFESSIONAL PROFILE"},
+{type:"email",label:"Email",handle:"SWAYAMRANPISE.IN31@GMAIL.COM",href:"mailto:swayamranpise.in31@gmail.com",note:"DIRECT CONTACT"}
+];return <section className="contact-cta" id="contact">
 <div className="contact-cta-inner">
 <div className="contact-cta-heading"><p className="micro-label">THE NEXT STORY STARTS HERE</p><h2>Have an idea?<br/><em>Let's build its world.</em></h2></div>
 <div className="contact-cta-details"><p>For documentary commissions, advertising projects, editorial assignments, screenwriting and creative collaborations.</p>
-<a href="mailto:swayamranpise.in31@gmail.com">SWAYAMRANPISE.IN31@GMAIL.COM <span>↗</span></a>
-<a href="https://www.linkedin.com/in/ranpise-swayam-31872b219/" target="_blank" rel="noopener noreferrer">LINKEDIN PROFILE <span>↗</span></a>
-<div className="contact-socials" aria-label="Social profiles">
-<div className="contact-socials-label">ELSEWHERE ON THE INTERNET</div>
-<div className="contact-socials-grid">
-<a href="https://www.instagram.com/swayam_ranpise_/?hl=en" target="_blank" rel="noopener noreferrer">INSTAGRAM <span>@SWAYAM_RANPISE_ ↗</span></a>
-<a href="https://x.com/SWAYAMRANPISE31" target="_blank" rel="noopener noreferrer">X <span>@SWAYAMRANPISE31 ↗</span></a>
-<a href="https://www.reddit.com/user/SXVIII/" target="_blank" rel="noopener noreferrer">REDDIT <span>u/SXVIII ↗</span></a>
-<a href="https://substack.com/@swayamwrites" target="_blank" rel="noopener noreferrer">SUBSTACK <span>@SWAYAMWRITES ↗</span></a>
-<a href="https://www.wattpad.com/user/RanpiseSwayam" target="_blank" rel="noopener noreferrer">WATTPAD <span>RANPISESWAYAM ↗</span></a>
-</div>
+<div className="contact-socials" aria-label="Social profiles and direct contact">
+<div className="contact-socials-label">ELSEWHERE ON THE INTERNET / DIRECT CONTACT</div>
+<div className="contact-socials-grid">{socials.map(item=><SRSocialTooltip key={item.type} {...item}/>)}</div>
 </div>
 <p className="contact-cta-signoff">SWAYAM RANPISE / INDEPENDENT WRITER</p></div>
 </div></section>}
