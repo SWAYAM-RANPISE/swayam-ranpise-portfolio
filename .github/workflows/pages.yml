@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
       - name: Install dependencies
-        run: npm install
+        run: npm install --include=optional
       - name: Build React application
         run: npm run build
       - uses: actions/configure-pages@v5
