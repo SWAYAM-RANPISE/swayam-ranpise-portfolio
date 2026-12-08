@@ -68,3 +68,6 @@
   .sr-reveal-enabled [data-sr-reveal]{opacity:1!important;transform:none!important;will-change:auto!important}
   .sr-name-char{will-change:auto}
 }
+
+/* Anime.js owns the Archive Guide entrance and message reveals */
+.bat-guide-panel.sr-anime-panel{animation:none!important;transform-origin:100% 100%}

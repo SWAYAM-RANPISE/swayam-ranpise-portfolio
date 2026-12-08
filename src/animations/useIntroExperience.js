@@ -49,61 +49,61 @@ export function useIntroExperience(rootRef) {
             .add(root.querySelector(".opening-overline"), {
               opacity: [0, 1],
               translateY: [14, 0],
-              duration: 700
+              duration: 850
             }, 0)
             .add(root.querySelector(".batman-grid"), {
               opacity: [0, 1],
-              duration: 1300
+              duration: 1600
             }, 0)
             .add(root.querySelector(".batman-beam"), {
               opacity: [0, 0.52],
-              duration: 1500
-            }, 350)
+              duration: 1800
+            }, 500)
             .add(root.querySelector(".batman-crest"), {
               opacity: [0, 0.105],
-              duration: 1450
-            }, 500)
+              duration: 1900
+            }, 900)
             .add(root.querySelectorAll(".bat-flight"), {
               opacity: [0, 0.22],
               scale: [0.72, 1],
-              delay: stagger(65),
-              duration: 800
-            }, 950)
+              delay: stagger(85),
+              duration: 1100
+            }, 1800)
             .add(root.querySelectorAll(".name-first .sr-name-char"), {
               opacity: [0, 1],
               translateY: [58, 0],
               rotateX: [-42, 0],
-              delay: stagger(72),
-              duration: 850
-            }, 1450)
+              delay: stagger(92),
+              duration: 1100
+            }, 2800)
             .add(root.querySelectorAll(".name-last .sr-name-char"), {
               opacity: [0, 1],
               translateY: [58, 0],
               rotateX: [-42, 0],
-              delay: stagger(72),
-              duration: 850
-            }, 2050)
+              delay: stagger(92),
+              duration: 1100
+            }, 4200)
             .add(root.querySelector(".opening-rule span"), {
               width: ["0%", "100%"],
               opacity: [0, 1],
-              duration: 950
-            }, 2850)
+              duration: 1100
+            }, 5900)
             .add(root.querySelector(".opening-role"), {
               opacity: [0, 1],
               translateY: [18, 0],
-              duration: 700
-            }, 3150)
+              duration: 850
+            }, 6800)
             .add(root.querySelector(".opening-disciplines"), {
               opacity: [0, 1],
               translateY: [18, 0],
-              duration: 700
-            }, 3400)
+              duration: 850
+            }, 7350)
             .add([root.querySelector(".opening-bottom"), root.querySelector(".opening-edge")], {
               opacity: [0, 1],
               translateY: [12, 0],
-              duration: 700
-            }, 3750)
-            .call(finish, 4550);
+              duration: 800
+            }, 8200)
+            .call(finish, 9200);
         } else {
           timeline
             .add(root.querySelector(".opening-overline"), {
@@ -133,7 +133,7 @@ export function useIntroExperience(rootRef) {
               translateY: [8, 0],
               duration: 350
             }, 760)
-            .call(finish, 1250);
+            .call(finish, 1850);
         }
       });
     } catch (error) {
