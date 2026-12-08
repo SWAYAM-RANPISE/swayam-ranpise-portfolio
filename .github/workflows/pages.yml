@@ -20,6 +20,8 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install --include=optional
+      - name: Ensure Rollup platform binary is installed
+        run: npm install --no-save @rollup/rollup-linux-x64-gnu@$(node -p "require('rollup/package.json').version")
       - name: Build React application
         run: npm run build
       - uses: actions/configure-pages@v5
