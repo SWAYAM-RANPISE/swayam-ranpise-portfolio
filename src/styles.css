@@ -522,5 +522,9 @@ MIT License, Copyright (c) vikas7754 (Vikas), mRcOol7 (Nehal Chauhan) */
 .contact-seal-center{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #c4a15c66;border-radius:50%;color:#e8e2d5;font:600 20px var(--display);letter-spacing:-.08em;text-shadow:0 0 18px #c4a15c66}
 .contact-circular-seal .circular-text__letter{font-family:var(--mono);letter-spacing:.12em}
 .contact-circular-seal .circular-text__line{inset:1.25em}
-@media(max-width:760px){.contact-circular-seal{margin-top:28px}.contact-circular-seal .circular-text{width:132px!important;height:132px!important}.contact-seal-center{width:42px;height:42px;font-size:18px}}
+.contact-circular-headline{display:flex;justify-content:center;align-items:center;margin:28px auto 0;max-width:100%}
+.contact-circular-headline .circular-text{width:340px!important;height:340px!important}
+.contact-circular-headline .circular-text__letter{font-size:13px!important;letter-spacing:.08em}
+.contact-circular-headline .contact-seal-center{width:76px;height:76px;font-size:30px}
+@media(max-width:760px){.contact-circular-headline{margin-top:20px}.contact-circular-headline .circular-text{width:270px!important;height:270px!important}.contact-circular-headline .circular-text__letter{font-size:10px!important}.contact-circular-headline .contact-seal-center{width:58px;height:58px;font-size:24px}}
 @media(prefers-reduced-motion:reduce){.contact-circular-seal .circular-text{filter:none}}
