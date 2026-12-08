@@ -60,7 +60,7 @@ case "wattpad":return <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 8h
 case "linkedin":return <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 15h6v18H8zM11 7a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM19 15h6v2.5c1.2-2 3-3 5.5-3 4.5 0 6.5 3 6.5 8V33h-6v-9c0-2.5-.8-4-3-4s-3 1.5-3 4v9h-6V15Z" fill="currentColor"/></svg>;
 default:return <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="8" width="32" height="24" rx="3" fill="none" stroke="currentColor" strokeWidth="2.8"/><path d="m6 11 14 11 14-11" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinejoin="round"/></svg>;
 }}
-function SRSocialTooltip({type,label,handle,href,note}){return <a className="sr-tip-container" href={href} target={type==="email"?"_self":"_blank"} rel={type==="email"?undefined:"noopener noreferrer"} aria-label={label+" — "+handle}>
+function SRSocialTooltip({type,label,handle,href,note}){return <a className={"sr-tip-container sr-tip-"+type} href={href} target={type==="email"?"_self":"_blank"} rel={type==="email"?undefined:"noopener noreferrer"} aria-label={label+" — "+handle}>
 <div className="sr-tip-card"><div className="sr-tip-profile"><div className="sr-tip-user"><div className="sr-tip-avatar">{label.slice(0,2).toUpperCase()}</div><div className="sr-tip-details"><div className="sr-tip-name">{label}</div><div className="sr-tip-handle">{handle}</div></div></div><div className="sr-tip-about">{note}</div></div></div>
 <div className="sr-tip-link"><div className="sr-tip-layer"><span/><span/><span/><span/><span className="sr-tip-brand"><SRSocialIcon type={type}/></span></div><span className="sr-tip-caption">{label}</span></div>
 </a>}
