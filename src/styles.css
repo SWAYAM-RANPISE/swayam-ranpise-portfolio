@@ -514,3 +514,13 @@ MIT License, Copyright (c) vikas7754 (Vikas), mRcOol7 (Nehal Chauhan) */
 @media(max-width:760px){.contact-socials-grid{grid-template-columns:repeat(4,minmax(58px,1fr));gap:28px 10px;padding-top:24px}.sr-tip-card{width:205px}.sr-tip-container:hover .sr-tip-card,.sr-tip-container:focus-visible .sr-tip-card{top:-145px}}
 @media(max-width:420px){.contact-socials-grid{grid-template-columns:repeat(3,minmax(58px,1fr));gap:30px 8px}.sr-tip-container{height:72px}}
 @media(prefers-reduced-motion:reduce){.sr-tip-container,.sr-tip-card,.sr-tip-layer,.sr-tip-layer>span,.sr-tip-caption{transition:none}}
+
+
+/* CircularText integration — contact section signature seal */
+.contact-circular-seal{display:flex;justify-content:flex-start;align-items:center;margin-top:34px;padding-left:4px}
+.contact-circular-seal .circular-text{filter:drop-shadow(0 0 18px #c4a15c18)}
+.contact-seal-center{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #c4a15c66;border-radius:50%;color:#e8e2d5;font:600 20px var(--display);letter-spacing:-.08em;text-shadow:0 0 18px #c4a15c66}
+.contact-circular-seal .circular-text__letter{font-family:var(--mono);letter-spacing:.12em}
+.contact-circular-seal .circular-text__line{inset:1.25em}
+@media(max-width:760px){.contact-circular-seal{margin-top:28px}.contact-circular-seal .circular-text{width:132px!important;height:132px!important}.contact-seal-center{width:42px;height:42px;font-size:18px}}
+@media(prefers-reduced-motion:reduce){.contact-circular-seal .circular-text{filter:none}}
