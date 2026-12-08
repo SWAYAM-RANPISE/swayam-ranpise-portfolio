@@ -566,3 +566,20 @@ MIT License, Copyright (c) vikas7754 (Vikas), mRcOol7 (Nehal Chauhan) */
  .brand-collection-index .collection-index-grid{grid-template-columns:1fr}
  .collection-index-heading>span{font-size:7px;text-align:right}
 }
+
+/* Language and market collection directory */
+.department-hub-list{padding-top:58px}
+.department-hub-list .collection-index{margin:0;padding:0}
+.department-hub-list .collection-index-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.department-hub-list .collection-index-card{width:100%;min-height:168px;text-align:left;cursor:pointer;font:inherit;appearance:none;-webkit-appearance:none}
+.department-hub-list .collection-index-card strong{font-size:clamp(17px,2vw,25px);line-height:1.25}
+.department-hub-list .collection-index-card small{font-size:9px}
+.department-hub-list .collection-index-card:focus-visible{outline:2px solid #c4a15c;outline-offset:4px}
+.dept-documentary .department-hub-list .collection-index-card,
+.dept-editorial .department-hub-list .collection-index-card,
+.dept-brand .department-hub-list .collection-index-card{border-color:#59636c}
+.dept-brand .department-hub-list .collection-index-card{background:linear-gradient(145deg,#1c282f,#080d12 78%)}
+.dept-brand .department-hub-list .collection-index-card strong{color:#f1eee7}
+.department-page .dept-hero h1{max-width:1100px}
+.department-page .dept-hero{overflow:hidden}
+@media(max-width:760px){.department-hub-list{padding-top:34px}.department-hub-list .collection-index-grid{grid-template-columns:1fr}.department-hub-list .collection-index-card{min-height:132px}.department-page .dept-hero h1{font-size:clamp(42px,10vw,70px)}}
