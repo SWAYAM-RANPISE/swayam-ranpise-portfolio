@@ -16,8 +16,9 @@ export default function RevealPage({ children }) {
     let scope;
     try {
       root.classList.add("sr-reveal-enabled");
+      // Fail open: manuscript content must remain visible if the observer or
+      // animation library does not run. Animation is progressive enhancement.
       targets.forEach((element) => {
-        element.style.opacity = "0";
         element.style.willChange = "opacity, transform";
       });
 
@@ -26,12 +27,18 @@ export default function RevealPage({ children }) {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) return;
             observer.unobserve(entry.target);
-            animate(entry.target, {
-              opacity: [0, 1],
-              y: [26, 0],
-              duration: 820,
-              ease: "out(3)"
-            });
+            try {
+              animate(entry.target, {
+                opacity: [0, 1],
+                y: [26, 0],
+                duration: 820,
+                ease: "out(3)"
+              });
+            } catch (error) {
+              entry.target.style.opacity = "1";
+              entry.target.style.transform = "none";
+              console.error("SR reveal animation fallback:", error);
+            }
           });
         }, {
           threshold: 0.12,
