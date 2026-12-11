@@ -13,6 +13,40 @@ const DEPARTMENTS=[
 {key:"feature",kind:"feature-film",name:"The Feature Film Vault",short:"Feature Films",descriptor:"Original feature projects, screenplay worlds and development dossiers.",navLabel:"04 / LONG FORM",enterLabel:"ENTER THE VAULT",code:"F-04",intro:"Feature-length story worlds, screenplays and development projects.",groups:[{slug:"feature-film-projects",label:"Feature Film Projects",field:"section",value:"Feature Film"}]},
 {key:"short",kind:"short-film",name:"The Short Film Room",short:"Short Films",descriptor:"Contained stories, visual experiments and independent film treatments.",navLabel:"05 / SHORT FORM",enterLabel:"VIEW FILMS",code:"S-05",intro:"Short-form cinema built on atmosphere, character, tension and visual storytelling.",groups:[{slug:"short-film-projects",label:"Short Film Projects",field:"section",value:"Short Film"}]}
 ];
+const STORYBOARD_ASSETS={
+// YouTube documentary storyboards — English
+"42bafc9a1d098113a384e0e97fe00e5e":{src:"storyboards/youtube/english/NVIDIA%20RISE.jpeg"},
+"42bafc9a1d0981ec948acb8c305e2cd0":{src:"storyboards/youtube/english/NVIDIA%20LEAK.jpeg"},
+"42bafc9a1d098184b374ed2da0945d14":{src:"storyboards/youtube/english/Balckrock.jpeg"},
+"42bafc9a1d0981efae59faa189a2c6fe":{src:"storyboards/youtube/english/WEWORK.jpeg"},
+"42bafc9a1d098182a328c7dc11cee786":{src:"storyboards/youtube/english/LONELINESS.jpeg"},
+"42bafc9a1d0981ccba03c241e6d81d9d":{src:"storyboards/youtube/english/UPI.jpeg"},
+"42bafc9a1d098154b458d6601fa44da6":{src:"storyboards/youtube/english/UK.jpeg"},
+"42bafc9a1d098167a979e30c5eec9aa5":{src:"storyboards/youtube/english/ATTENSION%20ECONOMY.jpeg"},
+"42bafc9a1d0981e4b062c695e8367530":{src:"storyboards/youtube/english/THE%20HUNT.jpeg"},
+"42bafc9a1d09812fa555d5f5ffef2b01":{src:"storyboards/youtube/english/USA.jpeg"},
+"42bafc9a1d09812c80f9c6470458799c":{src:"storyboards/youtube/english/STASI.jpeg"},
+// YouTube documentary storyboards — Hinglish
+"42bafc9a1d098111ae32ce550b56a7bd":{src:"storyboards/youtube/Hinglish/RAW.jpeg"},
+"42bafc9a1d0981cf9ac9db395035f672":{src:"storyboards/youtube/Hinglish/VIJAY%20.jpeg"},
+"42bafc9a1d09818ab296e18324424875":{src:"storyboards/youtube/Hinglish/SRK.jpeg"},
+"42bafc9a1d0981038387f9b9e73a260c":{src:"storyboards/youtube/Hinglish/INDIA%20GROWTH.jpeg"},
+"42bafc9a1d0981cab457f6393ca73e06":{src:"storyboards/youtube/Hinglish/Modern%20men.jpeg"},
+"42bafc9a1d0981718c54c52c69788955":{src:"storyboards/youtube/Hinglish/Nokia.jpeg"},
+"42bafc9a1d098179b579e240f7b3742a":{src:"storyboards/youtube/Hinglish/AI%20WAR.jpeg"},
+// YouTube documentary storyboards — Marathi
+"42bafc9a1d0981d78791f340cde0eb17":{src:"storyboards/youtube/marathi/NCP%20SP.jpeg"},
+"42bafc9a1d0981faa20ed9098d218d0a":{src:"storyboards/youtube/marathi/Rohit%20.jpeg"},
+"42bafc9a1d098113897ad36ecfad9142":{src:"storyboards/youtube/marathi/PUNE.jpeg"},
+// Commercial advertising storyboards
+"42bafc9a1d0981c99bb1cfb164b998b2":{src:"storyboards/brands/01-amul-yeh-apna-hai.png"},
+"42bafc9a1d0981a0822ddc532d1eac78":{src:"storyboards/brands/02-nerolac-rang-badalte-hain.png"},
+"42bafc9a1d09813888e6ef0e75673086":{src:"storyboards/brands/03-zomato-apno-ka-saath.png"},
+"42bafc9a1d09818f9d4fde40abca1f6d":{src:"storyboards/brands/04-range-rover-sport-the-chase.png"},
+"42bafc9a1d0981b09483e0384c7269d2":{src:"storyboards/brands/05-apple-big-cinema-small-camera.png"},
+"42bafc9a1d098150ae05c98c125485b9":{src:"storyboards/brands/06-amazon-the-neighborhood-route.png"},
+"42bafc9a1d0981bb8a1ffe63c3b9261c":{src:"storyboards/brands/07-durex-a-christmas-surprise.png"}
+};
 function safeMarkup(raw){
  let s=String(raw||"").replace(/\r/g,"").replace(/<callout\b[^>]*>/gi,"\n\n<div class='manuscript-callout'>").replace(/<\/callout>/gi,"</div>\n\n").replace(/<table-of-contents\s*\/?>/gi,"").replace(/<page url="([^"]+)">([\s\S]*?)<\/page>/gi,"$2").replace(/<b>/gi,"**").replace(/<\/b>/gi,"**").replace(/<i>/gi,"*").replace(/<\/i>/gi,"*").replace(/<br\s*\/?>/gi,"\n");
  return DOMPurify.sanitize(marked.parse(s,{gfm:true,breaks:true}),{USE_PROFILES:{html:true},ADD_ATTR:["target","rel","class"]});
@@ -162,9 +196,11 @@ function Reader({work,allItems,onBack,onNavigate,collectionRoute}){
  useEffect(()=>{const update=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;setProgress(max>0?Math.min(100,Math.max(0,window.scrollY/max*100)):0)};window.addEventListener("scroll",update,{passive:true});update();return()=>window.removeEventListener("scroll",update)},[work.id]);
  const collection=allItems.filter(item=>item.kind===work.kind&&(!collectionRoute||item[collectionRoute.field]===collectionRoute.value));
  const index=collection.findIndex(item=>item.id===work.id),prev=collection[index-1],next=collection[index+1],department=DEPARTMENTS.find(d=>d.kind===work.kind),label={"documentary":"DOCUMENTARY SCRIPT","editorial":"EDITORIAL ARTICLE","brand":"BRAND CAMPAIGN","feature-film":"FEATURE FILM","short-film":"SHORT FILM"}[work.kind];
+ const storyboard=STORYBOARD_ASSETS[work.id];
  return <main className={"reader-page reader-"+work.kind}><div className="reading-progress"><span style={{width:progress+"%"}}/></div><header className="reader-nav"><button onClick={onBack}>← BACK TO {department?.short.toUpperCase()}</button><span>SR / BATMAN-INSPIRED ARCHIVE</span><span>{label}</span></header>
  <section className="reader-title-scene" data-sr-reveal><div className="reader-title-watermark">{work.kind==="documentary"?"RECORD / EVIDENCE":work.kind==="editorial"?"IDEAS / CULTURE":work.kind==="brand"?"CAMPAIGN / CONCEPT":"CINEMA / STORY"}</div><div className="reader-title-meta"><span>{work.section} / {work.market}</span><span>MANUSCRIPT NO. {String(index+1).padStart(2,"0")}</span></div><p className="micro-label">{label} · ORIGINAL MANUSCRIPT</p><h1>{work.title}</h1><div className="reader-title-foot"><span>SWAYAM RANPISE</span><span>READ THE FULL WORK ↓</span></div></section>
- <section className="reader-body-wrap" data-sr-reveal><aside className="reader-side-note"><span>CASE FILE / {String(index+1).padStart(2,"0")}</span><b>SR.</b><span>{work.kind.toUpperCase()}</span></aside><article className="reader-body" dangerouslySetInnerHTML={{__html:safeMarkup(work.body)}}/></section>
+ {storyboard&&<section className="reader-storyboard" data-sr-reveal><div className="reader-storyboard-heading"><span>VISUAL DEVELOPMENT / STORYBOARD</span><span>PRODUCTION REFERENCE</span></div><figure><img src={BASE+storyboard.src} alt={"Storyboard for "+work.title} loading="lazy"/><figcaption><span>STORYBOARD / {label}</span><span>{work.title}</span></figcaption></figure></section>
+ }<section className="reader-body-wrap" data-sr-reveal><aside className="reader-side-note"><span>CASE FILE / {String(index+1).padStart(2,"0")}</span><b>SR.</b><span>{work.kind.toUpperCase()}</span></aside><article className="reader-body" dangerouslySetInnerHTML={{__html:safeMarkup(work.body)}}/></section>
  <nav className="reader-pagination" data-sr-reveal><button disabled={!prev} onClick={()=>prev&&onNavigate(prev.id)}><span>PREVIOUS WORK</span><b>{prev?.title||"—"}</b></button><button disabled={!next} onClick={()=>next&&onNavigate(next.id)}><span>NEXT WORK</span><b>{next?.title||"—"}</b></button></nav>
  <footer className="reader-footer"><button onClick={onBack}>← RETURN TO THE COLLECTION</button><span>END OF FILE / SR ARCHIVE</span></footer></main>
 }
