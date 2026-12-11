@@ -678,3 +678,13 @@ MIT License, Copyright (c) vikas7754 (Vikas), mRcOol7 (Nehal Chauhan) */
 .cinema-hub .dept-footer{position:relative;z-index:1}
 @media(max-width:650px){.cinema-hub{padding-inline:18px}.cinema-hub-hero{padding-top:90px}.cinema-hub-meta{gap:14px;font-size:7px}.cinema-format-grid{grid-template-columns:1fr;gap:10px;margin-bottom:50px}.cinema-format-card{min-height:280px}.cinema-format-glyph{margin:25px 0 20px}}
 @media(prefers-reduced-motion:reduce){.director-orbit-ring,.director-orbit-core,.director-orbit-core:before,.director-orbit-dot{animation:none!important}}
+
+
+/* STORYBOARD PLATES — documentary and advertising reader attachments */
+.reader-storyboard{position:relative;z-index:1;width:min(1180px,100%);margin:0 auto;padding:clamp(28px,5vw,64px) clamp(20px,5vw,64px) 0;color:#d9dfe2}
+.reader-storyboard-heading{display:flex;justify-content:space-between;gap:18px;padding:0 0 12px;border-bottom:1px solid #c4a15c66;color:#c4a15c;font:8px var(--mono);letter-spacing:.15em}
+.reader-storyboard figure{margin:18px 0 0;border:1px solid #68778266;background:linear-gradient(145deg,#111a20,#05080b);box-shadow:0 24px 70px #0008;overflow:hidden}
+.reader-storyboard img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;background:#05080b}
+.reader-storyboard figcaption{display:flex;justify-content:space-between;gap:18px;padding:13px 16px;border-top:1px solid #68778255;color:#9daab2;font:8px/1.5 var(--mono);letter-spacing:.1em}
+.reader-storyboard figcaption span:last-child{text-align:right;color:#d7dce0}
+@media(max-width:650px){.reader-storyboard{padding:26px 16px 0}.reader-storyboard-heading{font-size:7px;letter-spacing:.09em}.reader-storyboard figcaption{flex-direction:column;gap:5px;padding:11px}.reader-storyboard figcaption span:last-child{text-align:left}}
