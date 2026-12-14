@@ -5,4 +5,5 @@ import "./styles.css";
 import "./animations/immersive.css";
 import "./editorial-theme.css";
 import "./full-redesign.css";
+import "./studio-refinement.css";
 createRoot(document.getElementById("root")).render(<React.StrictMode><App/></React.StrictMode>);
