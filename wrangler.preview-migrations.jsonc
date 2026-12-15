@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "d1_databases": [
+    {
+      "binding": "PREVIEW_DB",
+      "database_name": "swayam-portfolio-preview-db",
+      "database_id": "PREVIEW_DATABASE_ID_REQUIRED",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
