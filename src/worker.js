@@ -40,6 +40,12 @@ export default {
     const work=await env.DB.prepare("SELECT id,kind,title,section,market,body,source_url AS sourceUrl FROM works WHERE id=?").bind(workMatch[1]).first();
     return work?json({data:work}):json({error:"Work not found"},404);
    }
+   if(path==="/api/analytics/summary"&&request.method==="GET"){
+    const totals=await env.DB.prepare("SELECT COUNT(*) AS views,COUNT(DISTINCT NULLIF(session_id,'')) AS visitors FROM analytics_events WHERE event='page_view'").first();
+    const daily=await env.DB.prepare("SELECT substr(created_at,1,10) AS date,COUNT(*) AS views,COUNT(DISTINCT NULLIF(session_id,'')) AS visitors FROM analytics_events WHERE event='page_view' AND created_at>=datetime('now','-30 days') GROUP BY substr(created_at,1,10) ORDER BY date").all();
+    const popular=await env.DB.prepare("SELECT page_path,MAX(page_title) AS page_title,COUNT(*) AS views FROM analytics_events WHERE event='page_view' GROUP BY page_path ORDER BY views DESC LIMIT 10").all();
+    return json({totalViews:Number(totals?.views||0),uniqueVisitors:Number(totals?.visitors||0),daily:daily.results||[],popular:popular.results||[]});
+   }
    if(path==="/api/events"&&request.method==="POST"){
     const payload=await request.json(),event=String(payload.event||"page_view").slice(0,40),pagePath=safePath(payload.page_path),title=String(payload.page_title||"").slice(0,200),session=String(payload.session_id||"").slice(0,80);
     if(!pagePath.startsWith("/"))return json({error:"Invalid page path"},400);
