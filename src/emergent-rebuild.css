@@ -99,3 +99,15 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
  .manuscript table{display:block;max-width:100%;overflow-x:auto}
 }
 @media(prefers-reduced-motion:reduce){.board-zoom-trigger span{transition:none}}
+
+/* Full-stack contact interface */
+.contact-form{display:grid;gap:14px;margin:22px 0 26px;max-width:620px}
+.contact-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-form label{display:grid;gap:7px;color:var(--bronze);font:9px var(--mono);letter-spacing:.12em}
+.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:0;background:#11120f;color:var(--white);padding:13px 14px;font:14px var(--sans);letter-spacing:0;outline:none}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--bronze)}
+.contact-form textarea{resize:vertical;min-height:110px}
+.contact-form .button-dark{justify-self:start}
+.contact-form p{margin:0;color:var(--bronze);font:11px var(--mono);letter-spacing:.04em}
+.contact-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media(max-width:640px){.contact-fields{grid-template-columns:1fr}.contact-form .button-dark{width:100%}}
