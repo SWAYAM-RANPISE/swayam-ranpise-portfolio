@@ -23,7 +23,7 @@
   "devDependencies": {
     "vite": "^6.3.5",
     "@rollup/rollup-linux-x64-gnu": "4.70.0",
-    "wrangler": "^4.52.0"
+    "wrangler": "^4.135.0"
   },
   "overrides": {
     "rollup": "4.70.0"
