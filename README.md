@@ -1,39 +1,59 @@
-# The Archive — Swayam Ranpise
+# Swayam Ranpise — Interactive Portfolio Platform
 
-A React-powered cinematic archive of documentary scripts, editorial writing, advertising concepts and film projects.
+A cinematic portfolio platform for documentary scripts, editorial writing, commercial campaigns and film projects.
 
-## Experience
+## Platform architecture
+- **Frontend:** React 19 + Vite; cinematic archive, search, manuscript reader, storyboard lightbox and responsive navigation.
+- **Backend:** Cloudflare Workers REST API (`src/worker.js`).
+- **Database:** Cloudflare D1 / SQLite (`migrations/0001_initial.sql`).
+- **Static assets:** Cloudflare Workers Static Assets, with the original storyboard assets and manuscript JSON used for first-run database seeding.
+- **Analytics:** D1 page-view events and aggregate analytics endpoint.
+- **Contact:** Validated inquiry endpoint; submissions are stored in D1.
+- **Fallback:** GitHub Pages build continues to serve the original local JSON archive if the API is unavailable.
 
-The homepage is one continuous scroll: an animated, silent cinematic title sequence flows into the manifesto and then the single **Choose your entrance** directory. There are no intro buttons, sound controls, repeated department indexes or duplicate department lists.
-
-Each entrance opens its own internal collection page. Documentary scripts and editorial articles are grouped by language; brand concepts are grouped by market; film projects are presented in their own rooms. Every manuscript opens in the on-site cinematic reader.
-
-## Stack
-
-- React 19
-- Vite
-- DOMPurify + Marked for safe manuscript rendering
-- Local JSON manuscript batches — no Notion runtime dependency
-- GitHub Actions + GitHub Pages deployment
-
-## Manuscript data
-
-The 42 source manuscripts remain in data/ and are copied to public/data/ for the Vite build. Their contents are not rewritten by the UI.
+## API
+- `GET /api/health` — API and database health.
+- `GET /api/works` — searchable archive. On first request, the Worker imports the seven existing JSON batches into D1.
+- `GET /api/works/:id` — single manuscript.
+- `POST /api/events` — records a page-view event.
+- `GET /api/analytics/summary` — aggregate views, visitors, daily views and popular pages.
+- `POST /api/contact` — validates and stores a project inquiry.
+- `GET /api/admin/messages` — private inbox; requires `Authorization: Bearer <ADMIN_TOKEN>`.
 
 ## Local development
+```bash
+npm install
+npm run dev
+```
 
-    npm install
-    npm run dev
+The Vite dev server uses the original JSON archive fallback. To exercise the Worker and D1 locally, create a local D1 database and run the migrations:
+```bash
+npx wrangler d1 create swayam-portfolio-db --local
+npm run db:migrate:local
+npm run build
+npx wrangler dev
+```
 
-## Production build
+## Cloudflare production setup
+1. In Cloudflare Dashboard, open **Workers & Pages → D1 SQL Database** and create a database named `swayam-portfolio-db`.
+2. Copy its database UUID into `wrangler.jsonc`, replacing `REPLACE_WITH_D1_DATABASE_ID`.
+3. Apply the schema: `npm run db:migrate:remote`.
+4. In the existing Worker build settings, set:
+   - Root directory: `/`
+   - Build command: `npm run build`
+   - Deploy command: `npx wrangler deploy`
+5. In Worker Settings → Variables and Secrets, add a secret named `ADMIN_TOKEN` with a long random value. Keep it private; it protects the inquiry inbox.
+6. Connect the GitHub repository and deploy the `emergent-visual-rebuild` branch as a preview first. Production should remain on the current live branch until desktop/mobile QA is complete.
 
-    npm run build
-    npm run preview
+The Worker serves the built frontend and handles `/api/*` on the same origin. Do not use `npx wrangler preview` as the production deploy command.
 
-## Deploy
+## GitHub Pages compatibility
+The existing Pages workflow sets `GITHUB_PAGES=true` so the repository can continue to build at its project subpath. The Cloudflare build uses the root path.
 
-GitHub Pages must use **GitHub Actions** as its publishing source. The workflow at .github/workflows/pages.yml builds the React app and deploys dist/.
+## Database tables
+- `works`: complete manuscript records, imported without rewriting their body text.
+- `analytics_events`: page-view event history and session identifiers.
+- `contact_messages`: validated inquiry submissions.
 
-## Art direction
-
-Original Gotham-noir visual language: rain, architectural silhouettes, steel-blue shadows, deep blacks, restrained rust-red accents, cinematic typography, animated light sweeps and atmospheric manuscript reading. This is an original homage to urban noir cinema; it does not use Batman logos, film footage or the copyrighted trilogy soundtrack. The website is intentionally silent.
+## Content integrity
+The existing 42 works remain in the seven JSON batches and are used as the source of truth for the initial D1 import. The 28 storyboard assets remain in `public/storyboards`. The UI does not rewrite manuscript content.
