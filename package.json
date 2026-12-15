@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "deploy:cloudflare": "npm run build && wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply swayam-portfolio-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply swayam-portfolio-db --remote"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.0.4",
@@ -19,7 +22,8 @@
   },
   "devDependencies": {
     "vite": "^6.3.5",
-    "@rollup/rollup-linux-x64-gnu": "4.70.0"
+    "@rollup/rollup-linux-x64-gnu": "4.70.0",
+    "wrangler": "^4.52.0"
   },
   "overrides": {
     "rollup": "4.70.0"
