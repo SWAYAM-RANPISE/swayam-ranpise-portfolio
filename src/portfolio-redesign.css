@@ -50,7 +50,7 @@ body{overflow-x:hidden}button,a{font:inherit}button{color:inherit;cursor:pointer
 
 /* Christopher Nolan hero portrait: monochrome at rest, colour on hover */
 .rd-hero-art{position:relative;aspect-ratio:1.12;min-height:0;padding:0;overflow:hidden;background:#171a1a;box-shadow:14px 14px 0 var(--rd-accent2);transform:rotate(0deg)}
-.rd-hero-art .rd-nolan-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:grayscale(1) contrast(1.08) brightness(.88);transition:filter .55s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rd-hero-art .rd-nolan-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 34%;filter:grayscale(1) contrast(1.08) brightness(.88);transition:filter .55s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .rd-hero-art:hover .rd-nolan-photo,.rd-hero-art:focus-within .rd-nolan-photo{filter:grayscale(0) contrast(1.02) brightness(1);transform:scale(1.035)}
 .rd-hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(8,10,10,.78));pointer-events:none}
 .rd-hero-art figcaption{position:absolute;z-index:1;left:20px;right:20px;bottom:18px;display:flex;justify-content:space-between;gap:12px;color:#fff;font:8px var(--rd-mono);letter-spacing:.13em}
