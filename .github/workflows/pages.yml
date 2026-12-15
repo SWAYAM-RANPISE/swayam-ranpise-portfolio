@@ -24,6 +24,8 @@ jobs:
         run: npm install --include=optional
       - name: Build React application
         run: npm run build
+        env:
+          GITHUB_PAGES: 'true'
       - uses: actions/configure-pages@v5
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
