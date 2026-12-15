@@ -1,19 +1,38 @@
 {
- "$schema": "node_modules/wrangler/config-schema.json",
- "name": "swayam-ranpise-portfolio",
- "main": "src/worker.js",
- "compatibility_date": "2026-12-15",
- "assets": {
-  "directory": "./dist",
-  "binding": "ASSETS",
-  "run_worker_first": ["/api/*"],
-  "not_found_handling": "single-page-application"
- },
- "d1_databases": [{
-  "binding": "DB",
-  "database_name": "swayam-portfolio-db",
-  "database_id": "b4952c5f-70fa-4d3f-9ebd-5803d862a954",
-  "migrations_dir": "migrations"
- }],
- "vars": {"ENVIRONMENT":"production"}
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "swayam-ranpise-portfolio",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ],
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "swayam-portfolio-db",
+      "database_id": "b4952c5f-70fa-4d3f-9ebd-5803d862a954",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "ENVIRONMENT": "production"
+  },
+  "previews": {
+    "vars": {
+      "ENVIRONMENT": "preview"
+    },
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "swayam-portfolio-preview-db",
+        "database_id": "PREVIEW_DATABASE_ID_REQUIRED",
+        "migrations_dir": "migrations"
+      }
+    ]
+  }
 }
