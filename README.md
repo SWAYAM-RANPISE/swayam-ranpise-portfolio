@@ -18,6 +18,7 @@ A cinematic portfolio platform for documentary scripts, editorial writing, comme
 - `POST /api/events` — records a page-view event.
 - `GET /api/analytics/summary` — aggregate views, visitors, daily views and popular pages.
 - `POST /api/contact` — validates and stores a project inquiry.
+- `GET /api/admin/messages` — private inbox; requires `Authorization: Bearer <ADMIN_TOKEN>`.
 
 ## Local development
 ```bash
@@ -41,7 +42,8 @@ npx wrangler dev
    - Root directory: `/`
    - Build command: `npm run build`
    - Deploy command: `npx wrangler deploy`
-5. Connect the GitHub repository and deploy the `emergent-visual-rebuild` branch as a preview first. Production should remain on the current live branch until desktop/mobile QA is complete.
+5. In Worker Settings → Variables and Secrets, add a secret named `ADMIN_TOKEN` with a long random value. Keep it private; it protects the inquiry inbox.
+6. Connect the GitHub repository and deploy the `emergent-visual-rebuild` branch as a preview first. Production should remain on the current live branch until desktop/mobile QA is complete.
 
 The Worker serves the built frontend and handles `/api/*` on the same origin. Do not use `npx wrangler preview` as the production deploy command.
 
