@@ -12,7 +12,7 @@
  "d1_databases": [{
   "binding": "DB",
   "database_name": "swayam-portfolio-db",
-  "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+  "database_id": "b4952c5f-70fa-4d3f-9ebd-5803d862a954",
   "migrations_dir": "migrations"
  }],
  "vars": {"ENVIRONMENT":"production"}
