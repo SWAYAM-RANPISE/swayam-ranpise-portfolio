@@ -1,6 +1,5 @@
-const JSON_HEADERS={"content-type":"application/json; charset=utf-8","cache-control":"no-store"};
+const JSON_HEADERS={"content-type":"application/json; charset=utf-8","cache-control":"no-store","x-content-type-options":"nosniff","referrer-policy":"no-referrer","x-frame-options":"DENY"};
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:JSON_HEADERS});
-const cors=(response)=>response;
 const CHUNKS=Array.from({length:7},(_,i)=>`/data/manuscripts-${String(i+1).padStart(2,"0")}.json`);
 async function seedIfEmpty(env){
  const row=await env.DB.prepare("SELECT COUNT(*) AS total FROM works").first();
@@ -41,14 +40,20 @@ export default {
     return work?json({data:work}):json({error:"Work not found"},404);
    }
    if(path==="/api/analytics/summary"&&request.method==="GET"){
+    const token=request.headers.get("authorization")||"";
+    if(!env.ADMIN_TOKEN||token!=="Bearer "+env.ADMIN_TOKEN)return json({error:"Unauthorized"},401);
     const totals=await env.DB.prepare("SELECT COUNT(*) AS views,COUNT(DISTINCT NULLIF(session_id,'')) AS visitors FROM analytics_events WHERE event='page_view'").first();
     const daily=await env.DB.prepare("SELECT substr(created_at,1,10) AS date,COUNT(*) AS views,COUNT(DISTINCT NULLIF(session_id,'')) AS visitors FROM analytics_events WHERE event='page_view' AND created_at>=datetime('now','-30 days') GROUP BY substr(created_at,1,10) ORDER BY date").all();
     const popular=await env.DB.prepare("SELECT page_path,MAX(page_title) AS page_title,COUNT(*) AS views FROM analytics_events WHERE event='page_view' GROUP BY page_path ORDER BY views DESC LIMIT 10").all();
     return json({totalViews:Number(totals?.views||0),uniqueVisitors:Number(totals?.visitors||0),daily:daily.results||[],popular:popular.results||[]});
    }
    if(path==="/api/events"&&request.method==="POST"){
-    const payload=await request.json(),event=String(payload.event||"page_view").slice(0,40),pagePath=safePath(payload.page_path),title=String(payload.page_title||"").slice(0,200),session=String(payload.session_id||"").slice(0,80);
-    if(!pagePath.startsWith("/"))return json({error:"Invalid page path"},400);
+    const length=Number(request.headers.get("content-length")||0);
+    if(length>4096)return json({error:"Request too large"},413);
+    const payload=await request.json();
+    if(!payload||typeof payload!=="object"||Array.isArray(payload))return json({error:"Invalid event payload"},400);
+    const event=String(payload.event||"page_view").slice(0,40),pagePath=safePath(payload.page_path),title=String(payload.page_title||"").slice(0,200),session=String(payload.session_id||"").slice(0,80);
+    if(event!=="page_view"||!pagePath.startsWith("/")||pagePath.startsWith("//"))return json({error:"Invalid event or page path"},400);
     await env.DB.prepare("INSERT INTO analytics_events (event,page_path,page_title,session_id,created_at) VALUES (?,?,?,?,?)").bind(event,pagePath,title,session,new Date().toISOString()).run();
     return json({ok:true});
    }
@@ -59,7 +64,10 @@ export default {
     return json({data:rows.results||[]});
    }
    if(path==="/api/contact"&&request.method==="POST"){
+    const length=Number(request.headers.get("content-length")||0);
+    if(length>8192)return json({error:"Request too large"},413);
     const p=await request.json();
+    if(!p||typeof p!=="object"||Array.isArray(p))return json({error:"Invalid contact payload"},400);
     if(p.website)return json({ok:true});
     const name=String(p.name||"").trim().slice(0,120),email=String(p.email||"").trim().slice(0,254),message=String(p.message||"").trim().slice(0,5000);
     if(!name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||message.length<10)return json({error:"Please provide a name, valid email and message (at least 10 characters)."},400);
