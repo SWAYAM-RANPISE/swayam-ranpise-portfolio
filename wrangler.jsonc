@@ -22,17 +22,20 @@
   "vars": {
     "ENVIRONMENT": "production"
   },
-  "previews": {
-    "vars": {
-      "ENVIRONMENT": "preview"
-    },
-    "d1_databases": [
-      {
-        "binding": "DB",
-        "database_name": "swayam-portfolio-preview-db",
-        "database_id": "PREVIEW_DATABASE_ID_REQUIRED",
-        "migrations_dir": "migrations"
-      }
-    ]
+  "env": {
+    "preview": {
+      "name": "swayam-ranpise-portfolio-preview",
+      "vars": {
+        "ENVIRONMENT": "preview"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "swayam-portfolio-preview-db",
+          "database_id": "fd87a20f-6e70-4bbf-b151-cb6541051b18",
+          "migrations_dir": "migrations"
+        }
+      ]
+    }
   }
 }
