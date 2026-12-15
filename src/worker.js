@@ -52,6 +52,12 @@ export default {
     await env.DB.prepare("INSERT INTO analytics_events (event,page_path,page_title,session_id,created_at) VALUES (?,?,?,?,?)").bind(event,pagePath,title,session,new Date().toISOString()).run();
     return json({ok:true});
    }
+   if(path==="/api/admin/messages"&&request.method==="GET"){
+    const token=request.headers.get("authorization")||"";
+    if(!env.ADMIN_TOKEN||token!=="Bearer "+env.ADMIN_TOKEN)return json({error:"Unauthorized"},401);
+    const rows=await env.DB.prepare("SELECT id,name,email,message,status,created_at AS createdAt FROM contact_messages ORDER BY id DESC LIMIT 100").all();
+    return json({data:rows.results||[]});
+   }
    if(path==="/api/contact"&&request.method==="POST"){
     const p=await request.json();
     if(p.website)return json({ok:true});
