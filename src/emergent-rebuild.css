@@ -111,3 +111,26 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .contact-form p{margin:0;color:var(--bronze);font:11px var(--mono);letter-spacing:.04em}
 .contact-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 @media(max-width:640px){.contact-fields{grid-template-columns:1fr}.contact-form .button-dark{width:100%}}
+
+
+/* Curated selected work and direct-email contact */
+.rd-work-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,42px)}
+.rd-work-card .rd-work-visual{aspect-ratio:16/10;min-height:0}
+.rd-work-card.has-image .rd-work-visual img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;filter:grayscale(1) contrast(1.06);transition:transform .55s ease,filter .35s ease}
+.rd-work-card:hover .rd-work-visual img{transform:scale(1.035);filter:grayscale(.25) contrast(1.02)}
+.rd-work-card .rd-work-meta{margin-top:15px}
+.rd-work-card .rd-work-number{position:absolute;left:12px;top:12px;z-index:2}
+.rd-type-art{height:100%;min-height:100%;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:22px;background:linear-gradient(145deg,#24231f,#11110f);color:var(--white)}
+.rd-type-art i,.rd-type-art small{font:8px var(--mono);letter-spacing:.16em;color:var(--bronze);font-style:normal}
+.rd-type-art b{font:italic clamp(23px,3vw,38px)/1.05 var(--serif);font-weight:500;max-width:90%}
+.rd-contact-direct{align-self:center;width:100%;max-width:620px;padding:clamp(24px,4vw,48px);border:1px solid var(--line);background:rgba(168,135,86,.045)}
+.rd-contact-direct>span{font:9px var(--mono);letter-spacing:.16em;color:var(--bronze)}
+.rd-contact-direct p{max-width:440px;margin:24px 0 30px;color:var(--muted);font:16px/1.75 var(--serif)}
+.rd-email-cta{display:inline-flex;align-items:center;gap:14px;padding:17px 20px;background:var(--bronze);color:#151512!important;text-decoration:none;font:9px var(--mono);letter-spacing:.1em;overflow-wrap:anywhere}
+.rd-email-cta:hover{background:#c5a16a}
+@media(max-width:900px){.rd-work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.rd-work-grid{grid-template-columns:1fr;gap:30px}.rd-work-card .rd-work-visual{aspect-ratio:16/10}.rd-contact-direct{padding:24px 18px}.rd-email-cta{width:100%;justify-content:center;box-sizing:border-box;font-size:8px}}
+
+
+/* Contact enquiry and conversion tracking controls */
+.rd-contact-form{display:grid;gap:14px;margin:18px 0 22px}.rd-contact-form label{display:grid;gap:7px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.rd-contact-form input,.rd-contact-form textarea{width:100%;box-sizing:border-box;padding:12px 13px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;letter-spacing:normal;text-transform:none}.rd-contact-form textarea{resize:vertical}.rd-contact-form button{cursor:pointer}.rd-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
