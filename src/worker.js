@@ -53,7 +53,7 @@ export default {
     const payload=await request.json();
     if(!payload||typeof payload!=="object"||Array.isArray(payload))return json({error:"Invalid event payload"},400);
     const event=String(payload.event||"page_view").slice(0,40),pagePath=safePath(payload.page_path),title=String(payload.page_title||"").slice(0,200),session=String(payload.session_id||"").slice(0,80);
-    if(event!=="page_view"||!pagePath.startsWith("/")||pagePath.startsWith("//"))return json({error:"Invalid event or page path"},400);
+    const allowedEvents=new Set(["page_view","email_click","whatsapp_click","portfolio_project_view","contact_submission"]);if(!allowedEvents.has(event)||!pagePath.startsWith("/")||pagePath.startsWith("//"))return json({error:"Invalid event or page path"},400);
     await env.DB.prepare("INSERT INTO analytics_events (event,page_path,page_title,session_id,created_at) VALUES (?,?,?,?,?)").bind(event,pagePath,title,session,new Date().toISOString()).run();
     return json({ok:true});
    }
