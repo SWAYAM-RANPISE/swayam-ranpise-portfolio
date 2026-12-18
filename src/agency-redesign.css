@@ -156,3 +156,15 @@ button{cursor:pointer}
 @media(max-width:900px){.rd-hero-grid{grid-template-columns:1fr .72fr;gap:25px}.rd-hero h1{font-size:clamp(4rem,10vw,7rem)}.rd-room-grid{grid-template-columns:repeat(2,1fr)}.rd-contact{gap:35px}.rd-contact h2{font-size:clamp(3.5rem,8vw,6rem)}}
 @media(max-width:650px){.topbar{height:68px}.main-nav,.topbar-end>span{display:none}.mobile-menu{display:block}.rd-hero{min-height:auto;padding-top:17px}.rd-hero-top{font-size:7px}.rd-hero-grid{grid-template-columns:1fr;padding:55px 0 35px}.rd-hero h1{font-size:clamp(3.6rem,15vw,6rem)}.rd-intro{font-size:16px;margin-top:25px}.rd-hero-art{max-width:460px;width:88%;margin:10px auto 15px}.rd-hero-board{height:300px}.rd-hero-foot{font-size:7px}.rd-hero-foot span:nth-child(2),.rd-hero-foot span:nth-child(3){display:none}.rd-manifesto-grid,.rd-contact{grid-template-columns:1fr}.rd-manifesto-grid{gap:35px;padding-top:35px}.rd-manifesto h2,.rd-archive-heading h2,.rd-selected-heading h2{font-size:clamp(3.2rem,13vw,5rem)}.rd-archive-heading,.rd-selected-heading{display:block;padding:35px 0}.rd-archive-heading p,.rd-selected-heading p{margin-top:22px}.rd-room-grid{grid-template-columns:1fr 1fr}.rd-room{min-height:220px;padding:14px}.rd-room strong{font-size:22px}.rd-room p{font-size:12px}.rd-work-grid{grid-template-columns:1fr;gap:35px}.rd-work-visual{aspect-ratio:1.25}.rd-contact{padding-top:65px;padding-bottom:65px}.rd-contact h2{font-size:clamp(3.7rem,14vw,5.5rem);margin:45px 0 20px}.rd-contact-direct{padding-top:20px}.rd-footer{font-size:7px}.dept-title-wrap h1{font-size:clamp(3.7rem,15vw,6rem)}.dept-topline{font-size:7px}.dept-footline{font-size:7px}.brand-process-heading{display:block}.brand-process-steps{grid-template-columns:1fr 1fr}.collection-head{grid-template-columns:1fr auto}.collection-head>div{grid-column:1/-1;grid-row:2}.work-item{grid-template-columns:28px 1fr 22px;gap:9px}.work-kind,.work-visual{display:none}.work-title{font-size:17px}.reader-top{font-size:7px}.reader-heading{padding-top:55px}.reader-heading h1{font-size:clamp(2.8rem,12vw,5rem)}.reader-meta{font-size:7px}.manuscript{font-size:16px}.reader-next strong{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* QA fixes: preserve contrast in reading views and make the mobile menu visible. */
+.dept-title-wrap h1,
+.reader-heading h1,
+.manuscript,
+.manuscript h1,
+.manuscript h2,
+.manuscript h3{color:var(--ink)}
+.mobile-nav-panel{position:fixed;top:68px;left:0;right:0;z-index:49;display:grid;gap:0;padding:8px 20px 18px;background:var(--paper);border-bottom:1px solid var(--ink);box-shadow:0 18px 28px rgba(23,23,21,.12)}
+.mobile-nav-panel button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:15px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);text-align:left;font:10px var(--mono);letter-spacing:.1em}
+.mobile-nav-panel button:last-child{border-bottom:0}
+@media(min-width:651px){.mobile-nav-panel{display:none!important}}
