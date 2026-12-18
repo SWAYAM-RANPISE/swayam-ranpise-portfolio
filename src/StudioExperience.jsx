@@ -1,5 +1,4 @@
 import React,{useEffect,useMemo,useState} from "react";
-import {createRoot} from "react-dom/client";
 import DOMPurify from "dompurify";
 import {marked} from "marked";
 import "./studio-experience.css";
@@ -100,4 +99,4 @@ function Project({work,all,back}){
 }
 function About(){return <main className="about-page"><div className="page-kicker">THE THINKING / THE PERSON</div><h1>CURIOUS<br/>BY <em>DEFAULT.</em></h1><div className="about-columns"><p className="about-lead">I'm Swayam Ranpise — an independent writer and creative thinker working across documentary, advertising, editorial and screenwriting.</p><div><p>I like ideas that make you look twice. The kind that begin with a question nobody thought to ask, uncover something worth saying, and find the right form to make it land.</p><p>My process moves between research and instinct, structure and surprise. I care about the detail, the human truth, the line that stays with you after the screen goes dark.</p><p>Based in Pune, India. Open to working with creators, brands, agencies and production teams across geographies.</p></div></div><div className="about-stamp">ASK BETTER<br/>QUESTIONS.<br/>MAKE BETTER<br/>THINGS. ✳</div></main>}
 function Contact(){return <section className="contact-section" id="contact"><div className="section-tag">05 / YOUR TURN</div><h2>GOT A GOOD<br/><em>ONE?</em></h2><div className="contact-bottom"><p>A brief, a strange thought, a big ambition, a story that needs telling. I'm listening.</p><div><span>PROJECTS / COLLABORATIONS / GENERAL MISCHIEF</span><a href="mailto:swayamranpise.in31@gmail.com?subject=Let's%20make%20something">LET'S MAKE SOMETHING ↗</a><small>swayamranpise.in31@gmail.com</small></div></div><div className="contact-social"><a href="https://www.linkedin.com/in/ranpise-swayam-31872b219/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/swayam_ranpise_/?hl=en" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://x.com/SWAYAMRANPISE31" target="_blank" rel="noreferrer">X ↗</a><a href="https://substack.com/@swayamwrites" target="_blank" rel="noreferrer">SUBSTACK ↗</a><span>© 2026 SWAYAM RANPISE</span></div></section>}
-createRoot(document.getElementById("root")).render(<App/>);
+export default App;
