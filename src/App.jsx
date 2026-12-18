@@ -48,7 +48,7 @@ function ImmersiveHome({items,onOpen,onSearch}){
  return <main className="piven-rebuild">
   <header className="piven-topbar"><button className="piven-logo" onClick={()=>scrollTo({top:0,behavior:"smooth"})}>SR<span>®</span></button><nav><button onClick={()=>jump("projects")}>Portfolio</button><button onClick={()=>jump("about")}>About</button><button onClick={()=>jump("contact")}>Contacts</button></nav><button className="topbar-index" onClick={onSearch}>INDEX <span>↗</span></button></header>
   <section className="room-opening" id="home" ref={roomRef}>
-   <div className="room-scene" style={{"--mx":room.x,"--my":room.y}}>
+   <div className="room-scene" style={{"--wall-x":(-room.x*10)+"px","--wall-y":(-room.y*7)+"px","--window-x":(-room.x*17)+"px","--window-y":(-room.y*11)+"px","--frame-x":(room.x*12)+"px","--frame-y":(room.y*8)+"px","--chair-x":(-room.x*13)+"px","--chair-y":(-room.y*8)+"px","--rug-x":(-room.x*5)+"px","--rug-y":(-room.y*4)+"px"}}>
     <div className="room-back-wall"/><div className="room-window"><i/><i/><i/><i/></div><div className="room-curtain curtain-left"/><div className="room-curtain curtain-right"/>
     <div className="room-floor"/><div className="room-rug"/><div className="room-console"><span/><span/><span/></div><div className="room-frame"><b>THE ART OF<br/>STORYTELLING</b><i>SR / 2026</i></div>
     <div className="room-lamp"><i/><b/><span/></div><div className="room-chair"><i/><b/><span/></div><div className="room-table"><i/><b/></div><div className="room-plant"><i/><i/><i/><b/></div><div className="room-lightwash"/>
