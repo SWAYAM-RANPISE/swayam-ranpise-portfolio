@@ -282,3 +282,9 @@ html{background:var(--paper);scroll-behavior:smooth}body{background:var(--paper)
  .atelier-footer{padding:22px 6vw;flex-wrap:wrap}.atelier-footer>span:nth-child(2){display:none}
 }
 @media(prefers-reduced-motion:reduce){.atelier-home *{scroll-behavior:auto!important;transition:none!important}}
+
+.atelier-header nav button{border:0;background:none;padding:8px 0;font:inherit;letter-spacing:inherit;color:#56534e;cursor:pointer;transition:color .2s}
+.atelier-header nav button:hover{color:var(--signal)}
+.atelier-hero-bottom>button{display:inline-block;margin:0 0 2px;border:0;border-bottom:1px solid var(--signal);padding:0 0 9px;background:none;font:9px var(--mono);letter-spacing:.12em;white-space:nowrap;cursor:pointer}
+.atelier-hero-bottom>button b{color:var(--signal);font-size:15px;padding-left:10px}
+.atelier-home button:focus-visible,.atelier-home a:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
