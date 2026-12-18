@@ -168,3 +168,8 @@ button{cursor:pointer}
 .mobile-nav-panel button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:15px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);text-align:left;font:10px var(--mono);letter-spacing:.1em}
 .mobile-nav-panel button:last-child{border-bottom:0}
 @media(min-width:651px){.mobile-nav-panel{display:none!important}}
+
+/* Keep reading-view callouts legible on the light manuscript surface. */
+.dept-title-wrap h1 em{color:var(--signal)}
+.manuscript blockquote,
+.manuscript .manuscript-callout{color:var(--ink);background:var(--paper2);border-left-color:var(--signal)}
