@@ -34,34 +34,6 @@ const BOARDS={
 "42cafc9a1d0981bb8a1ffe63c3b9261c":"storyboards/brands/07-durex-a-christmas-surprise.png"
 };
 const safeBody=s=>DOMPurify.sanitize(marked.parse(String(s||"").replace(/<callout\b[^>]*>/gi,"<blockquote>").replace(/<\/callout>/gi,"</blockquote>").replace(/<table-of-contents\s*\/?>/gi,"").replace(/<page url="[^"]+">([\s\S]*?)<\/page>/gi,"$1"),{gfm:true,breaks:true}),{USE_PROFILES:{html:true},ADD_ATTR:["target","rel","class"]});
-const chapters=[
-{n:"01",name:"THE BEGINNING",tag:"A PERSON, A POINT OF VIEW",title:"Every story starts with a question.",copy:"I am Swayam Ranpise — an independent writer and filmmaker drawn to the forces that shape people, systems and culture.",tone:0},
-{n:"02",name:"THE WORLD",tag:"DOCUMENTARY / INVESTIGATION",title:"Look closer. The obvious is rarely the whole story.",copy:"Power, business, technology, history and human behaviour. Research-led documentary scripts built to make complicated subjects feel impossible to ignore.",tone:1},
-{n:"03",name:"THE SIGNAL",tag:"BRANDS / COMMERCIAL STORYTELLING",title:"Make the message matter.",copy:"Campaign concepts and commercial scripts that find the human truth inside a product, a promise or a brand.",tone:2},
-{n:"04",name:"OTHER WORLDS",tag:"FILM / SCREENWRITING",title:"Some ideas need a world of their own.",copy:"Original screen stories, psychological tension and visual narratives developed for the screen.",tone:3},
-{n:"05",name:"THE ARCHIVE",tag:"EDITORIAL / SELECTED WORK",title:"A body of work, not a list of claims.",copy:"Forty-two original pieces across documentary, editorial, advertising and screenwriting. Open the archive. Read the actual work.",tone:4},
-{n:"06",name:"THE NEXT THREAD",tag:"CONTACT / COMMISSIONS",title:"Let's make something that stays.",copy:"For documentary commissions, brand campaigns, editorial assignments and screenwriting collaborations.",tone:5}
-];
-function ThreadScene({progress,pointer}) {
- const canvas=useRef(null);
- useEffect(()=>{
-  const el=canvas.current;if(!el)return;const gl=el.getContext("webgl",{alpha:false,antialias:true,powerPreference:"high-performance"});if(!gl){el.dataset.fallback="true";return}
-  const vertex="attribute vec2 p; void main(){gl_Position=vec4(p,0.0,1.0);}";
-  const fragment="precision highp float; uniform vec2 r; uniform float t; uniform float s; uniform vec2 m; float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);} float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),f.x),f.y);} void main(){vec2 uv=gl_FragCoord.xy/r; vec2 p=(uv-.5)*vec2(r.x/r.y,1.); float chapter=clamp(s,0.,1.); vec3 a=mix(vec3(.012,.018,.035),vec3(.018,.027,.035),smoothstep(.0,1.,chapter)); vec3 b=mix(vec3(.025,.055,.09),vec3(.12,.025,.035),smoothstep(.12,.82,chapter)); vec3 col=mix(a,b,uv.y*.75); float n=noise(uv*vec2(180.,100.)+t*.018); col+=vec3(.11,.17,.24)*pow(n,5.)*.18; float stars=step(.9975,noise(floor(uv*vec2(260.,150.)))); col+=stars*vec3(.6,.78,1.)*(.25+.5*noise(uv*90.+t*.1)); float bend=sin(p.x*2.0+t*.14+chapter*5.)*.22+sin(p.x*4.1-t*.08)*.065; float threadY=bend+sin(t*.12+p.x*1.2)*.04; float d=abs(p.y-threadY); float glow=exp(-d*24.); float core=exp(-d*190.); col+=vec3(1.,.015,.035)*glow*.42+vec3(1.,.22,.24)*core*1.8; vec2 q=p-m*.12; vec3 ro=vec3(q*1.35,-3.1); vec3 rd=normalize(vec3((uv-.5)*vec2(r.x/r.y,1.),1.65)); vec3 center=vec3(sin(t*.16+chapter*4.)*.72,cos(t*.13)*.32,0.); float travel=0.; float hit=0.; for(int i=0;i<48;i++){vec3 pos=ro+rd*travel; float sphere=length(pos-center)-(.34+.12*sin(t*.3+chapter)); if(sphere<.002){hit=1.;break;} travel+=max(sphere,.012); if(travel>7.)break;} if(hit>.5){vec3 pos=ro+rd*travel; vec3 normal=normalize(pos-center); vec3 light=normalize(vec3(-.5,.8,-1.)); float diffuse=max(dot(normal,light),0.); float spec=pow(max(dot(reflect(-light,normal),-rd),0.),26.); vec3 orbColor=mix(vec3(.10,.22,.32),vec3(.32,.045,.075),smoothstep(.1,.9,chapter)); col=mix(col,orbColor*(.22+diffuse*.85)+vec3(1.,.18,.22)*spec*.8,.96);} float vignette=1.-smoothstep(.35,1.15,length(p)); col*=vignette; col+=vec3(.025,.012,.018)*noise(uv*r*.5+t)*.18; gl_FragColor=vec4(col,1.);}";
-  const compile=(type,src)=>{const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh};
-  let program,buffer,raf=0,start=performance.now(),observer=true;
-  try{program=gl.createProgram();gl.attachShader(program,compile(gl.VERTEX_SHADER,vertex));gl.attachShader(program,compile(gl.FRAGMENT_SHADER,fragment));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);const loc=gl.getAttribLocation(program,"p");gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
-  const draw=now=>{if(!observer)return;const dpr=Math.min(devicePixelRatio||1,1.6),w=Math.floor(el.clientWidth*dpr),h=Math.floor(el.clientHeight*dpr);if(el.width!==w||el.height!==h){el.width=w;el.height=h;gl.viewport(0,0,w,h)}gl.uniform2f(gl.getUniformLocation(program,"r"),w,h);gl.uniform1f(gl.getUniformLocation(program,"t"),(now-start)*.001);gl.uniform1f(gl.getUniformLocation(program,"s"),progressRef.current/5);gl.uniform2f(gl.getUniformLocation(program,"m"),pointerRef.current.x,pointerRef.current.y);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);raf=requestAnimationFrame(draw)};raf=requestAnimationFrame(draw);
-  }catch(e){el.dataset.fallback="true"}
-  const stop=()=>{observer=false;cancelAnimationFrame(raf)},startLoop=()=>{if(!observer){observer=true;raf=requestAnimationFrame(draw)}};
-  const io=new IntersectionObserver(entries=>entries[0].isIntersecting?startLoop():stop());io.observe(el);
-  return()=>{observer=false;cancelAnimationFrame(raf);io.disconnect();if(program)gl.deleteProgram(program);if(buffer)gl.deleteBuffer(buffer)};
- },[]);
- const progressRef=useRef(progress),pointerRef=useRef(pointer);
- useEffect(()=>{progressRef.current=progress;pointerRef.current=pointer},[progress,pointer]);
- return <canvas className="thread-canvas" ref={canvas} aria-hidden="true"/>;
-}
-function SoundControl({sound,setSound}){return <button className="sound-control" onClick={()=>setSound(!sound)} aria-label={sound?"Mute ambient sound":"Enable ambient sound"}><span className={sound?"sound-bars playing":"sound-bars"}><i/><i/><i/></span>{sound?"SOUND ON":"SOUND OFF"}</button>}
 function ImmersiveHome({items,onOpen,onSearch}) {
  const docs=items.filter(w=>w.kind==="documentary"&&BOARDS[w.id]);
  const brands=items.filter(w=>w.kind==="brand"&&BOARDS[w.id]);
