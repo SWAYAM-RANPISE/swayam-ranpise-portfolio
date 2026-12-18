@@ -77,6 +77,7 @@ function Home({works,featured,open}){
    </div>
    <div className="hero-bottom"><span>42 IDEAS. ZERO INTEREST IN PLAYING SAFE.</span><span>MADE IN PUNE. BUILT FOR EVERYWHERE.</span></div>
   </section>
+  <ChooseYourRabbitHole works={works} open={open}/>
   <section className="rupture-manifesto"><div className="section-tag">01 / A SMALL DISCLAIMER</div><div className="rupture-manifesto-grid"><p className="manifesto-label">THE SHORT VERSION</p><h2>I'M NOT HERE<br/>TO FILL A <em>GRID.</em><br/>I'M HERE TO<br/>FIND THE <em>THING.</em></h2><div className="manifesto-copy"><span>↳ THE THING THAT MAKES YOU STOP.</span><p>The strange detail. The uncomfortable question. The human truth hiding in plain sight. That's where the work starts. Not with a format. Not with a trend. With something worth saying.</p><button onClick={()=>open("about")}>MEET THE PERSON BEHIND IT ↗</button></div></div></section>
   <section className="work-tease">
    <div className="section-tag"><span>02 / EVIDENCE OF ACTIVITY</span><button onClick={()=>open("work")}>ALL {works.length} PROJECTS ↗</button></div>
@@ -88,6 +89,33 @@ function Home({works,featured,open}){
   <section className="about-tease"><div className="section-tag">04 / THE HUMAN, NOT THE LOGO</div><div><p className="about-quote">“A good story doesn't just tell you what happened. It changes what you notice next.”</p><div className="about-foot"><span>SWAYAM RANPISE / WRITER & INDEPENDENT CREATIVE</span><button onClick={()=>open("about")}>A LITTLE MORE ABOUT ME ↗</button></div></div></section>
   <Contact/>
  </main>
+}
+
+function ChooseYourRabbitHole({works,open}){
+ const [path,setPath]=useState("POWER");
+ const paths=[
+  {id:"POWER",tag:"01 / THE SYSTEMS",title:"WHO REALLY\nPULLS THE STRINGS?",copy:"Power, money, influence and the invisible machinery behind everyday life.",kind:"documentary",accent:"lime"},
+  {id:"PEOPLE",tag:"02 / THE HUMAN CONDITION",title:"WHY DO WE\nDO WHAT WE DO?",copy:"Psychology, identity, culture and the contradictions that make us human.",kind:"editorial",accent:"pink"},
+  {id:"CULTURE",tag:"03 / THE BIG SCREEN",title:"WHAT IF THE\nWORLD WAS A STORY?",copy:"Brand worlds, cinema, visual narratives and ideas built to be felt.",kind:"brand",accent:"blue"}
+ ];
+ const active=paths.find(p=>p.id===path);
+ const picks=works.filter(w=>w.kind===active.kind).slice(0,3);
+ return <section className={"rabbit-hole rabbit-"+active.accent}>
+  <div className="rabbit-top"><span>02 / DON'T BROWSE. CHOOSE A RABBIT HOLE.</span><span>THREE CURIOSITIES. ONE VERY RESTLESS MIND.</span></div>
+  <div className="rabbit-layout">
+   <div className="rabbit-left"><span className="rabbit-eyebrow">WHAT ARE YOU CURIOUS ABOUT?</span><h2>FOLLOW<br/>THE <em>THREAD.</em></h2><p>Every good idea starts somewhere. Pick the question you'd follow at 2 a.m.</p>
+    <div className="rabbit-choices">{paths.map((p,i)=><button key={p.id} className={path===p.id?"active":""} onClick={()=>setPath(p.id)}><span>0{i+1}</span><b>{p.id}</b><i>↗</i></button>)}</div>
+   </div>
+   <div className="rabbit-right" key={active.id}>
+    <div className="rabbit-question"><span>{active.tag}</span><h3>{active.title.split("\n").map((line,i)=><React.Fragment key={line}>{i>0&&<br/>}{line}</React.Fragment>)}</h3><p>{active.copy}</p><span className="rabbit-orbit">✳</span></div>
+    <div className="rabbit-picks"><div className="rabbit-picks-head"><span>START HERE / SELECTED WORK</span><span>{picks.length.toString().padStart(2,"0")} STORIES</span></div>
+     {picks.length?picks.map((w,i)=><button key={w.id} onClick={()=>open("work/"+w.id)}><span>0{i+1}</span><b>{w.title}</b><i>OPEN ↗</i></button>):<p>THIS THREAD IS STILL UNRAVELING. EXPLORE THE FULL INDEX ↗</p>}
+     <button className="rabbit-all" onClick={()=>open("work")}>ENTER THE FULL ARCHIVE <span>↗</span></button>
+    </div>
+   </div>
+  </div>
+  <div className="rabbit-bottom"><span>YOU'VE BEEN WARNED.</span><b>CURIOSITY IS A TERRIBLE HABIT.</b><span>KEEP GOING ↓</span></div>
+ </section>
 }
 function Archive({works,filter,setFilter,query,setQuery,open}){
  const filters=[["ALL","ALL"],["documentary","DOCUMENTARY"],["editorial","EDITORIAL"],["brand","BRAND"],["film","FILM"]];
