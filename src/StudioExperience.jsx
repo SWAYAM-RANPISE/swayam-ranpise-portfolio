@@ -63,7 +63,7 @@ function Home({works,featured,open}){
  return <main>
   <section className="hero">
    <div className="hero-overline"><span>WRITER. CREATIVE THINKER. STORYTELLER.</span><span>SCROLL A LITTLE. STAY A WHILE. ↓</span></div>
-   <div className="hero-title"><h1>WE MAKE<br/><em>IDEAS</em><br/>MEAN <i>SOMETHING.</i></h1><div className="hero-side"><span className="asterisk">✳</span><p>Research meets instinct.<br/>Strategy meets story.<br/>The ordinary gets interesting.</p><button onClick={()=>open("work")}>COME SEE THE WORK <b>↗</b></button></div></div>
+   <div className="hero-title"><h1>I MAKE<br/><em>IDEAS</em><br/>MEAN <i>SOMETHING.</i></h1><div className="hero-side"><span className="asterisk">✳</span><p>Research meets instinct.<br/>Strategy meets story.<br/>The ordinary gets interesting.</p><button onClick={()=>open("work")}>COME SEE THE WORK <b>↗</b></button></div></div>
    <div className="hero-collage">
     {featured.slice(0,4).map((w,i)=><button className={"collage-card collage-"+i} key={w.id} onClick={()=>open("work/"+w.id)}>{BOARDS[w.id]?<img src={BASE+BOARDS[w.id]} alt=""/>:<span className="collage-type">{w.title}</span>}<small>{w.kind.toUpperCase()} / 0{i+1}</small></button>)}
     <div className="collage-sticker">NOT HERE<br/>TO BE<br/>IGNORED.</div>
