@@ -60,27 +60,32 @@ function App(){
  </div>
 }
 function Home({works,featured,open}){
+ const [escaped,setEscaped]=useState(false);
  return <main>
-  <section className="hero">
-   <div className="hero-overline"><span>WRITER. CREATIVE THINKER. STORYTELLER.</span><span>SCROLL A LITTLE. STAY A WHILE. ↓</span></div>
-   <div className="hero-title"><h1>I MAKE<br/><em>IDEAS</em><br/>MEAN <i>SOMETHING.</i></h1><div className="hero-side"><span className="asterisk">✳</span><p>Research meets instinct.<br/>Strategy meets story.<br/>The ordinary gets interesting.</p><button onClick={()=>open("work")}>COME SEE THE WORK <b>↗</b></button></div></div>
+  <section className={"hero rupture-hero "+(escaped?"is-escaped":"")}>
+   <div className="hero-overline"><span>INDEPENDENT CREATIVE PRACTICE / PUNE, INDIA</span><span>NO TEMPLATE. NO QUIET IDEAS. ↓</span></div>
+   <div className="rupture-topline"><span>WRITING × STRATEGY × STORY</span><span>EST. 2026 / STILL FIGURING IT OUT</span></div>
+   <div className="rupture-title">
+    <h1>THE IDEA<br/>WAS NEVER<br/><em>GOING TO</em><br/><i>BEHAVE.</i></h1>
+    <div className="rupture-aside"><span className="rupture-star">✳</span><p>Somewhere between a question and an obsession, an idea gets loose.</p><p className="rupture-aside-small">I write things that make it harder to look away.</p><button onClick={()=>setEscaped(v=>!v)}>{escaped?"TRY TO PUT IT BACK ↗":"LET THE IDEA OUT ↗"}</button></div>
+    <div className="rupture-note">WARNING<br/>IDEAS MAY<br/>CAUSE<br/>FEELINGS.</div>
+   </div>
+   <div className="rupture-reveal" aria-live="polite">{escaped?<><span>WELL. THAT ESCALATED.</span><b>IT'S EVERYWHERE NOW.</b></>:<><span>THIS IS A PORTFOLIO.</span><b>IT JUST DOESN'T KNOW HOW TO SIT STILL.</b></>}</div>
    <div className="hero-collage">
     {featured.slice(0,4).map((w,i)=><button className={"collage-card collage-"+i} key={w.id} onClick={()=>open("work/"+w.id)}>{BOARDS[w.id]?<img src={BASE+BOARDS[w.id]} alt=""/>:<span className="collage-type">{w.title}</span>}<small>{w.kind.toUpperCase()} / 0{i+1}</small></button>)}
-    <div className="collage-sticker">NOT HERE<br/>TO BE<br/>IGNORED.</div>
+    <div className="collage-sticker">NOT<br/>ANOTHER<br/>PORTFOLIO.</div>
    </div>
-   <div className="hero-bottom"><span>INDEPENDENT CREATIVE PRACTICE / 2026</span><span>{works.length} ORIGINAL WORKS & COUNTING</span><span>MADE IN PUNE. BUILT FOR EVERYWHERE.</span></div>
+   <div className="hero-bottom"><span>42 IDEAS. ZERO INTEREST IN PLAYING SAFE.</span><span>MADE IN PUNE. BUILT FOR EVERYWHERE.</span></div>
   </section>
-  <section className="belief">
-   <div className="section-tag">01 / WHAT WE BELIEVE</div><div className="belief-grid"><h2>THE WORLD<br/>DOESN'T NEED<br/><em>MORE NOISE.</em></h2><div><span className="belief-mark">✳</span><p>It needs ideas with a pulse. Stories with a reason to exist. Work that makes somebody stop, think, feel, laugh, question — and remember.</p><p className="belief-small">That's the brief. Every single time.</p></div></div>
-  </section>
+  <section className="rupture-manifesto"><div className="section-tag">01 / A SMALL DISCLAIMER</div><div className="rupture-manifesto-grid"><p className="manifesto-label">THE SHORT VERSION</p><h2>I'M NOT HERE<br/>TO FILL A <em>GRID.</em><br/>I'M HERE TO<br/>FIND THE <em>THING.</em></h2><div className="manifesto-copy"><span>↳ THE THING THAT MAKES YOU STOP.</span><p>The strange detail. The uncomfortable question. The human truth hiding in plain sight. That's where the work starts. Not with a format. Not with a trend. With something worth saying.</p><button onClick={()=>open("about")}>MEET THE PERSON BEHIND IT ↗</button></div></div></section>
   <section className="work-tease">
-   <div className="section-tag"><span>02 / THE WORK</span><button onClick={()=>open("work")}>ALL {works.length} PROJECTS ↗</button></div>
-   <div className="work-intro"><h2>LESS TALK.<br/><em>MORE WORK.</em></h2><p>From a documentary rabbit hole to a campaign that starts with one sharp human truth. Different formats. Same obsession: finding the idea.</p></div>
+   <div className="section-tag"><span>02 / EVIDENCE OF ACTIVITY</span><button onClick={()=>open("work")}>ALL {works.length} PROJECTS ↗</button></div>
+   <div className="work-intro"><h2>DON'T TAKE<br/><em>MY WORD.</em></h2><p>Documentaries, brand concepts, essays and screen stories. Different rabbit holes. One recurring habit: following the idea further than is probably sensible.</p></div>
    <div className="feature-grid">{featured.map((w,i)=><button key={w.id} className={"feature feature-"+i} onClick={()=>open("work/"+w.id)}><div className="feature-image">{BOARDS[w.id]?<img src={BASE+BOARDS[w.id]} alt=""/>:<div className="feature-graphic"><span>SR / ORIGINAL</span><b>{w.title}</b></div>}<i>0{i+1} ↗</i></div><div className="feature-meta"><span>{w.kind.toUpperCase()} / {w.section||w.market||"ORIGINAL"}</span><b>{w.title}</b><small>OPEN THE PROJECT ↗</small></div></button>)}</div>
   </section>
-  <section className="ticker" aria-label="Creative disciplines"><div>DOCUMENTARY ✳ BRAND IDEAS ✳ EDITORIAL ✳ FILM & SCREEN ✳ DOCUMENTARY ✳ BRAND IDEAS ✳ EDITORIAL ✳ FILM & SCREEN ✳</div></section>
-  <section className="services"><div className="section-tag">03 / WHAT I DO</div><h2>FOUR WAYS<br/>TO <em>MAKE A MARK.</em></h2><div className="service-list">{DEPTS.map((d,i)=><button key={d.key} onClick={()=>open(d.key)}><span>0{i+1}</span><b>{d.label}</b><p>{d.desc}</p><i>↗</i></button>)}</div></section>
-  <section className="about-tease"><div className="section-tag">04 / THE PERSON BEHIND THE PAGES</div><div><p className="about-quote">“A good story doesn't just tell you what happened. It changes what you notice next.”</p><div className="about-foot"><span>SWAYAM RANPISE / WRITER & INDEPENDENT CREATIVE</span><button onClick={()=>open("about")}>A LITTLE MORE ABOUT ME ↗</button></div></div></section>
+  <section className="rupture-interruption"><span>AN UNNECESSARY AMOUNT OF CURIOSITY.</span><b>GOOD.</b><span>DOCUMENTARY ✳ BRAND IDEAS ✳ EDITORIAL ✳ FILM & SCREEN ✳</span></section>
+  <section className="services"><div className="section-tag">03 / THE MANY WAYS IN</div><h2>FOUR WAYS<br/>TO <em>MAKE A MARK.</em></h2><div className="service-list">{DEPTS.map((d,i)=><button key={d.key} onClick={()=>open(d.key)}><span>0{i+1}</span><b>{d.label}</b><p>{d.desc}</p><i>↗</i></button>)}</div></section>
+  <section className="about-tease"><div className="section-tag">04 / THE HUMAN, NOT THE LOGO</div><div><p className="about-quote">“A good story doesn't just tell you what happened. It changes what you notice next.”</p><div className="about-foot"><span>SWAYAM RANPISE / WRITER & INDEPENDENT CREATIVE</span><button onClick={()=>open("about")}>A LITTLE MORE ABOUT ME ↗</button></div></div></section>
   <Contact/>
  </main>
 }
