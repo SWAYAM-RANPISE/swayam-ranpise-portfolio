@@ -1,4 +1,5 @@
-import React,{useEffect,useState} from "react";
+import React,{useEffect,useState,useRef} from "react";
+import * as THREE from "three";
 import DOMPurify from "dompurify";
 import {marked} from "marked";
 
@@ -36,19 +37,41 @@ const BOARDS={
 const safeBody=s=>DOMPurify.sanitize(marked.parse(String(s||"").replace(/<callout\b[^>]*>/gi,"<blockquote>").replace(/<\/callout>/gi,"</blockquote>").replace(/<table-of-contents\s*\/?>/gi,"").replace(/<page url="[^"]+">([\s\S]*?)<\/page>/gi,"$1"),{gfm:true,breaks:true}),{USE_PROFILES:{html:true},ADD_ATTR:["target","rel","class"]});
 
 function ImmersiveHome({items,onOpen,onSearch}){
- const [kind,setKind]=useState("all"),[layout,setLayout]=useState("strip"),[active,setActive]=useState(0),[room,setRoom]=useState({x:0,y:0});
- const roomRef=React.useRef(null),trackRef=React.useRef(null),portraitRef=React.useRef(null);
+ const [kind,setKind]=useState("all"),[layout,setLayout]=useState("strip");
+ const roomRef=useRef(null),trackRef=useRef(null),portraitRef=useRef(null),sceneCanvas=useRef(null),pointer=useRef({x:0,y:0});
  const kinds=[["all","All work"],["documentary","Documentary"],["brand","Brand"],["editorial","Editorial"],["feature-film","Feature films"],["short-film","Short films"]];
  const visible=items.filter(w=>kind==="all"||w.kind===kind);
  const boardFor=w=>BOARDS[w.id]?BASE+BOARDS[w.id]:null;
  const jump=id=>document.getElementById(id)?.scrollIntoView({behavior:"smooth"});
- useEffect(()=>{const el=roomRef.current;if(!el)return;const move=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;setRoom({x,y})};el.addEventListener("pointermove",move);return()=>el.removeEventListener("pointermove",move)},[]);
+ useEffect(()=>{const el=roomRef.current;if(!el)return;const move=e=>{const r=el.getBoundingClientRect();pointer.current={x:(e.clientX-r.left)/r.width-.5,y:(e.clientY-r.top)/r.height-.5}};const leave=()=>{pointer.current={x:0,y:0}};el.addEventListener("pointermove",move);el.addEventListener("pointerleave",leave);return()=>{el.removeEventListener("pointermove",move);el.removeEventListener("pointerleave",leave)}},[]);
+ useEffect(()=>{const canvas=sceneCanvas.current;if(!canvas)return;let renderer,raf=0;try{const scene=new THREE.Scene();scene.background=new THREE.Color(0x26221d);scene.fog=new THREE.Fog(0x26221d,13,27);const camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.set(0,2.25,10.6);camera.lookAt(0,1.5,-1.1);renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:"high-performance"});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.6));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;const mat=(color,roughness=.82,metalness=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness});const wood=mat(0x634a36),darkWood=mat(0x30241b),wall=mat(0x796b59),floor=mat(0x765a42),cream=mat(0xd1c0a5),glass=new THREE.MeshStandardMaterial({color:0x91a5a0,roughness:.24,metalness:.08,transparent:true,opacity:.7}),sofa=mat(0x79513d),sofaLight=mat(0xa57555),fabric=mat(0xb9a58c),green=mat(0x40583e),leaf=mat(0x64784c),black=mat(0x1a1714);const addBox=(w,h,d,x,y,z,m,cast=true)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=cast;o.receiveShadow=true;scene.add(o);return o};const addSphere=(r,x,y,z,m,sx=1,sy=1,sz=1)=>{const o=new THREE.Mesh(new THREE.SphereGeometry(r,24,16),m);o.position.set(x,y,z);o.scale.set(sx,sy,sz);o.castShadow=true;scene.add(o);return o};const addCylinder=(rt,rb,h,x,y,z,m)=>{const o=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,24),m);o.position.set(x,y,z);o.castShadow=true;scene.add(o);return o};
+ scene.add(new THREE.HemisphereLight(0xd9c6a9,0x211812,2.1));const sun=new THREE.DirectionalLight(0xffd5a2,3.1);sun.position.set(-5,8,5);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-10;sun.shadow.camera.right=10;sun.shadow.camera.top=10;sun.shadow.camera.bottom=-10;scene.add(sun);const lampLight=new THREE.PointLight(0xffc987,16,7,2);lampLight.position.set(4.4,2.2,-1.8);scene.add(lampLight);
+ addBox(14,.22,14,0,-.12,-1,floor,false);addBox(14,8,.25,0,4,-5,wall,false);addBox(.25,8,14,-7,4,-1,wall,false);addBox(14,.2,.25,0,.1,-4.83,darkWood,false);
+ // Window, mullions and curtains
+ addBox(5.4,4.5,.12,-3.6,3,-4.78,darkWood);addBox(5.05,4.16,.04,-3.6,3,-4.68,glass,false);addBox(.1,4.2,.08,-3.6,3,-4.58,cream,false);addBox(5.1,.1,.08,-3.6,3,-4.58,cream,false);
+ for(const x of [-6.2,-5.9,-1.2,-.9])addBox(.26,5.3,.35,x,3,-4.8,wood);addBox(.24,5.4,.3,-6.4,3,-4.5,cream);addBox(.24,5.4,.3,-.8,3,-4.5,cream);
+ for(let i=0;i<8;i++){const curtain=addBox(.22,5.3,.28,-6.75+i*.12,3,-4.25,mat(i%2?0x4d3c2f:0x70543e));curtain.rotation.z=(i-3.5)*.025;const right=addBox(.22,5.3,.28,-.45+i*.12,3,-4.25,mat(i%2?0x4d3c2f:0x70543e));right.rotation.z=(i-3.5)*.025}
+ // Framed wall artwork
+ addBox(2.3,2.6,.16,4.2,4,-4.78,darkWood);addBox(2.05,2.35,.04,4.2,4,-4.66,mat(0x96785a));addBox(1.45,1.7,.03,4.2,4,-4.61,mat(0x4a574b));
+ // Sofa and cushions
+ addBox(4.2,.65,1.6,2.4,.55,-1.8,sofa);addBox(4.2,1.7,.48,2.4,1.45,-2.45,sofa);addBox(.5,1.05,1.55,.35,1,-1.8,sofa);addBox(.5,1.05,1.55,4.45,1,-1.8,sofa);addBox(3.3,.18,1.25,2.4,.98,-1.75,sofaLight);for(let i=0;i<3;i++){const pillow=addBox(.82,.7,.28,1.1+i*1.25,1.65,-2.12,i===1?fabric:cream);pillow.rotation.z=(i-1)*.08}
+ // Rug and coffee table
+ const rug=addBox(6,.035,4,0,.02,.4,mat(0x5c4939));rug.rotation.y=.05;addBox(2.5,.18,1.35,0,.72,.15,wood);addBox(.12,.7,.12,-1,.38,.2,darkWood);addBox(.12,.7,.12,1,.38,.2,darkWood);addBox(.12,.7,.12,-1,.38,1.0,darkWood);addBox(.12,.7,.12,1,.38,1.0,darkWood);addCylinder(.12,.025,.04,0,.84,.15,mat(0x28221c));
+ // Sideboard and books
+ addBox(3.4,.8,.65,-4.1,.65,-1.6,darkWood);for(let i=0;i<4;i++)addBox(.12,.55,.42,-5.25+i*.5,1.3,-1.65,[mat(0x9c7653),mat(0x435347),mat(0x8b4e3a),mat(0xb29a78)][i]);
+ // Floor lamp
+ addCylinder(.08,.08,.12,5,.08,-1.5,darkWood);addCylinder(.035,.035,2.2,5,1.2,-1.5,wood);addCylinder(.65,.24,.72,5,2.55,-1.5,cream);lampLight.position.set(5,2.4,-1.5);
+ // Potted plant
+ addCylinder(.34,.27,.65,-5.8,.33,-.6,wood);for(let i=0;i<9;i++){const angle=i*Math.PI*2/9;const l=addSphere(.55,-5.8+Math.cos(angle)*.36,1.15+Math.sin(i*1.7)*.35,-.6+Math.sin(angle)*.3,leaf,.42,1,.18);l.rotation.z=Math.cos(angle)*.65}
+ // Books and framed photographs on the sideboard
+ addBox(.7,.05,.5,-4.1,1.15,-1.55,cream);addBox(.05,.8,.55,-3.2,1.45,-1.6,wood);
+ const resize=()=>{const w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};resize();const ro=new ResizeObserver(resize);ro.observe(el);const onResize=()=>resize();window.addEventListener("resize",onResize);const clock=new THREE.Clock();const animate=()=>{const t=clock.getElapsedTime(),p=pointer.current;camera.position.x+=(p.x*.68-camera.position.x)*.025;camera.position.y+=(2.25-p.y*.28-camera.position.y)*.025;camera.lookAt(p.x*.18,1.55-p.y*.08,-1.3);lampLight.intensity=15.5+Math.sin(t*1.2)*.3;renderer.render(scene,camera);raf=requestAnimationFrame(animate)};animate();return()=>{cancelAnimationFrame(raf);ro.disconnect();window.removeEventListener("resize",onResize);renderer.dispose();scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){if(Array.isArray(o.material))o.material.forEach(m=>m.dispose());else o.material.dispose()}})}}catch(e){console.warn("3D room unavailable; using CSS fallback",e);canvas.style.display="none"}return()=>{if(renderer)renderer.dispose();cancelAnimationFrame(raf)}},[]);
  useEffect(()=>{const canvas=portraitRef.current;if(!canvas)return;const ctx=canvas.getContext("2d");let raf=0,w=0,h=0,pts=[];const resize=()=>{const d=Math.min(devicePixelRatio||1,1.5);w=canvas.clientWidth;h=canvas.clientHeight;canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);pts=[];for(let y=0;y<h;y+=7)for(let x=0;x<w;x+=7){const nx=(x-w*.53)/(w*.24),ny=(y-h*.48)/(h*.38);if(nx*nx+ny*ny<1&&Math.random()>.26)pts.push({x,y,a:Math.random()*.45+.12,r:Math.random()*1.25+.3,p:Math.random()*6.28})}};resize();const ro=new ResizeObserver(resize);ro.observe(canvas);let t=0;const draw=()=>{ctx.clearRect(0,0,w,h);for(const p of pts){const shimmer=.55+.45*Math.sin(p.p+t*.012);ctx.fillStyle="rgba(222,203,180,"+(p.a*shimmer)+")";ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.28);ctx.fill()}t++;raf=requestAnimationFrame(draw)};draw();return()=>{cancelAnimationFrame(raf);ro.disconnect()}},[]);
  const moveTrack=dir=>{if(!trackRef.current)return;trackRef.current.scrollBy({left:dir*trackRef.current.clientWidth*.72,behavior:"smooth"})};
  return <main className="piven-rebuild">
   <header className="piven-topbar"><button className="piven-logo" onClick={()=>scrollTo({top:0,behavior:"smooth"})}>SR<span>®</span></button><nav><button onClick={()=>jump("projects")}>Portfolio</button><button onClick={()=>jump("about")}>About</button><button onClick={()=>jump("contact")}>Contacts</button></nav><button className="topbar-index" onClick={onSearch}>INDEX <span>↗</span></button></header>
   <section className="room-opening" id="home" ref={roomRef}>
-   <div className="room-scene" style={{"--wall-x":(-room.x*10)+"px","--wall-y":(-room.y*7)+"px","--window-x":(-room.x*17)+"px","--window-y":(-room.y*11)+"px","--frame-x":(room.x*12)+"px","--frame-y":(room.y*8)+"px","--chair-x":(-room.x*13)+"px","--chair-y":(-room.y*8)+"px","--rug-x":(-room.x*5)+"px","--rug-y":(-room.y*4)+"px"}}>
+   <div className="room-scene"><canvas ref={sceneCanvas} className="room-webgl" aria-label="Interactive 3D living room"/> 
     <div className="room-back-wall"/><div className="room-window"><i/><i/><i/><i/></div><div className="room-curtain curtain-left"/><div className="room-curtain curtain-right"/>
     <div className="room-floor"/><div className="room-rug"/><div className="room-console"><span/><span/><span/></div><div className="room-frame"><b>THE ART OF<br/>STORYTELLING</b><i>SR / 2026</i></div>
     <div className="room-lamp"><i/><b/><span/></div><div className="room-chair"><i/><b/><span/></div><div className="room-table"><i/><b/></div><div className="room-plant"><i/><i/><i/><b/></div><div className="room-lightwash"/>
