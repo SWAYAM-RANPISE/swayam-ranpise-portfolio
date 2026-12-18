@@ -70,18 +70,18 @@ function ImmersiveHome({items,onOpen,onSearch}) {
  const featured=[...docs.slice(0,3),...brands.slice(0,2),...editorial.slice(0,1),...cinema.slice(0,1)].filter((w,i,a)=>a.findIndex(x=>x.id===w.id)===i).slice(0,7);
  const lead=docs[0]||items.find(w=>BOARDS[w.id])||items[0];
  const count=kind=>items.filter(w=>kind.includes(w.kind)).length;
- const openKind=kind=>{const w=items.find(x=>x.kind===kind);if(w)onOpen("read/"+w.id);else onSearch()};
+ const jump=id=>document.getElementById(id)?.scrollIntoView({behavior:"smooth",block:"start"});
  return <main className="atelier-home">
   <header className="atelier-header">
    <button className="atelier-brand" onClick={()=>scrollTo({top:0,behavior:"smooth"})}>SR<span>—</span></button>
-   <nav aria-label="Main navigation"><a href="#selected-work">SELECTED WORK</a><a href="#disciplines">DISCIPLINES</a><a href="#about">ABOUT</a></nav>
-   <div className="atelier-header-actions"><button onClick={onSearch}>ARCHIVE <span>↗</span></button><a href="#contact">LET'S TALK <span>↗</span></a></div>
+   <nav aria-label="Main navigation"><button onClick={()=>jump("selected-work")}>SELECTED WORK</button><button onClick={()=>jump("disciplines")}>DISCIPLINES</button><button onClick={()=>jump("about")}>ABOUT</button></nav>
+   <div className="atelier-header-actions"><button onClick={onSearch}>ARCHIVE <span>↗</span></button><button onClick={()=>jump("contact")}>LET'S TALK <span>↗</span></button></div>
   </header>
   <section className="atelier-hero">
    <div className="atelier-hero-copy">
     <p className="atelier-eyebrow"><span/> INDEPENDENT WRITER & FILMMAKER <i>—</i> PUNE, INDIA</p>
     <h1>Stories<br/>with a <em>point</em><br/>of view<span className="atelier-period">.</span></h1>
-    <div className="atelier-hero-bottom"><p>I turn research, human behaviour and sharp ideas into stories people remember — across documentary, brands, editorial and film.</p><a href="#selected-work">EXPLORE THE WORK <b>↓</b></a></div>
+    <div className="atelier-hero-bottom"><p>I turn research, human behaviour and sharp ideas into stories people remember — across documentary, brands, editorial and film.</p><button onClick={()=>jump("selected-work")}>EXPLORE THE WORK <b>↓</b></button></div>
    </div>
    <div className="atelier-hero-art">
     {lead&&BOARDS[lead.id]?<button className="atelier-lead-image" onClick={()=>onOpen("read/"+lead.id)} aria-label={"Read "+lead.title}><img src={BASE+BOARDS[lead.id]} alt={"Storyboard for "+lead.title}/><span className="atelier-image-index">FEATURED STORY / 001</span><span className="atelier-image-open">OPEN STORY ↗</span></button>:<div className="atelier-art-placeholder"><span>THE<br/>STORY<br/>ROOM</span></div>}
