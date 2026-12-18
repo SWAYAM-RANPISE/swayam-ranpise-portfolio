@@ -81,3 +81,50 @@
  .rupture-interruption span{font-size:7px}
  .rupture-interruption b{font-size:76px}
 }
+
+
+/* Interactive editorial portal: the visitor chooses a line of curiosity. */
+.rabbit-hole{--rabbit-bg:#111;--rabbit-fg:#f5f2e9;--rabbit-hot:#d5f34b;background:var(--rabbit-bg);color:var(--rabbit-fg);padding:28px 8vw 24px;min-height:850px;position:relative;overflow:hidden;transition:background .35s}
+.rabbit-pink{--rabbit-bg:#f34d76;--rabbit-fg:#171717;--rabbit-hot:#d5f34b}
+.rabbit-blue{--rabbit-bg:#4237e8;--rabbit-fg:#fff;--rabbit-hot:#d5f34b}
+.rabbit-top,.rabbit-bottom{display:flex;justify-content:space-between;gap:15px;font:9px var(--mono);letter-spacing:.1em;border-bottom:1px solid currentColor;padding-bottom:15px}
+.rabbit-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:8vw;padding:85px 0 75px;align-items:center}
+.rabbit-eyebrow,.rabbit-question>span,.rabbit-picks-head{font:9px var(--mono);letter-spacing:.12em}
+.rabbit-left h2{font:clamp(65px,9vw,130px)/.78 var(--display);letter-spacing:-.1em;margin:35px 0}
+.rabbit-left h2 em{font:italic 700 .88em/.9 var(--serif);color:var(--rabbit-hot)}
+.rabbit-left>p{font:17px/1.55 var(--sans);max-width:350px;opacity:.8}
+.rabbit-choices{margin-top:55px;border-top:1px solid currentColor}
+.rabbit-choices button{display:grid;grid-template-columns:40px 1fr 25px;align-items:center;gap:15px;width:100%;padding:18px 0;background:none;border:0;border-bottom:1px solid currentColor;color:inherit;text-align:left;opacity:.48;transition:opacity .2s,padding .2s}
+.rabbit-choices button.active,.rabbit-choices button:hover{opacity:1;padding-left:12px}
+.rabbit-choices span,.rabbit-choices i{font:10px var(--mono);font-style:normal}
+.rabbit-choices b{font:clamp(20px,2.7vw,34px) var(--display);letter-spacing:-.06em}
+.rabbit-right{border:1px solid currentColor;animation:rabbit-arrive .45s ease both}
+@keyframes rabbit-arrive{from{opacity:0;transform:translateY(18px) rotate(1deg)}to{opacity:1;transform:translateY(0) rotate(0)}}
+.rabbit-question{min-height:365px;padding:35px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.rabbit-question h3{font:clamp(38px,5.2vw,74px)/.88 var(--display);letter-spacing:-.085em;max-width:600px;margin:55px 0 25px;position:relative;z-index:1}
+.rabbit-question>p{font:14px/1.5 var(--sans);max-width:320px;position:relative;z-index:1}
+.rabbit-orbit{position:absolute;right:-25px;top:15px;font:220px/1 var(--sans);color:var(--rabbit-hot);opacity:.9;transform:rotate(-18deg)}
+.rabbit-picks{padding:0 35px 25px}
+.rabbit-picks-head{display:flex;justify-content:space-between;border-top:1px solid currentColor;padding:15px 0}
+.rabbit-picks>button:not(.rabbit-all){width:100%;display:grid;grid-template-columns:35px 1fr auto;gap:10px;align-items:center;text-align:left;padding:15px 0;background:none;border:0;border-bottom:1px solid currentColor;color:inherit}
+.rabbit-picks>button span,.rabbit-picks>button i{font:9px var(--mono);font-style:normal}
+.rabbit-picks>button b{font:17px var(--display);letter-spacing:-.04em}
+.rabbit-picks>p{font:10px var(--mono);padding:15px 0}
+.rabbit-picks .rabbit-all{margin-top:20px;width:100%;padding:16px;background:var(--rabbit-hot);color:#171717;border:0;display:flex;justify-content:space-between;font:10px var(--mono);letter-spacing:.08em}
+.rabbit-bottom{border-top:1px solid currentColor;border-bottom:0;padding:15px 0 0}
+.rabbit-bottom b{font:clamp(14px,2vw,24px) var(--display);letter-spacing:-.04em}
+@media(max-width:760px){
+ .rabbit-hole{padding:22px 20px;min-height:0}
+ .rabbit-top{font-size:7px}.rabbit-top span:last-child{display:none}
+ .rabbit-layout{grid-template-columns:1fr;gap:40px;padding:55px 0}
+ .rabbit-left h2{font-size:clamp(65px,16vw,100px);margin:25px 0}
+ .rabbit-left>p{font-size:15px}
+ .rabbit-choices{margin-top:30px}
+ .rabbit-question{min-height:300px;padding:22px}
+ .rabbit-question h3{font-size:clamp(38px,10vw,60px);margin:45px 0 20px}
+ .rabbit-orbit{font-size:160px}
+ .rabbit-picks{padding:0 22px 20px}
+ .rabbit-picks>button b{font-size:14px}
+ .rabbit-bottom{font-size:7px;align-items:flex-start}
+ .rabbit-bottom span:nth-child(2){display:none}
+}
