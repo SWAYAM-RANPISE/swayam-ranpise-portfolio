@@ -66,6 +66,7 @@ function ImmersiveHome({items,onOpen,onSearch}) {
  const [progress,setProgress]=useState(0),[pointer,setPointer]=useState({x:0,y:0}),[indexOpen,setIndexOpen]=useState(false),[sound,setSound]=useState(false),[entered,setEntered]=useState(false);
  const audio=useRef(null),gain=useRef(null);
  useEffect(()=>{const sections=[...document.querySelectorAll(".thread-chapter")];const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)setProgress(Number(e.target.dataset.chapter))}),{threshold:.48});sections.forEach(s=>io.observe(s));return()=>io.disconnect()},[]);
+ useEffect(()=>{if(!indexOpen)return;const previous=document.body.style.overflow;document.body.style.overflow="hidden";const key=e=>{if(e.key==="Escape")setIndexOpen(false)};addEventListener("keydown",key);return()=>{document.body.style.overflow=previous;removeEventListener("keydown",key)}},[indexOpen]);
  useEffect(()=>{const move=e=>setPointer({x:e.clientX/innerWidth-.5,y:e.clientY/innerHeight-.5});addEventListener("pointermove",move,{passive:true});return()=>removeEventListener("pointermove",move)},[]);
  useEffect(()=>{if(!sound){if(gain.current)gain.current.gain.setTargetAtTime(0, audio.current?.currentTime||0,.3);return}try{const ctx=audio.current||new AudioContext();audio.current=ctx;const osc=ctx.createOscillator();const g=ctx.createGain();osc.type="sine";osc.frequency.value=55;g.gain.value=0;osc.connect(g);g.connect(ctx.destination);osc.start();g.gain.setTargetAtTime(.018,ctx.currentTime,.8);gain.current=g;return()=>{try{osc.stop()}catch{}}}catch{}},[sound]);
  const go=i=>{document.getElementById("chapter-"+i)?.scrollIntoView({behavior:"smooth"});setIndexOpen(false)};
@@ -87,7 +88,7 @@ function ImmersiveHome({items,onOpen,onSearch}) {
   <div className="thread-scroll">
    {chapters.map((c,i)=><section className={"thread-chapter chapter-tone-"+c.tone} id={"chapter-"+i} data-chapter={i} key={c.n}>
     <div className="chapter-inner"><div className="chapter-kicker"><span>{c.n} / CHAPTER</span><i/>{c.tag}</div>
-     {i===0?<div className="chapter-hero"><p className="chapter-pretitle">WRITER · STORYTELLER · FILMMAKER</p><h1>SWAYAM<br/><i>RANPISE</i><sup>®</sup></h1><p className="chapter-lede">{c.copy}</p><button className="chapter-continue" onClick={()=>go(1)}>FOLLOW THE THREAD <b>↓</b></button></div>:<div className="chapter-copy"><h2>{c.title}</h2><p>{c.copy}</p>{i===5?<a className="chapter-cta" href="mailto:swayamranpise.in31@gmail.com?subject=Project%20Enquiry%20%E2%80%94%20Swayam%20Ranpise">swayamranpise.in31@gmail.com <b>↗</b></a>:null}</div>}
+     {i===0?<div className="chapter-hero"><p className="chapter-pretitle">WRITER · STORYTELLER · FILMMAKER</p><h1>SWAYAM<br/><i>RANPISE</i><sup>®</sup></h1><p className="chapter-lede">{c.copy}</p><button className="chapter-continue" onClick={()=>go(1)}>FOLLOW THE THREAD <b>↓</b></button></div>:<div className="chapter-copy"><h2>{c.title}</h2><p>{c.copy}</p>{i===5?<ContactForm/>:null}</div>}
      {i>0&&i<5&&<div className="chapter-works"><div className="works-label">{i===4?"SELECTED FROM THE ARCHIVE":"SELECTED WORK / OPEN A MANUSCRIPT"}</div>{featured(i).map((w,j)=><button key={w.id} className="thread-work" onClick={()=>onOpen("read/"+w.id)}><span>{String(j+1).padStart(2,"0")}</span><b>{w.title}</b><i>{w.kind.toUpperCase()}</i><em>↗</em></button>)}<button className="chapter-all" onClick={()=>i===1?go(4):i===2?go(4):i===3?go(4):onSearch()}>EXPLORE THE COMPLETE ARCHIVE <b>↗</b></button></div>}
      <div className="chapter-bottom"><span>SWAYAM RANPISE / 2026</span><span>{i===5?"THANK YOU FOR FOLLOWING THE THREAD":"SCROLL TO CONTINUE ↓"}</span></div>
     </div></section>)}
@@ -97,7 +98,44 @@ function ImmersiveHome({items,onOpen,onSearch}) {
  </main>
 }
 function WorkReader({work,items,onBack,onNavigate}){const [zoom,setZoom]=useState(false);const board=BOARDS[work.id];const siblings=items.filter(w=>w.kind===work.kind);const index=siblings.findIndex(w=>w.id===work.id);const prev=siblings[index-1],next=siblings[index+1];useEffect(()=>{const fn=e=>{if(e.key==="Escape")setZoom(false)};addEventListener("keydown",fn);return()=>removeEventListener("keydown",fn)},[]);return <main className="thread-reader"><header><button onClick={onBack}>← RETURN TO THE THREAD</button><span>SR / ORIGINAL MANUSCRIPT</span></header><div className="reader-title"><span>{work.kind.toUpperCase()} / {work.section||work.market||"ORIGINAL"}</span><h1>{work.title}</h1><p>WRITTEN & DEVELOPED BY SWAYAM RANPISE</p></div>{board&&<figure className="reader-visual"><button onClick={()=>setZoom(true)}><img src={BASE+board} alt={"Storyboard for "+work.title}/><span>EXPAND VISUAL ↗</span></button><figcaption>VISUAL DEVELOPMENT / STORYBOARD</figcaption></figure>}{zoom&&<div className="reader-zoom" onClick={()=>setZoom(false)}><button onClick={()=>setZoom(false)}>CLOSE ×</button><img src={BASE+board} alt={"Expanded storyboard for "+work.title}/></div>}<article className="thread-manuscript" dangerouslySetInnerHTML={{__html:safeBody(work.body)}}/><nav className="reader-pagination"><button disabled={!prev} onClick={()=>prev&&onNavigate(prev.id)}><small>PREVIOUS</small><b>{prev?.title||"—"}</b></button><button disabled={!next} onClick={()=>next&&onNavigate(next.id)}><small>NEXT</small><b>{next?.title||"—"}</b></button></nav></main>}
-function Search({items,onClose,onOpen}){const [q,setQ]=useState("");const matches=items.filter(w=>q&&(w.title+" "+w.kind+" "+(w.section||"")+" "+(w.body||"")).toLowerCase().includes(q.toLowerCase())).slice(0,18);return <div className="thread-search" onMouseDown={e=>e.target===e.currentTarget&&onClose()}><section><button onClick={onClose}>CLOSE ×</button><label>SEARCH THE ARCHIVE</label><input autoFocus value={q} onChange={e=>setQ(e.target.value)} placeholder="A title, a subject, an idea…"/><div>{matches.map(w=><button key={w.id} onClick={()=>onOpen("read/"+w.id)}><span>{w.kind.toUpperCase()}</span><b>{w.title}</b><i>↗</i></button>)}</div></section></div>}
+function ContactForm(){
+ const [form,setForm]=useState({name:"",email:"",message:""});
+ const [status,setStatus]=useState("");
+ const [busy,setBusy]=useState(false);
+ const submit=async e=>{
+  e.preventDefault();setBusy(true);setStatus("");
+  try{
+   const response=await fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(form)});
+   const payload=await response.json().catch(()=>({}));
+   if(!response.ok)throw Error(payload.error||"The message could not be sent.");
+   setStatus("MESSAGE RECEIVED. THANK YOU.");setForm({name:"",email:"",message:""});
+  }catch(error){
+   const subject=encodeURIComponent("Project enquiry — "+(form.name||"Website visitor"));
+   const body=encodeURIComponent("Name: "+form.name+"\nEmail: "+form.email+"\n\n"+form.message);
+   setStatus("The direct form is unavailable. Use the email link below to send your enquiry.");
+   window.location.href="mailto:swayamranpise.in31@gmail.com?subject="+subject+"&body="+body;
+  }finally{setBusy(false)}
+ };
+ return <div className="thread-contact"><form onSubmit={submit}>
+  <div className="contact-fields"><label><span>YOUR NAME</span><input required maxLength="120" value={form.name} onChange={e=>setForm({...form,name:e.target.value})} placeholder="Name"/></label><label><span>EMAIL ADDRESS</span><input required type="email" maxLength="254" value={form.email} onChange={e=>setForm({...form,email:e.target.value})} placeholder="you@example.com"/></label></div>
+  <label className="contact-message"><span>WHAT ARE YOU THINKING?</span><textarea required minLength="10" maxLength="5000" rows="3" value={form.message} onChange={e=>setForm({...form,message:e.target.value})} placeholder="Tell me about the project…"/></label>
+  <div className="contact-submit"><button type="submit" disabled={busy}>{busy?"SENDING…":"SEND AN ENQUIRY"} <b>↗</b></button><span role="status">{status}</span></div>
+ </form><a className="contact-email" href="mailto:swayamranpise.in31@gmail.com">OR WRITE DIRECTLY · SWAYAMRANPISE.IN31@GMAIL.COM ↗</a></div>
+}
+function Search({items,onClose,onOpen}){
+ const [q,setQ]=useState(""),[kind,setKind]=useState("all");
+ useEffect(()=>{const key=e=>{if(e.key==="Escape")onClose()};addEventListener("keydown",key);return()=>removeEventListener("keydown",key)},[onClose]);
+ useEffect(()=>{const old=document.body.style.overflow;document.body.style.overflow="hidden";return()=>{document.body.style.overflow=old}},[]);
+ const kinds=[["all","ALL WORK"],["documentary","DOCUMENTARY"],["editorial","EDITORIAL"],["brand","BRAND"],["feature-film","FEATURE FILM"],["short-film","SHORT FILM"]];
+ const matches=items.filter(w=>(kind==="all"||w.kind===kind)&&(!q||(w.title+" "+w.kind+" "+(w.section||"")+" "+(w.market||"")+" "+(w.body||"")).toLowerCase().includes(q.toLowerCase())));
+ return <div className="thread-search" role="dialog" aria-modal="true" aria-label="Search the archive" onMouseDown={e=>e.target===e.currentTarget&&onClose()}><section>
+  <button className="search-close" onClick={onClose}>CLOSE ×</button><label>THE COMPLETE ARCHIVE / {items.length} ORIGINAL WORKS</label>
+  <input autoFocus value={q} onChange={e=>setQ(e.target.value)} placeholder="A title, a subject, an idea…"/>
+  <div className="archive-filters">{kinds.map(([value,label])=><button key={value} className={kind===value?"active":""} onClick={()=>setKind(value)}>{label}</button>)}</div>
+  <p className="archive-count">{matches.length} {matches.length===1?"WORK":"WORKS"} FOUND</p>
+  <div className="archive-results">{matches.map((w,j)=><button key={w.id} onClick={()=>onOpen("read/"+w.id)}><span>{String(j+1).padStart(2,"0")} / {w.kind.toUpperCase()}</span><b>{w.title}</b><i>↗</i></button>)}{matches.length===0&&<p className="archive-empty">NO MATCHES. TRY ANOTHER TITLE OR SUBJECT.</p>}</div>
+ </section></div>
+}
 export default function App(){const [items,setItems]=useState([]),[loading,setLoading]=useState(true),[error,setError]=useState(""),[route,setRoute]=useState(location.hash.replace(/^#\/?/,"")),[search,setSearch]=useState(false);
  useEffect(()=>{let active=true;const load=async()=>{try{const api=await fetch("/api/works",{headers:{accept:"application/json"}});if(api.ok){const p=await api.json();if(Array.isArray(p.data)&&p.data.length)return p.data}}catch(e){console.info("Using local portfolio archive.")}const r=await fetch(BASE+"data/manifest.json",{cache:"no-cache"});if(!r.ok)throw Error("Archive manifest unavailable.");const m=await r.json();const chunks=await Promise.all(m.chunks.map(async c=>{const x=await fetch(BASE+c.path,{cache:"no-cache"});if(!x.ok)throw Error("Unable to load "+c.path);return x.json()}));const all=chunks.flat();if(all.length!==m.total)throw Error("Archive integrity check failed.");return all};load().then(x=>{if(active){setItems(x);setLoading(false)}}).catch(e=>{if(active){setError(e.message);setLoading(false)}});const change=()=>setRoute(location.hash.replace(/^#\/?/,""));addEventListener("hashchange",change);return()=>{active=false;removeEventListener("hashchange",change)}},[]);
  useEffect(()=>{scrollTo({top:0,behavior:"instant"});if(typeof window.gtag==="function"){window.gtag("event","page_view",{page_path:location.pathname+location.hash,page_title:document.title,page_location:location.href});if(route.startsWith("read/"))window.gtag("event","script_open",{script_id:route.split("/")[1]})}},[route]);
