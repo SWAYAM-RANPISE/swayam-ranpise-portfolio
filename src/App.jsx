@@ -1,4 +1,4 @@
-import React,{useEffect,useMemo,useRef,useState} from "react";
+import React,{useEffect,useState} from "react";
 import DOMPurify from "dompurify";
 import {marked} from "marked";
 
@@ -34,111 +34,43 @@ const BOARDS={
 "42cafc9a1d0981bb8a1ffe63c3b9261c":"storyboards/brands/07-durex-a-christmas-surprise.png"
 };
 const safeBody=s=>DOMPurify.sanitize(marked.parse(String(s||"").replace(/<callout\b[^>]*>/gi,"<blockquote>").replace(/<\/callout>/gi,"</blockquote>").replace(/<table-of-contents\s*\/?>/gi,"").replace(/<page url="[^"]+">([\s\S]*?)<\/page>/gi,"$1"),{gfm:true,breaks:true}),{USE_PROFILES:{html:true},ADD_ATTR:["target","rel","class"]});
-function ImmersiveHome({items,onOpen,onSearch}) {
- const docs=items.filter(w=>w.kind==="documentary"&&BOARDS[w.id]);
- const brands=items.filter(w=>w.kind==="brand"&&BOARDS[w.id]);
- const editorial=items.filter(w=>w.kind==="editorial");
- const cinema=items.filter(w=>w.kind==="feature-film"||w.kind==="short-film");
- const featured=[...docs.slice(0,3),...brands.slice(0,2),...editorial.slice(0,1),...cinema.slice(0,1)].filter((w,i,a)=>a.findIndex(x=>x.id===w.id)===i).slice(0,7);
- const lead=docs[0]||items.find(w=>BOARDS[w.id])||items[0];
- const count=kind=>items.filter(w=>kind.includes(w.kind)).length;
- const jump=id=>document.getElementById(id)?.scrollIntoView({behavior:"smooth",block:"start"});
- return <main className="atelier-home">
-  <header className="atelier-header">
-   <button className="atelier-brand" onClick={()=>scrollTo({top:0,behavior:"smooth"})}>SR<span>—</span></button>
-   <nav aria-label="Main navigation"><button onClick={()=>jump("selected-work")}>SELECTED WORK</button><button onClick={()=>jump("disciplines")}>DISCIPLINES</button><button onClick={()=>jump("about")}>ABOUT</button></nav>
-   <div className="atelier-header-actions"><button onClick={onSearch}>ARCHIVE <span>↗</span></button><button onClick={()=>jump("contact")}>LET'S TALK <span>↗</span></button></div>
-  </header>
-  <section className="atelier-hero">
-   <div className="atelier-hero-copy">
-    <p className="atelier-eyebrow"><span/> INDEPENDENT WRITER & FILMMAKER <i>—</i> PUNE, INDIA</p>
-    <h1>Stories<br/>with a <em>point</em><br/>of view<span className="atelier-period">.</span></h1>
-    <div className="atelier-hero-bottom"><p>I turn research, human behaviour and sharp ideas into stories people remember — across documentary, brands, editorial and film.</p><button onClick={()=>jump("selected-work")}>EXPLORE THE WORK <b>↓</b></button></div>
-   </div>
-   <div className="atelier-hero-art">
-    {lead&&BOARDS[lead.id]?<button className="atelier-lead-image" onClick={()=>onOpen("read/"+lead.id)} aria-label={"Read "+lead.title}><img src={BASE+BOARDS[lead.id]} alt={"Storyboard for "+lead.title}/><span className="atelier-image-index">FEATURED STORY / 001</span><span className="atelier-image-open">OPEN STORY ↗</span></button>:<div className="atelier-art-placeholder"><span>THE<br/>STORY<br/>ROOM</span></div>}
-    <div className="atelier-art-note"><span>RESEARCH</span><i>×</i><span>IMAGINATION</span><i>×</i><span>EXECUTION</span></div>
-   </div>
-   <div className="atelier-hero-meta"><span>WRITING / DIRECTION / IDEAS</span><span>SCROLL TO DISCOVER ↓</span><span>01 — 04</span></div>
+
+function ImmersiveHome({items,onOpen,onSearch}){
+ const [progress,setProgress]=useState(0);
+ useEffect(()=>{const update=()=>{const max=document.documentElement.scrollHeight-innerHeight;setProgress(max>0?scrollY/max:0)};addEventListener("scroll",update,{passive:true});update();return()=>removeEventListener("scroll",update)},[]);
+ const docs=items.filter(w=>w.kind==="documentary"),brands=items.filter(w=>w.kind==="brand"),editorial=items.filter(w=>w.kind==="editorial"),films=items.filter(w=>w.kind==="feature-film"||w.kind==="short-film");
+ const featured=[...docs.slice(0,2),...brands.slice(0,2),...editorial.slice(0,1),...films.slice(0,1)];
+ const lead=docs.find(w=>BOARDS[w.id])||items.find(w=>BOARDS[w.id]);
+ const jump=id=>document.getElementById(id)?.scrollIntoView({behavior:"smooth"});
+ const reveal=(e)=>{const node=e.target;if(node instanceof Element)node.classList.add("is-visible")};
+ useEffect(()=>{const nodes=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){nodes.forEach(n=>n.classList.add("is-visible"));return}const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){reveal(entry);io.unobserve(entry.target)}}),{threshold:.12});nodes.forEach(n=>io.observe(n));return()=>io.disconnect()},[items.length]);
+ return <main className="experience">
+  <div className="scroll-meter"><i style={{transform:"scaleX("+progress+")"}}/></div>
+  <header className="topbar"><button className="wordmark" onClick={()=>scrollTo({top:0,behavior:"smooth"})}>SR<span>®</span></button><nav><button onClick={()=>jump("work")}>WORK</button><button onClick={()=>jump("practice")}>PRACTICE</button><button onClick={()=>jump("about")}>ABOUT</button></nav><div className="top-actions"><span>PUNE, IN</span><button onClick={()=>jump("contact")}>START A PROJECT <b>↗</b></button></div></header>
+  <section className="opening" id="top">
+   <div className="opening-kicker"><span>INDEPENDENT WRITER / FILMMAKER</span><span>AVAILABLE FOR SELECT PROJECTS <i/></span></div>
+   <div className="opening-main"><div className="opening-type"><p className="micro">IDEAS ARE EVERYWHERE. THE STORY IS IN WHAT YOU NOTICE.</p><h1>SWAYAM<br/><span>RANPISE</span><sup>®</sup></h1><div className="opening-foot"><p>Research-led stories for screens, brands and people who want to see things differently.</p><button onClick={()=>jump("work")}>SCROLL TO EXPLORE <span>↓</span></button></div></div>
+    <div className="orbit-stage" aria-label="Abstract three-dimensional sculpture"><div className="orbit-core"><div className="orbit-ring ring-a"/><div className="orbit-ring ring-b"/><div className="orbit-ring ring-c"/><div className="orbit-thread"/></div><span className="orbit-label label-top">OBSERVE / 01</span><span className="orbit-label label-bottom">CONNECT / 02</span><span className="orbit-coordinate">18°31' N<br/>73°51' E</span></div></div>
+   <div className="opening-bottom"><span>WRITING — DIRECTION — STORY</span><span>SCROLL TO FOLLOW THE THREAD ↓</span><span>© 2026</span></div>
   </section>
-  <section className="atelier-intro">
-   <span className="atelier-section-no">01 / THE PRACTICE</span>
-   <p>Not just words on a page.<br/><em>A way of seeing the world.</em></p>
-   <span className="atelier-intro-aside">I work at the intersection of<br/>research, culture and storytelling.</span>
+  <section className="manifesto reveal"><div className="section-index"><span>01</span><span>THE POINT OF VIEW</span></div><div className="manifesto-copy"><p>There is a story<br/>inside <em>everything.</em></p><div className="manifesto-note"><span className="asterisk">✳</span><p>In the systems we build. The things we believe. The choices we make. I look closer, find the connection, and turn it into a story worth staying for.</p></div></div><div className="manifesto-line"><span>LOOK CLOSER.</span><span>THINK DEEPER.</span><span>TELL IT BETTER.</span></div></section>
+  <section className="work-section" id="work"><div className="section-heading reveal"><div className="section-index"><span>02</span><span>SELECTED WORK</span></div><h2>Stories in<br/><em>different forms.</em></h2><p>A selection of original writing across documentary, editorial, brand storytelling and screen.</p></div>
+   {lead&&<button className="lead-project reveal" onClick={()=>onOpen("read/"+lead.id)}><div className="lead-image">{BOARDS[lead.id]&&<img src={BASE+BOARDS[lead.id]} alt={"Storyboard for "+lead.title}/>}<span>FEATURED STORY / 001</span><b>VIEW PROJECT ↗</b></div><div className="lead-caption"><span>DOCUMENTARY / LONG-FORM</span><strong>{lead.title}</strong><span>OPEN MANUSCRIPT ↗</span></div></button>}
+   <div className="project-grid">{featured.filter(w=>w.id!==lead?.id).slice(0,5).map((w,i)=><button key={w.id} className={"project-tile tile-"+i+" reveal"} onClick={()=>onOpen("read/"+w.id)}><div className="tile-visual">{BOARDS[w.id]?<img src={BASE+BOARDS[w.id]} alt={"Visual development for "+w.title} loading="lazy"/>:<span className="tile-word">{w.kind==="editorial"?"THE WRITTEN WORD":"ORIGINAL SCREEN STORY"}</span>}<i>↗</i></div><div className="tile-meta"><span>{w.kind.replace("-"," ").toUpperCase()}</span><span>0{i+2} / OPEN</span></div><strong>{w.title}</strong></button>)}</div>
+   <button className="archive-link" onClick={onSearch}><span>THE COMPLETE BODY OF WORK</span><b>ENTER THE ARCHIVE <i>↗</i></b><span>{items.length} MANUSCRIPTS</span></button>
   </section>
-  <section className="atelier-work" id="selected-work">
-   <div className="atelier-section-head"><div><span className="atelier-section-no">02 / SELECTED WORK</span><h2>Made to<br/><em>make you think.</em></h2></div><button onClick={onSearch}>VIEW ALL {items.length} WORKS <span>↗</span></button></div>
-   <div className="atelier-project-grid">
-    {featured.map((w,i)=><button key={w.id} className={"atelier-project project-"+i} onClick={()=>onOpen("read/"+w.id)}>
-     <span className="atelier-project-image">{BOARDS[w.id]?<img src={BASE+BOARDS[w.id]} alt={"Visual development for "+w.title} loading="lazy"/>:<span className="atelier-project-type">{w.kind==="editorial"?"THE WRITTEN WORD":"ORIGINAL SCREEN STORY"}</span>}<i>↗</i></span>
-     <span className="atelier-project-meta"><small>{String(i+1).padStart(2,"0")} / {w.kind.replace("-"," ").toUpperCase()}</small><small>{w.section||w.market||"ORIGINAL"}</small></span>
-     <strong>{w.title}</strong><span className="atelier-project-link">READ THE WORK ↗</span>
-    </button>)}
-   </div>
-   <div className="atelier-work-footer"><span>THE ARCHIVE CONTAINS THE FULL MANUSCRIPTS.</span><button onClick={onSearch}>ENTER THE ARCHIVE <b>↗</b></button></div>
-  </section>
-  <section className="atelier-disciplines" id="disciplines">
-   <div className="atelier-section-head"><div><span className="atelier-section-no">03 / THE DISCIPLINES</span><h2>Different formats.<br/><em>One instinct.</em></h2></div><p>Every medium has its own grammar. The objective stays the same: find the idea worth telling, then give it the right form.</p></div>
-   <div className="atelier-discipline-list">
-    <button onClick={()=>{const w=docs[0];w?onOpen("read/"+w.id):onSearch()}}><span>01</span><div><h3>Documentary</h3><p>Investigations into power, business, technology, history and people.</p></div><b>{count(["documentary"])} <small>WORKS</small></b><i>↗</i></button>
-    <button onClick={()=>{const w=editorial[0];w?onOpen("read/"+w.id):onSearch()}}><span>02</span><div><h3>Editorial</h3><p>Essays, arguments and observations with a distinct point of view.</p></div><b>{count(["editorial"])} <small>WORKS</small></b><i>↗</i></button>
-    <button onClick={()=>{const w=brands[0];w?onOpen("read/"+w.id):onSearch()}}><span>03</span><div><h3>Brand storytelling</h3><p>Campaign concepts and scripts built around human insight.</p></div><b>{count(["brand"])} <small>WORKS</small></b><i>↗</i></button>
-    <button onClick={()=>{const w=cinema[0];w?onOpen("read/"+w.id):onSearch()}}><span>04</span><div><h3>Film & screenwriting</h3><p>Original worlds, psychological tension and visual narratives.</p></div><b>{cinema.length} <small>WORKS</small></b><i>↗</i></button>
-   </div>
-  </section>
-  <section className="atelier-statement" id="about">
-   <span className="atelier-section-no">04 / A POINT OF VIEW</span>
-   <p>“The best stories don't simply tell us what happened. They change <em>what we notice.</em>”</p>
-   <div><span>SWAYAM RANPISE</span><span>WRITER · STORYTELLER · FILMMAKER</span></div>
-  </section>
-  <section className="atelier-contact" id="contact">
-   <div><span className="atelier-section-no">05 / THE NEXT PROJECT</span><h2>Have a story<br/>worth <em>telling?</em></h2><p>Documentaries · Brand campaigns · Editorial projects · Original screen stories</p></div>
-   <div className="atelier-contact-panel"><p>GOOD WORK STARTS WITH A GOOD CONVERSATION.</p><ContactForm/></div>
-  </section>
-  <footer className="atelier-footer"><button onClick={()=>scrollTo({top:0,behavior:"smooth"})}>SR<span>—</span></button><span>INDEPENDENT CREATIVE PRACTICE / PUNE, INDIA</span><span>© 2026 SWAYAM RANPISE</span><a href="mailto:swayamranpise.in31@gmail.com">EMAIL ↗</a></footer>
+  <section className="practice" id="practice"><div className="section-index reveal"><span>03</span><span>THE PRACTICE</span></div><div className="practice-intro reveal"><h2>One instinct.<br/><em>Many languages.</em></h2><p>Different formats demand different craft. The work begins the same way: understand the subject, find the tension, and make the audience care.</p></div><div className="practice-rows">
+   {[["01","DOCUMENTARY","Power, business, technology, history and the people behind the headlines.",docs.length],["02","EDITORIAL","Essays, arguments and observations shaped by a clear point of view.",editorial.length],["03","BRAND STORIES","Campaign ideas and scripts built around human insight.",brands.length],["04","FILM & SCREEN","Original worlds, psychological tension and visual narratives.",films.length]].map(([n,title,desc,total])=><div className="practice-row reveal" key={n}><span>{n}</span><h3>{title}</h3><p>{desc}</p><b>{String(total).padStart(2,"0")} <small>WORKS</small></b></div>)}</div></section>
+  <section className="about-section" id="about"><div className="section-index reveal"><span>04</span><span>THE PERSON BEHIND THE PAGE</span></div><div className="about-content reveal"><p className="about-quote">“A good story doesn't just give you information. It <em>changes your perspective.</em>”</p><div className="about-detail"><span>SWAYAM RANPISE — WRITER / FILMMAKER</span><p>I work across research, culture, systems and human behaviour. My process is built on curiosity, structural thinking and a belief that the right detail can change an entire story.</p><button onClick={()=>onSearch()}>EXPLORE THE ARCHIVE ↗</button></div></div><div className="about-stamp">SR<br/>®</div></section>
+  <section className="contact-section" id="contact"><div className="section-index reveal"><span>05</span><span>THE NEXT CHAPTER</span></div><div className="contact-layout reveal"><div><h2>Let's make<br/>something <em>matter.</em></h2><p>For documentary commissions, brand campaigns, editorial work and original screen projects.</p><a href="mailto:swayamranpise.in31@gmail.com">SWAYAMRANPISE.IN31@GMAIL.COM ↗</a></div><div className="contact-card"><span>HAVE A PROJECT IN MIND?</span><ContactForm/></div></div></section>
+  <footer className="site-footer"><button onClick={()=>scrollTo({top:0,behavior:"smooth"})}>SR<sup>®</sup></button><span>INDEPENDENT CREATIVE PRACTICE / PUNE, INDIA</span><span>© 2026 SWAYAM RANPISE</span><button onClick={()=>jump("top")}>BACK TO TOP ↑</button></footer>
  </main>
 }
-function WorkReader({work,items,onBack,onNavigate}){const [zoom,setZoom]=useState(false);const board=BOARDS[work.id];const siblings=items.filter(w=>w.kind===work.kind);const index=siblings.findIndex(w=>w.id===work.id);const prev=siblings[index-1],next=siblings[index+1];useEffect(()=>{const fn=e=>{if(e.key==="Escape")setZoom(false)};addEventListener("keydown",fn);return()=>removeEventListener("keydown",fn)},[]);return <main className="thread-reader"><header><button onClick={onBack}>← RETURN TO THE THREAD</button><span>SR / ORIGINAL MANUSCRIPT</span></header><div className="reader-title"><span>{work.kind.toUpperCase()} / {work.section||work.market||"ORIGINAL"}</span><h1>{work.title}</h1><p>WRITTEN & DEVELOPED BY SWAYAM RANPISE</p></div>{board&&<figure className="reader-visual"><button onClick={()=>setZoom(true)}><img src={BASE+board} alt={"Storyboard for "+work.title}/><span>EXPAND VISUAL ↗</span></button><figcaption>VISUAL DEVELOPMENT / STORYBOARD</figcaption></figure>}{zoom&&<div className="reader-zoom" onClick={()=>setZoom(false)}><button onClick={()=>setZoom(false)}>CLOSE ×</button><img src={BASE+board} alt={"Expanded storyboard for "+work.title}/></div>}<article className="thread-manuscript" dangerouslySetInnerHTML={{__html:safeBody(work.body)}}/><nav className="reader-pagination"><button disabled={!prev} onClick={()=>prev&&onNavigate(prev.id)}><small>PREVIOUS</small><b>{prev?.title||"—"}</b></button><button disabled={!next} onClick={()=>next&&onNavigate(next.id)}><small>NEXT</small><b>{next?.title||"—"}</b></button></nav></main>}
-function ContactForm(){
- const [form,setForm]=useState({name:"",email:"",message:""});
- const [status,setStatus]=useState("");
- const [busy,setBusy]=useState(false);
- const submit=async e=>{
-  e.preventDefault();setBusy(true);setStatus("");
-  try{
-   const response=await fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(form)});
-   const payload=await response.json().catch(()=>({}));
-   if(!response.ok)throw Error(payload.error||"The message could not be sent.");
-   setStatus("MESSAGE RECEIVED. THANK YOU.");setForm({name:"",email:"",message:""});
-  }catch(error){
-   const subject=encodeURIComponent("Project enquiry — "+(form.name||"Website visitor"));
-   const body=encodeURIComponent("Name: "+form.name+"\nEmail: "+form.email+"\n\n"+form.message);
-   setStatus("The direct form is unavailable. Use the email link below to send your enquiry.");
-   window.location.href="mailto:swayamranpise.in31@gmail.com?subject="+subject+"&body="+body;
-  }finally{setBusy(false)}
- };
- return <div className="thread-contact"><form onSubmit={submit}>
-  <div className="contact-fields"><label><span>YOUR NAME</span><input required maxLength="120" value={form.name} onChange={e=>setForm({...form,name:e.target.value})} placeholder="Name"/></label><label><span>EMAIL ADDRESS</span><input required type="email" maxLength="254" value={form.email} onChange={e=>setForm({...form,email:e.target.value})} placeholder="you@example.com"/></label></div>
-  <label className="contact-message"><span>WHAT ARE YOU THINKING?</span><textarea required minLength="10" maxLength="5000" rows="3" value={form.message} onChange={e=>setForm({...form,message:e.target.value})} placeholder="Tell me about the project…"/></label>
-  <div className="contact-submit"><button type="submit" disabled={busy}>{busy?"SENDING…":"SEND AN ENQUIRY"} <b>↗</b></button><span role="status">{status}</span></div>
- </form><a className="contact-email" href="mailto:swayamranpise.in31@gmail.com">OR WRITE DIRECTLY · SWAYAMRANPISE.IN31@GMAIL.COM ↗</a></div>
-}
-function Search({items,onClose,onOpen}){
- const [q,setQ]=useState(""),[kind,setKind]=useState("all");
- useEffect(()=>{const key=e=>{if(e.key==="Escape")onClose()};addEventListener("keydown",key);return()=>removeEventListener("keydown",key)},[onClose]);
- useEffect(()=>{const old=document.body.style.overflow;document.body.style.overflow="hidden";return()=>{document.body.style.overflow=old}},[]);
- const kinds=[["all","ALL WORK"],["documentary","DOCUMENTARY"],["editorial","EDITORIAL"],["brand","BRAND"],["feature-film","FEATURE FILM"],["short-film","SHORT FILM"]];
- const matches=items.filter(w=>(kind==="all"||w.kind===kind)&&(!q||(w.title+" "+w.kind+" "+(w.section||"")+" "+(w.market||"")+" "+(w.body||"")).toLowerCase().includes(q.toLowerCase())));
- return <div className="thread-search" role="dialog" aria-modal="true" aria-label="Search the archive" onMouseDown={e=>e.target===e.currentTarget&&onClose()}><section>
-  <button className="search-close" onClick={onClose}>CLOSE ×</button><label>THE COMPLETE ARCHIVE / {items.length} ORIGINAL WORKS</label>
-  <input autoFocus value={q} onChange={e=>setQ(e.target.value)} placeholder="A title, a subject, an idea…"/>
-  <div className="archive-filters">{kinds.map(([value,label])=><button key={value} className={kind===value?"active":""} onClick={()=>setKind(value)}>{label}</button>)}</div>
-  <p className="archive-count">{matches.length} {matches.length===1?"WORK":"WORKS"} FOUND</p>
-  <div className="archive-results">{matches.map((w,j)=><button key={w.id} onClick={()=>onOpen("read/"+w.id)}><span>{String(j+1).padStart(2,"0")} / {w.kind.toUpperCase()}</span><b>{w.title}</b><i>↗</i></button>)}{matches.length===0&&<p className="archive-empty">NO MATCHES. TRY ANOTHER TITLE OR SUBJECT.</p>}</div>
- </section></div>
-}
-export default function App(){const [items,setItems]=useState([]),[loading,setLoading]=useState(true),[error,setError]=useState(""),[route,setRoute]=useState(location.hash.replace(/^#\/?/,"")),[search,setSearch]=useState(false);
- useEffect(()=>{let active=true;const load=async()=>{try{const api=await fetch("/api/works",{headers:{accept:"application/json"}});if(api.ok){const p=await api.json();if(Array.isArray(p.data)&&p.data.length)return p.data}}catch(e){console.info("Using local portfolio archive.")}const r=await fetch(BASE+"data/manifest.json",{cache:"no-cache"});if(!r.ok)throw Error("Archive manifest unavailable.");const m=await r.json();const chunks=await Promise.all(m.chunks.map(async c=>{const x=await fetch(BASE+c.path,{cache:"no-cache"});if(!x.ok)throw Error("Unable to load "+c.path);return x.json()}));const all=chunks.flat();if(all.length!==m.total)throw Error("Archive integrity check failed.");return all};load().then(x=>{if(active){setItems(x);setLoading(false)}}).catch(e=>{if(active){setError(e.message);setLoading(false)}});const change=()=>setRoute(location.hash.replace(/^#\/?/,""));addEventListener("hashchange",change);return()=>{active=false;removeEventListener("hashchange",change)}},[]);
- useEffect(()=>{scrollTo({top:0,behavior:"instant"});if(typeof window.gtag==="function"){window.gtag("event","page_view",{page_path:location.pathname+location.hash,page_title:document.title,page_location:location.href});if(route.startsWith("read/"))window.gtag("event","script_open",{script_id:route.split("/")[1]})}},[route]);
- useEffect(()=>{document.title=(route.startsWith("read/")?items.find(w=>w.id===route.split("/")[1])?.title||"Manuscript":"Swayam Ranpise — One Thread")},[route,items]);
- const open=p=>{setSearch(false);location.hash=p},home=()=>{location.hash="";scrollTo({top:0,behavior:"smooth"})};if(loading)return <div className="thread-loading">SR <span>CONNECTING THE THREAD…</span></div>;if(error)return <div className="thread-loading">{error}<button onClick={()=>location.reload()}>RETRY ↻</button></div>;const parts=route.split("/"),work=parts[0]==="read"?items.find(w=>w.id===parts[1]):null;return <>{work?<WorkReader work={work} items={items} onBack={home} onNavigate={id=>open("read/"+id)}/>:<ImmersiveHome items={items} onOpen={open} onSearch={()=>setSearch(true)}/ >}{search&&<Search items={items} onClose={()=>setSearch(false)} onOpen={open}/>}</>}
+
+function WorkReader({work,items,onBack,onNavigate}){const [zoom,setZoom]=useState(false);const board=BOARDS[work.id];const siblings=items.filter(w=>w.kind===work.kind);const index=siblings.findIndex(w=>w.id===work.id);const prev=siblings[index-1],next=siblings[index+1];useEffect(()=>{const fn=e=>{if(e.key==="Escape")setZoom(false)};addEventListener("keydown",fn);return()=>removeEventListener("keydown",fn)},[]);return <main className="reader"><header className="reader-bar"><button onClick={onBack}>← BACK TO THE WORK</button><span>SR® / ORIGINAL MANUSCRIPT</span></header><div className="reader-title"><span>{work.kind.toUpperCase()} / {work.section||work.market||"ORIGINAL"}</span><h1>{work.title}</h1><p>WRITTEN & DEVELOPED BY SWAYAM RANPISE</p></div>{board&&<figure className="reader-visual"><button onClick={()=>setZoom(true)}><img src={BASE+board} alt={"Storyboard for "+work.title}/><span>EXPAND VISUAL ↗</span></button><figcaption>VISUAL DEVELOPMENT / STORYBOARD</figcaption></figure>}{zoom&&<div className="reader-zoom" onClick={()=>setZoom(false)}><button onClick={()=>setZoom(false)}>CLOSE ×</button><img src={BASE+board} alt={"Expanded storyboard for "+work.title}/></div>}<article className="manuscript" dangerouslySetInnerHTML={{__html:safeBody(work.body)}}/><nav className="reader-pagination"><button disabled={!prev} onClick={()=>prev&&onNavigate(prev.id)}><small>PREVIOUS</small><b>{prev?.title||"—"}</b></button><button disabled={!next} onClick={()=>next&&onNavigate(next.id)}><small>NEXT</small><b>{next?.title||"—"}</b></button></nav></main>}
+
+function ContactForm(){const [form,setForm]=useState({name:"",email:"",message:""});const [status,setStatus]=useState("");const [busy,setBusy]=useState(false);const submit=async e=>{e.preventDefault();setBusy(true);setStatus("");try{const response=await fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(form)});const payload=await response.json().catch(()=>({}));if(!response.ok)throw Error(payload.error||"The message could not be sent.");setStatus("MESSAGE RECEIVED. THANK YOU.");setForm({name:"",email:"",message:""})}catch(error){const subject=encodeURIComponent("Project enquiry — "+(form.name||"Website visitor"));const body=encodeURIComponent("Name: "+form.name+"\nEmail: "+form.email+"\n\n"+form.message);setStatus("The direct form is unavailable. Use the email link below to send your enquiry.");window.location.href="mailto:swayamranpise.in31@gmail.com?subject="+subject+"&body="+body}finally{setBusy(false)}};return <div className="contact-form"><form onSubmit={submit}><div className="form-fields"><label><span>YOUR NAME</span><input required maxLength="120" value={form.name} onChange={e=>setForm({...form,name:e.target.value})} placeholder="Name"/></label><label><span>EMAIL ADDRESS</span><input required type="email" maxLength="254" value={form.email} onChange={e=>setForm({...form,email:e.target.value})} placeholder="you@example.com"/></label></div><label className="message-field"><span>TELL ME ABOUT THE PROJECT</span><textarea required minLength="10" maxLength="5000" rows="3" value={form.message} onChange={e=>setForm({...form,message:e.target.value})} placeholder="A little context goes a long way…"/></label><div className="form-submit"><button type="submit" disabled={busy}>{busy?"SENDING…":"SEND ENQUIRY"} <b>↗</b></button><span role="status">{status}</span></div></form></div>}
+
+function Search({items,onClose,onOpen}){const [q,setQ]=useState(""),[kind,setKind]=useState("all");useEffect(()=>{const key=e=>{if(e.key==="Escape")onClose()};addEventListener("keydown",key);return()=>removeEventListener("keydown",key)},[onClose]);useEffect(()=>{const old=document.body.style.overflow;document.body.style.overflow="hidden";return()=>{document.body.style.overflow=old}},[]);const kinds=[["all","ALL WORK"],["documentary","DOCUMENTARY"],["editorial","EDITORIAL"],["brand","BRAND"],["feature-film","FEATURE FILM"],["short-film","SHORT FILM"]];const matches=items.filter(w=>(kind==="all"||w.kind===kind)&&(!q||(w.title+" "+w.kind+" "+(w.section||"")+" "+(w.market||"")+" "+(w.body||"")).toLowerCase().includes(q.toLowerCase())));return <div className="archive-overlay" role="dialog" aria-modal="true" aria-label="Search the archive" onMouseDown={e=>e.target===e.currentTarget&&onClose()}><section><button className="archive-close" onClick={onClose}>CLOSE ×</button><label>THE COMPLETE ARCHIVE / {items.length} ORIGINAL WORKS</label><input autoFocus value={q} onChange={e=>setQ(e.target.value)} placeholder="A title, a subject, an idea…"/><div className="archive-filters">{kinds.map(([value,label])=><button key={value} className={kind===value?"active":""} onClick={()=>setKind(value)}>{label}</button>)}</div><p className="archive-count">{matches.length} {matches.length===1?"WORK":"WORKS"} FOUND</p><div className="archive-results">{matches.map((w,j)=><button key={w.id} onClick={()=>onOpen("read/"+w.id)}><span>{String(j+1).padStart(2,"0")} / {w.kind.toUpperCase()}</span><b>{w.title}</b><i>↗</i></button>)}{matches.length===0&&<p className="archive-empty">NO MATCHES. TRY ANOTHER TITLE OR SUBJECT.</p>}</div></section></div>}
+
+export default function App(){const [items,setItems]=useState([]),[loading,setLoading]=useState(true),[error,setError]=useState(""),[route,setRoute]=useState(location.hash.replace(/^#\/?/,"")),[search,setSearch]=useState(false);useEffect(()=>{let active=true;const load=async()=>{try{const api=await fetch("/api/works",{headers:{accept:"application/json"}});if(api.ok){const p=await api.json();if(Array.isArray(p.data)&&p.data.length)return p.data}}catch(e){console.info("Using local portfolio archive.")}const r=await fetch(BASE+"data/manifest.json",{cache:"no-cache"});if(!r.ok)throw Error("Archive manifest unavailable.");const m=await r.json();const chunks=await Promise.all(m.chunks.map(async c=>{const x=await fetch(BASE+c.path,{cache:"no-cache"});if(!x.ok)throw Error("Unable to load "+c.path);return x.json()}));const all=chunks.flat();if(all.length!==m.total)throw Error("Archive integrity check failed.");return all};load().then(x=>{if(active){setItems(x);setLoading(false)}}).catch(e=>{if(active){setError(e.message);setLoading(false)}});const change=()=>setRoute(location.hash.replace(/^#\/?/,""));addEventListener("hashchange",change);return()=>{active=false;removeEventListener("hashchange",change)}},[]);useEffect(()=>{scrollTo({top:0,behavior:"instant"});if(typeof window.gtag==="function"){window.gtag("event","page_view",{page_path:location.pathname+location.hash,page_title:document.title,page_location:location.href});if(route.startsWith("read/"))window.gtag("event","script_open",{script_id:route.split("/")[1]})}},[route]);useEffect(()=>{document.title=(route.startsWith("read/")?items.find(w=>w.id===route.split("/")[1])?.title||"Manuscript":"Swayam Ranpise — Writer & Filmmaker")},[route,items]);const open=p=>{setSearch(false);location.hash=p},home=()=>{location.hash="";scrollTo({top:0,behavior:"smooth"})};if(loading)return <div className="loading-screen"><b>SR<sup>®</sup></b><span>BUILDING THE STORY WORLD…</span></div>;if(error)return <div className="loading-screen">{error}<button onClick={()=>location.reload()}>RETRY ↻</button></div>;const parts=route.split("/"),work=parts[0]==="read"?items.find(w=>w.id===parts[1]):null;return <>{work?<WorkReader work={work} items={items} onBack={home} onNavigate={id=>open("read/"+id)}/>:<ImmersiveHome items={items} onOpen={open} onSearch={()=>setSearch(true)}/ >}{search&&<Search items={items} onClose={()=>setSearch(false)} onOpen={open}/>}</>}
