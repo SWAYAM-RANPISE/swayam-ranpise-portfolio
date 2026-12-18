@@ -14,3 +14,70 @@
 .loading{min-height:100vh;display:grid;place-content:center;text-align:center;background:var(--blue);color:white}.loading span{font:90px var(--display);letter-spacing:-.1em}.loading p{font:9px var(--mono);letter-spacing:.1em}
 @media(max-width:760px){.nav{height:68px;padding:0 20px}.availability{display:none}.hero{min-height:auto;padding:18px 20px 0}.hero-overline{font-size:7px}.hero-title{grid-template-columns:1fr;padding:55px 0 25px}.hero-title h1{font-size:clamp(64px,15vw,110px)}.hero-side{display:grid;grid-template-columns:50px 1fr;align-items:center}.hero-side p{font-size:14px}.hero-side button{grid-column:2;justify-self:start}.hero-collage{height:190px;padding-left:0;gap:7px;margin:5px 0 25px}.collage-card{width:24%}.collage-3{display:none}.collage-sticker{width:76px;height:76px;font-size:8px;right:-4px;top:-22px}.hero-bottom{font-size:6px;flex-wrap:wrap}.hero-bottom span:last-child{display:none}.belief,.work-tease,.services,.about-tease,.contact-section{padding:65px 22px}.belief-grid,.about-columns,.contact-bottom{grid-template-columns:1fr;gap:25px;padding-top:35px}.belief h2,.work-intro h2,.services h2{font-size:clamp(54px,13vw,86px)}.work-intro{display:block;padding:35px 0}.work-intro p{margin-top:20px}.feature-grid,.collection-grid{grid-template-columns:1fr;gap:35px}.feature-0,.feature-3{margin-top:0}.feature-image{height:300px}.service-list button{grid-template-columns:30px 1fr 20px;gap:10px;padding:17px 0}.service-list b{font-size:22px}.service-list p{grid-column:2;grid-row:2;margin:0}.service-list i{grid-column:3;grid-row:1/3}.about-foot,.contact-bottom{display:flex;flex-direction:column}.contact-section h2{font-size:clamp(78px,19vw,140px)}.contact-social{font-size:7px}.archive-page,.collection-page,.about-page{padding:45px 22px 80px}.archive-page h1,.collection-page h1,.about-page h1{font-size:clamp(75px,18vw,125px);margin:45px 0 25px}.archive-list button{grid-template-columns:25px 1fr 20px;gap:8px}.archive-list small{display:none}.archive-list b{font-size:16px}.archive-tools input{width:100%;padding:12px 0}.project-top{padding:20px 22px;font-size:7px}.project-heading{padding:55px 22px}.project-heading h1{font-size:clamp(45px,12vw,78px)}.project-board{padding:18px 20px}.project-manuscript{padding:45px 22px;font-size:16px}.project-end{margin:0 22px;flex-direction:column}.menu-overlay{padding:105px 22px 35px}.menu-big button{font-size:clamp(42px,12vw,72px)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+
+/* Signature experience: the idea refuses to stay inside the frame. */
+.rupture-hero{background:var(--acid);color:var(--ink);min-height:calc(100svh - 78px);padding-top:18px}
+.rupture-hero .hero-overline{border-color:rgba(23,23,23,.45)}
+.rupture-topline{display:flex;justify-content:space-between;margin-top:22px;font:9px var(--mono);letter-spacing:.12em}
+.rupture-title{position:relative;display:grid;grid-template-columns:1fr 220px;align-items:end;gap:25px;padding:42px 0 22px}
+.rupture-title h1{font:clamp(76px,12.7vw,194px)/.76 var(--display);letter-spacing:-.105em;margin:0;position:relative;z-index:1}
+.rupture-title h1 em{font-style:normal;color:var(--blue)}
+.rupture-title h1 i{font:italic 700 .94em/.9 var(--serif);letter-spacing:-.09em;color:var(--orange)}
+.rupture-aside{position:relative;z-index:2;padding-bottom:9px}
+.rupture-star{font:68px/1 var(--sans);color:var(--orange);display:block;animation:rupture-spin 18s linear infinite;transform-origin:center;width:max-content}
+@keyframes rupture-spin{to{transform:rotate(360deg)}}
+.rupture-aside p{font:17px/1.35 var(--sans);max-width:220px;margin:15px 0}
+.rupture-aside .rupture-aside-small{font:10px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.rupture-aside button{margin-top:14px;border:0;background:var(--blue);color:white;padding:14px 16px;font:10px var(--mono);letter-spacing:.08em;transform:rotate(-2deg);box-shadow:4px 4px 0 var(--ink);transition:transform .2s,box-shadow .2s}
+.rupture-aside button:hover{transform:translate(-3px,-3px) rotate(1deg);box-shadow:7px 7px 0 var(--ink)}
+.rupture-note{position:absolute;right:28%;top:6%;width:100px;height:100px;border-radius:50%;background:var(--orange);color:white;display:grid;place-content:center;text-align:center;font:10px/1.2 var(--mono);transform:rotate(13deg);z-index:2;box-shadow:4px 5px 0 var(--ink)}
+.rupture-reveal{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(23,23,23,.45);padding:12px 0 16px;font:9px var(--mono);letter-spacing:.08em;min-height:43px}
+.rupture-reveal b{font:clamp(12px,1.5vw,18px) var(--display);letter-spacing:-.03em}
+.rupture-hero .hero-collage{height:clamp(140px,17vw,230px);margin-bottom:22px;padding-left:2vw}
+.rupture-hero .collage-card{border:3px solid var(--ink);box-shadow:7px 7px 0 var(--blue)}
+.rupture-hero .collage-sticker{background:var(--orange);border:2px solid var(--ink);font:10px/1.15 var(--mono);width:105px;height:105px;right:2vw;top:-20px}
+.rupture-hero .hero-bottom{border-color:rgba(23,23,23,.45)}
+.rupture-hero.is-escaped .rupture-title h1{animation:idea-breakout .65s cubic-bezier(.2,.8,.2,1) both}
+.rupture-hero.is-escaped .rupture-title h1 em{color:var(--orange)}
+.rupture-hero.is-escaped .rupture-note{transform:rotate(-18deg) scale(1.15);background:var(--blue)}
+.rupture-hero.is-escaped .collage-card:nth-child(odd){transform:rotate(5deg) translateY(-16px)}
+.rupture-hero.is-escaped .collage-card:nth-child(even){transform:rotate(-5deg) translateY(14px)}
+@keyframes idea-breakout{0%{transform:translateX(0) skewX(0)}35%{transform:translateX(14px) skewX(-3deg)}70%{transform:translateX(-8px) skewX(2deg)}100%{transform:translateX(0) skewX(0)}}
+.rupture-manifesto{background:var(--blue);color:white;padding:85px 8vw 105px}
+.rupture-manifesto .section-tag{border-color:rgba(255,255,255,.5)}
+.rupture-manifesto-grid{display:grid;grid-template-columns:.55fr 1.4fr .7fr;gap:35px;align-items:end;padding-top:55px}
+.manifesto-label{font:9px var(--mono);letter-spacing:.12em;color:var(--acid)}
+.rupture-manifesto h2{font:clamp(48px,7.2vw,105px)/.88 var(--display);letter-spacing:-.09em;margin:0}
+.rupture-manifesto h2 em{font:italic 700 .9em/.95 var(--serif);color:var(--acid)}
+.manifesto-copy{padding-bottom:5px}
+.manifesto-copy>span{font:9px var(--mono);color:var(--acid);letter-spacing:.08em}
+.manifesto-copy p{font:15px/1.6 var(--sans);max-width:300px}
+.manifesto-copy button{border:0;border-bottom:1px solid white;background:none;color:white;padding:8px 0;font:9px var(--mono);letter-spacing:.08em}
+.rupture-interruption{background:var(--orange);color:white;padding:35px 8vw;display:grid;grid-template-columns:1fr auto;align-items:center;gap:15px}
+.rupture-interruption span{font:9px var(--mono);letter-spacing:.1em}
+.rupture-interruption b{font:clamp(70px,13vw,180px)/.75 var(--display);letter-spacing:-.1em;grid-column:2;grid-row:1/3}
+.rupture-interruption span:last-child{grid-column:1;grid-row:2}
+@media(max-width:760px){
+ .rupture-hero{min-height:auto;padding:18px 20px 0}
+ .rupture-topline{font-size:7px}
+ .rupture-title{grid-template-columns:1fr;padding:48px 0 20px}
+ .rupture-title h1{font-size:clamp(64px,15vw,112px)}
+ .rupture-aside{display:grid;grid-template-columns:45px 1fr;column-gap:12px;align-items:center}
+ .rupture-star{font-size:42px;grid-row:1/4}
+ .rupture-aside p{font-size:14px;max-width:none;margin:4px 0}
+ .rupture-aside .rupture-aside-small{font-size:8px}
+ .rupture-aside button{grid-column:2;justify-self:start;margin-top:8px;padding:11px 12px}
+ .rupture-note{right:4%;top:28%;width:72px;height:72px;font-size:8px}
+ .rupture-reveal{gap:12px;align-items:flex-start;font-size:7px}
+ .rupture-reveal b{font-size:10px;text-align:right}
+ .rupture-hero .hero-collage{height:160px;padding-left:0;margin:5px 0 20px}
+ .rupture-hero .collage-sticker{width:76px;height:76px;font-size:8px;right:-4px;top:-16px}
+ .rupture-manifesto{padding:60px 22px 70px}
+ .rupture-manifesto-grid{grid-template-columns:1fr;gap:20px;padding-top:35px}
+ .rupture-manifesto h2{font-size:clamp(48px,12vw,80px)}
+ .manifesto-copy p{max-width:100%}
+ .rupture-interruption{padding:28px 22px;grid-template-columns:1fr auto}
+ .rupture-interruption span{font-size:7px}
+ .rupture-interruption b{font-size:76px}
+}
