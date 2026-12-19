@@ -19,7 +19,8 @@
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "motion": "^12.23.24",
-    "animejs": "^5.0.0"
+    "animejs": "^5.0.0",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "vite": "^6.3.5",
