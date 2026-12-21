@@ -14,19 +14,42 @@ export function DisciplineArchive({ items, onOpen }) {
   const [query,setQuery]=useState("");
   const filtered = useMemo(() => {
     const q=query.trim().toLowerCase();
-    return groups.map(group => ({...group, sections:group.sections.map(([label,section,count]) => ({
-      label, section, expected:count,
-      works:items.filter(w=>group.kind.includes(w.kind)&&w.section===section&&(!q||w.title.toLowerCase().includes(q)||w.body?.toLowerCase().includes(q)))
-    }))})),[items,query]);
+    return groups.map(group => ({
+      ...group,
+      sections: group.sections.map(([label,section,count]) => ({
+        label,
+        section,
+        expected: count,
+        works: items.filter(work =>
+          group.kind.includes(work.kind) &&
+          work.section === section &&
+          (!q || work.title.toLowerCase().includes(q) || work.body?.toLowerCase().includes(q))
+        )
+      }))
+    }));
+  }, [items, query]);
+
   return <section className="discipline-archive section-pad" id="archive">
     <div className="section-index"><span>03 / THE COMPLETE ARCHIVE</span><span>44 MANUSCRIPTS / 9 COLLECTIONS</span></div>
-    <div className="archive-intro"><div><p className="eyebrow">THE WORK, IN FULL</p><h2>Every idea has<br/><em>its own file.</em></h2></div><div><p>Browse the complete collection by discipline and language. Every title opens its own reader with the full manuscript—not an excerpt or summary.</p><label className="archive-search"><span>SEARCH ALL 44 WORKS</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search titles or manuscript text…"/></label></div></div>
-    <div className="archive-groups">{filtered.map(group=><section className="archive-group" id={group.id} key={group.id}>
-      <header className="archive-group-heading"><span>{group.number} / DISCIPLINE</span><div><h3>{group.title}</h3><p>{group.intro}</p></div><b>{String(group.sections.reduce((n,s)=>n+s.works.length,0)).padStart(2,"0")}</b></header>
-      {group.sections.map(section=><div className="archive-subsection" key={section.section}>
-        <div className="archive-subsection-heading"><h4>{section.label}</h4><span>{String(section.works.length).padStart(2,"0")} / {String(section.expected).padStart(2,"0")} WORKS</span></div>
-        <div className="archive-work-list">{section.works.map((work,index)=><button key={work.id} onClick={()=>onOpen(work.id)}><span>{String(index+1).padStart(2,"0")}</span><VisualPlate className="archive-row-visual" src={archiveConfig.boardById[work.id] ? import.meta.env.BASE_URL + archiveConfig.boardById[work.id] : archiveConfig.imageById[work.id]} title={work.title}/><strong>{work.title}</strong><small>{work.kind.replace(/-/g," ").toUpperCase()}</small><b>↗</b></button>)}{!section.works.length&&<p className="archive-empty">No matching work in this section.</p>}</div>
-      </div>)}
-    </section>)}</div>
+    <div className="archive-intro">
+      <div><p className="eyebrow">THE WORK, IN FULL</p><h2>Every idea has<br/><em>its own file.</em></h2></div>
+      <div><p>Browse the complete collection by discipline and language. Every title opens its own reader with the full manuscript—not an excerpt or summary.</p><label className="archive-search"><span>SEARCH ALL 44 WORKS</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search titles or manuscript text…"/></label></div>
+    </div>
+    <div className="archive-groups">
+      {filtered.map(group => <section className="archive-group" id={group.id} key={group.id}>
+        <header className="archive-group-heading"><span>{group.number} / DISCIPLINE</span><div><h3>{group.title}</h3><p>{group.intro}</p></div><b>{String(group.sections.reduce((n,s)=>n+s.works.length,0)).padStart(2,"0")}</b></header>
+        {group.sections.map(section => <div className="archive-subsection" key={section.section}>
+          <div className="archive-subsection-heading"><h4>{section.label}</h4><span>{String(section.works.length).padStart(2,"0")} / {String(section.expected).padStart(2,"0")} WORKS</span></div>
+          <div className="archive-work-list">
+            {section.works.map((work,index) => <button key={work.id} onClick={()=>onOpen(work.id)}>
+              <span>{String(index+1).padStart(2,"0")}</span>
+              <VisualPlate className="archive-row-visual" src={archiveConfig.boardById[work.id] ? import.meta.env.BASE_URL + archiveConfig.boardById[work.id] : archiveConfig.imageById[work.id]} title={work.title}/>
+              <strong>{work.title}</strong><small>{work.kind.replace(/-/g," ").toUpperCase()}</small><b>↗</b>
+            </button>)}
+            {!section.works.length && <p className="archive-empty">No matching work in this section.</p>}
+          </div>
+        </div>)}
+      </section>)}
+    </div>
   </section>;
 }
