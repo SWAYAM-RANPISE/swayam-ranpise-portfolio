@@ -7,8 +7,7 @@ import { Hero } from "./components/Hero";
 import { About } from "./components/About";
 import { SelectedWork } from "./components/SelectedWork";
 import { ProjectDetail } from "./components/ProjectDetail";
-import { FilmArchive } from "./components/FilmArchive";
-import { WritingArchive } from "./components/WritingArchive";
+import { DisciplineArchive } from "./components/DisciplineArchive";
 import { Capabilities } from "./components/Capabilities";
 import { ContactFooter } from "./components/ContactFooter";
 import "./darkroom.css";
@@ -28,7 +27,7 @@ export default function App(){
  if(loading)return <div className="boot-screen"><b>SR<span>®</span></b><p>DEVELOPING THE ARCHIVE</p><i/></div>;
  if(error)return <div className="boot-screen"><b>ARCHIVE UNAVAILABLE</b><p>{error}</p><button onClick={()=>location.reload()}>RETRY ↻</button></div>;
  return <MotionConfig reducedMotion="user"><div className="portfolio-shell">
-  <AnimatePresence mode="wait">{selected?<ProjectDetail key={selected.id} work={selected} items={items} onClose={close} onNavigate={open}/>:<motion.main key="home" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}}><Navigation onSearch={()=>setSearch(true)}/><Hero count={items.length} onExplore={()=>document.getElementById("work")?.scrollIntoView({behavior:"smooth"})}/><About/><SelectedWork items={items} onOpen={open}/><FilmArchive items={items} onOpen={open}/><WritingArchive items={items} onOpen={open}/><Capabilities/><ContactFooter/></motion.main>}</AnimatePresence>
+  <AnimatePresence mode="wait">{selected?<ProjectDetail key={selected.id} work={selected} items={items} onClose={close} onNavigate={open}/>:<motion.main key="home" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}}><Navigation onSearch={()=>setSearch(true)}/><Hero count={items.length} onExplore={()=>document.getElementById("work")?.scrollIntoView({behavior:"smooth"})}/><About/><SelectedWork items={items}/><DisciplineArchive items={items} onOpen={open}/><Capabilities/><ContactFooter/></motion.main>}</AnimatePresence>
   <AnimatePresence>{search&&<ArchiveSearch items={items} onClose={()=>setSearch(false)} onOpen={open}/>}</AnimatePresence>
  </div></MotionConfig>;
 }
