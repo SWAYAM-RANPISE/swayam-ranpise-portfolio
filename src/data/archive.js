@@ -45,8 +45,7 @@ export const archiveConfig = {
     "42cafc9a1d09802685e8d2a2d2a05e41": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1400&q=85&sat=-25",
     "42cafc9a1d09815b887fd9d51a5a8a3a": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400&q=85&sat=-30",
     "42cafc9a1d09818f9a8cda83a91822aa": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1400&q=85&sat=-20",
-    "brand-tubi-rediscover-2026": "https://images.unsplash.com/photo-1489599849927-2ee91c9?auto=format&fit=crop&w=1400&q=85" 
-    "brand-nfl-from-fan-to-hero": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1400&q=85",
+    "brand-tubi-rediscover-2026": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1400&q=85",\n    "brand-nfl-from-fan-to-hero": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1400&q=85",
     "brand-trojan-christmas-surprise": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=1400&q=85"
   }
 };
