@@ -1,15 +1,17 @@
 const JSON_HEADERS={"content-type":"application/json; charset=utf-8","cache-control":"no-store","x-content-type-options":"nosniff","referrer-policy":"no-referrer","x-frame-options":"DENY"};
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:JSON_HEADERS});
-const CHUNKS=Array.from({length:7},(_,i)=>`/data/manuscripts-${String(i+1).padStart(2,"0")}.json`);
+const CHUNKS=Array.from({length:8},(_,i)=>`/data/manuscripts-${String(i+1).padStart(2,"0")}.json`);
 async function seedIfEmpty(env){
  const row=await env.DB.prepare("SELECT COUNT(*) AS total FROM works").first();
- if(Number(row?.total||0)>0)return Number(row.total);
+ if(Number(row?.total||0)===44)return 44;
  const all=[];
  for(const path of CHUNKS){
   const response=await env.ASSETS.fetch(new Request(new URL(path,"https://portfolio.internal")));
   if(!response.ok)throw new Error("Could not load archive seed "+path);
   const chunk=await response.json();all.push(...chunk);
  }
+ const ids=all.map(w=>String(w.id));
+ const stale=await env.DB.prepare(`DELETE FROM works WHERE id NOT IN (${ids.map(()=>"?").join(",")})`).bind(...ids).run();
  const statements=all.map(w=>env.DB.prepare("INSERT OR IGNORE INTO works (id,kind,title,section,market,body,source_url,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?)").bind(
   String(w.id),String(w.kind||""),String(w.title||""),String(w.section||""),String(w.market||""),String(w.body||""),String(w.sourceUrl||""),new Date().toISOString(),new Date().toISOString()
  ));
