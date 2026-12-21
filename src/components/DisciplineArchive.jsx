@@ -1,5 +1,7 @@
 import { useMemo, useState } from "react";
-import "./discipline-archive.css";\nimport { archiveConfig } from "../data/archive";\nimport { VisualPlate } from "./VisualPlate";
+import "./discipline-archive.css";
+import { archiveConfig } from "../data/archive";
+import { VisualPlate } from "./VisualPlate";
 
 const groups = [
   { id:"youtube", number:"01", title:"YouTube documentary scripts", intro:"Research-led documentary writing, developed for distinct audiences and languages.", kind:["documentary"], sections:[["International English","International English",11],["Indian Hinglish","Indian Hinglish",7],["Indian Marathi","Indian Marathi",3]] },
