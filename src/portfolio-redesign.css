@@ -90,3 +90,5 @@ body{overflow-x:hidden}button,a{font:inherit}button{color:inherit;cursor:pointer
 .manuscript-body{max-width:760px;font-size:16px;line-height:1.9}
 .manuscript-body h2{font-size:clamp(30px,3vw,40px)}
 @media(max-width:760px){.archive-work-list button{grid-template-columns:25px 76px minmax(0,1fr) 18px;gap:10px;min-height:88px}.archive-row-visual{width:76px;height:60px}.archive-work-list button strong{font-size:16px}.archive-work-list button>small{display:none}.social-links{gap:16px}.manuscript-body{font-size:15px;line-height:1.85}}
+
+.about-heading{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0}.about-role{margin-top:30px;padding-top:14px;border-top:1px solid #17171735;width:min(100%,280px);font:9px/1.6 var(--mono);letter-spacing:.12em;color:#8b7256}.about-social{margin-top:34px;padding-top:20px;border-top:1px solid #17171735}.about-social .eyebrow{margin-bottom:0;color:#8b7256}.social-links{margin-top:15px}.site-footer .social-links{margin:0;gap:15px}.site-footer .social-links a{font-size:8px;color:#d5d0c6}.site-footer .social-links a:hover{color:#e4b18d}
