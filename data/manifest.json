@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated": "2026-12-07",
+  "generated": "2026-12-21",
   "source": "Notion export; page content embedded locally",
-  "total": 42,
+  "total": 44,
   "counts": {
     "documentary": 21,
     "editorial": 10,
-    "brand": 7,
+    "brand": 9,
     "feature-film": 2,
     "short-film": 2
   },
@@ -38,6 +38,10 @@
     {
       "path": "data/manuscripts-07.json",
       "sha": "17deb9dcafc9d15c0a9d2dbed49fa58ec4fa7c11"
+    },
+    {
+      "path": "data/manuscripts-08.json",
+      "sha": "pending"
     }
   ]
 }
