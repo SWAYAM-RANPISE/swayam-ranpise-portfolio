@@ -4,16 +4,16 @@ A cinematic portfolio platform for documentary scripts, editorial writing, comme
 
 ## Portfolio structure
 
-The public archive contains 42 complete manuscripts, grouped into four disciplines and nine subsections:
+The public archive contains 44 complete manuscripts, grouped into four disciplines and nine subsections:
 
 | Discipline | Subsections | Works |
 | --- | --- | ---: |
 | YouTube documentary scripts | International English (11), Indian Hinglish (7), Indian Marathi (3) | 21 |
-| Brand advertising | International (4), Indian (3) | 7 |
+| Brand advertising | International (6), Indian (3) | 9 |
 | Editorial articles | English (5), Marathi (5) | 10 |
 | Film scripts | Feature films (2), Short films (2) | 4 |
 
-The homepage's **Selected Work** area contains only the four discipline entry points. Each subsection lists its complete works, and every title opens the full manuscript reader. Manuscript text and the seven source JSON batches are preserved without rewriting.
+The homepage's **Selected Work** area contains only the four discipline entry points. Each subsection lists its complete works, and every title opens the full manuscript reader. Manuscript text and the eight source JSON batches are preserved without rewriting.
 
 ## Platform architecture
 - **Frontend:** React 19 + Vite; cinematic archive, search, manuscript reader, storyboard lightbox and responsive navigation.
@@ -26,7 +26,7 @@ The homepage's **Selected Work** area contains only the four discipline entry po
 
 ## API
 - `GET /api/health` — API and database health.
-- `GET /api/works` — searchable archive. On first request, the Worker imports the seven existing JSON batches into D1.
+- `GET /api/works` — searchable archive. On first request, the Worker imports the eight JSON batches into D1.
 - `GET /api/works/:id` — single manuscript.
 - `POST /api/events` — records a page-view event.
 - `GET /api/analytics/summary` — aggregate views, visitors, daily views and popular pages.
@@ -56,7 +56,7 @@ npx wrangler dev
    - Build command: `npm run build`
    - Deploy command: `npx wrangler deploy`
 5. In Worker Settings → Variables and Secrets, add a secret named `ADMIN_TOKEN` with a long random value. Keep it private; it protects the inquiry inbox.
-6. Connect the GitHub repository and deploy the `emergent-visual-rebuild` branch as a preview first. Production should remain on the current live branch until desktop/mobile QA is complete.
+6. Connect the GitHub repository and deploy the `main` branch as a preview first. Production should remain on the current live branch until desktop/mobile QA is complete.
 
 The Worker serves the built frontend and handles `/api/*` on the same origin. Do not use `npx wrangler preview` as the production deploy command.
 
@@ -69,4 +69,4 @@ The existing Pages workflow sets `GITHUB_PAGES=true` so the repository can conti
 - `contact_messages`: validated inquiry submissions.
 
 ## Content integrity
-The existing 42 works remain in the seven JSON batches and are used as the source of truth for the initial D1 import. The 28 storyboard assets remain in `public/storyboards`. The UI does not rewrite manuscript content.
+The current 44 works remain in the eight JSON batches and are used as the source of truth for the initial D1 import. The 28 storyboard assets remain in `public/storyboards`. The UI does not rewrite manuscript content.
