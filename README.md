@@ -2,6 +2,19 @@
 
 A cinematic portfolio platform for documentary scripts, editorial writing, commercial campaigns and film projects.
 
+## Portfolio structure
+
+The public archive contains 42 complete manuscripts, grouped into four disciplines and nine subsections:
+
+| Discipline | Subsections | Works |
+| --- | --- | ---: |
+| YouTube documentary scripts | International English (11), Indian Hinglish (7), Indian Marathi (3) | 21 |
+| Brand advertising | International (4), Indian (3) | 7 |
+| Editorial articles | English (5), Marathi (5) | 10 |
+| Film scripts | Feature films (2), Short films (2) | 4 |
+
+The homepage's **Selected Work** area contains only the four discipline entry points. Each subsection lists its complete works, and every title opens the full manuscript reader. Manuscript text and the seven source JSON batches are preserved without rewriting.
+
 ## Platform architecture
 - **Frontend:** React 19 + Vite; cinematic archive, search, manuscript reader, storyboard lightbox and responsive navigation.
 - **Backend:** Cloudflare Workers REST API (`src/worker.js`).

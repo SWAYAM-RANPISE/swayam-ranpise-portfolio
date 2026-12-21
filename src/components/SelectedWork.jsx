@@ -1,18 +1,33 @@
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import { archiveConfig } from "../data/archive";
 import { VisualPlate } from "./VisualPlate";
-const filters=[["all","All work"],["documentary","Documentary"],["brand","Brand"],["editorial","Editorial"],["feature-film","Feature films"],["short-film","Short films"]];
-export function SelectedWork({ items, onOpen }) {
- const [filter,setFilter]=useState("all"),[layout,setLayout]=useState("grid");
- const shown=useMemo(()=>items.filter(w=>filter==="all"||w.kind===filter),[items,filter]);
- const base=import.meta.env.BASE_URL;
- return <section className="work section-pad" id="work"><div className="section-index"><span>02 / SELECTED WORK</span><span>THE ARCHIVE — {String(shown.length).padStart(2,"0")} ENTRIES</span></div>
-  <div className="work-heading"><h2>Selected<br/><em>work.</em></h2><p>Documentaries, campaigns, essays and original screen stories. Each project begins with a question worth following.</p></div>
-  <div className="work-toolbar"><div className="work-filters">{filters.map(([v,l])=><button key={v} className={filter===v?"active":""} onClick={()=>setFilter(v)}>{l}</button>)}</div><div className="layout-switch"><button className={layout==="grid"?"active":""} onClick={()=>setLayout("grid")}>GRID</button><button className={layout==="list"?"active":""} onClick={()=>setLayout("list")}>INDEX</button></div></div>
-  <div className={`work-grid ${layout==="list"?"work-list":""}`}>{shown.map((w,i)=><button className="work-card" key={w.id} onClick={()=>onOpen(w.id)}>
-    <VisualPlate src={archiveConfig.boardById[w.id]?base+archiveConfig.boardById[w.id]:null} title={w.title} className="work-card-plate"/>
-    <div className="work-card-meta"><span>{String(i+1).padStart(2,"0")} / {w.kind.replace(/-/g," ").toUpperCase()}</span><span>{w.section||w.market||"ORIGINAL"}</span></div>
-    <h3>{w.title}</h3><div className="work-card-bottom"><span>OPEN PROJECT</span><b>↗</b></div>
-   </button>)}</div>
- </section>;
+
+const disciplines = [
+  { id: "youtube", number: "01", title: "YouTube documentary scripts", short: "DOCUMENTARY", kind: "documentary", description: "Research-led stories about power, business, technology, history and society.", count: 21 },
+  { id: "brand", number: "02", title: "Brand advertising", short: "CAMPAIGNS", kind: "brand", description: "Commercial concepts built around human insight, visual ideas and narrative.", count: 7 },
+  { id: "editorial", number: "03", title: "Editorial articles", short: "EDITORIAL", kind: "editorial", description: "Long-form essays and cultural analysis in English and Marathi.", count: 10 },
+  { id: "film", number: "04", title: "Film scripts", short: "SCREENWRITING", kind: "film", description: "Original feature-film and short-film concepts for the screen.", count: 4 }
+];
+
+export function SelectedWork({ items }) {
+  const cards = useMemo(() => disciplines.map(d => {
+    const works = items.filter(w => d.kind === "film" ? w.kind === "feature-film" || w.kind === "short-film" : w.kind === d.kind);
+    return { ...d, works, count: works.length, cover: works[0] };
+  }), [items]);
+  const base = import.meta.env.BASE_URL;
+  const go = id => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  return <section className="work section-pad" id="work">
+    <div className="section-index"><span>02 / SELECTED WORK</span><span>FOUR CREATIVE DISCIPLINES / {items.length} WORKS</span></div>
+    <div className="work-heading"><h2>Selected<br/><em>work.</em></h2><p>Four disciplines. Forty-two pieces of original writing. Explore the work by format, language and audience.</p></div>
+    <div className="discipline-cards">
+      {cards.map(card => <button className="discipline-card" key={card.id} onClick={() => go(card.id)}>
+        <div className="discipline-card-visual">
+          <VisualPlate src={card.cover && archiveConfig.boardById[card.cover.id] ? base + archiveConfig.boardById[card.cover.id] : null} title={card.title}/>
+          <span className="discipline-card-index">{card.number}</span>
+          <span className="discipline-card-count">{String(card.count).padStart(2,"0")} WORKS</span>
+        </div>
+        <div className="discipline-card-copy"><span>{card.short}</span><h3>{card.title}</h3><p>{card.description}</p><b>EXPLORE SECTION ↗</b></div>
+      </button>)}
+    </div>
+  </section>;
 }
