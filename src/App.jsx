@@ -11,6 +11,7 @@ import { DisciplineArchive } from "./components/DisciplineArchive";
 import { Capabilities } from "./components/Capabilities";
 import { ContactFooter } from "./components/ContactFooter";
 import "./darkroom.css";
+import "./portfolio-redesign.css";
 function ArchiveSearch({items,onClose,onOpen}) {
  const [q,setQ]=useState("");
  useEffect(()=>{const k=e=>e.key==="Escape"&&onClose();addEventListener("keydown",k);const old=document.body.style.overflow;document.body.style.overflow="hidden";return()=>{removeEventListener("keydown",k);document.body.style.overflow=old}},[onClose]);
