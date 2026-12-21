@@ -18,7 +18,7 @@ export function SelectedWork({ items }) {
   const go = id => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
   return <section className="work section-pad" id="work">
     <div className="section-index"><span>02 / SELECTED WORK</span><span>FOUR CREATIVE DISCIPLINES / {items.length} WORKS</span></div>
-    <div className="work-heading"><h2>Selected<br/><em>work.</em></h2><p>Four disciplines. Forty-two pieces of original writing. Explore the work by format, language and audience.</p></div>
+    <div className="work-heading"><h2>Selected<br/><em>work.</em></h2><p>Four disciplines. Forty-four pieces of original writing. Explore the work by format, language and audience.</p></div>
     <div className="discipline-cards">
       {cards.map(card => <button className="discipline-card" key={card.id} onClick={() => go(card.id)}>
         <div className="discipline-card-visual">
