@@ -5,8 +5,8 @@ export const siteConfig = {
   about: {
     headline: "Storytelling as an investigative craft.",
     paragraphs: [
-      "I work across documentary research, brand storytelling, editorial writing and original screen stories. My interest is in the human tension inside complex subjects — the people, incentives and quiet systems shaping everyday life.",
-      "The process moves from research to structure, from structure to voice, and from voice to a visual language that gives an idea its clearest form."
+      "I am a Pune-based writer and filmmaker working across documentary scripts, brand campaigns, editorial writing and original screenplays. My work is driven by an interest in people, power, psychology and the systems that shape public and private life.",
+      "I begin by understanding the subject: its context, its people, the forces shaping it and the questions that remain unanswered. Research gives the work its foundation; structure gives it direction; visual thinking gives it a form an audience can experience."
     ],
     pillars: [
       ["01", "People & Power", "Agency, hierarchy and the choices people make inside systems."],
@@ -21,6 +21,7 @@ export const siteConfig = {
     ["04", "Brand Storytelling", "Campaign concepts and scripts built around human insight."],
     ["05", "Narrative Development", "Story architecture, treatments, pitch material and structural diagnostics."]
   ],
+  social: { instagram: "https://www.instagram.com/swayam_ranpise_/", linkedin: "https://www.linkedin.com/in/swayam-ranpise-31872b219", x: "https://x.com/SWAYAMRANPISE31" },
   contact: {
     email: "swayamranpise.in31@gmail.com",
     location: "Pune, India",
