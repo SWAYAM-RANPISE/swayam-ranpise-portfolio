@@ -22,7 +22,7 @@ export function SelectedWork({ items }) {
     <div className="discipline-cards">
       {cards.map(card => <button className="discipline-card" key={card.id} onClick={() => go(card.id)}>
         <div className="discipline-card-visual">
-          <VisualPlate src={card.cover && archiveConfig.boardById[card.cover.id] ? base + archiveConfig.boardById[card.cover.id] : null} title={card.title}/>
+          <VisualPlate src={card.cover ? (archiveConfig.boardById[card.cover.id] ? base + archiveConfig.boardById[card.cover.id] : archiveConfig.imageById[card.cover.id]) : null} title={card.title}/>
           <span className="discipline-card-index">{card.number}</span>
           <span className="discipline-card-count">{String(card.count).padStart(2,"0")} WORKS</span>
         </div>
