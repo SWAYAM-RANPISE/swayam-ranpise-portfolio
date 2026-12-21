@@ -18,7 +18,7 @@ export function DisciplineArchive({ items, onOpen }) {
     }))})),[items,query]);
   return <section className="discipline-archive section-pad" id="archive">
     <div className="section-index"><span>03 / THE COMPLETE ARCHIVE</span><span>44 MANUSCRIPTS / 9 COLLECTIONS</span></div>
-    <div className="archive-intro"><div><p className="eyebrow">THE WORK, IN FULL</p><h2>Every idea has<br/><em>its own file.</em></h2></div><div><p>Browse the complete collection by discipline and language. Every title opens its own reader with the full manuscript—not an excerpt or summary.</p><label className="archive-search"><span>SEARCH ALL 42 WORKS</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search titles or manuscript text…"/></label></div></div>
+    <div className="archive-intro"><div><p className="eyebrow">THE WORK, IN FULL</p><h2>Every idea has<br/><em>its own file.</em></h2></div><div><p>Browse the complete collection by discipline and language. Every title opens its own reader with the full manuscript—not an excerpt or summary.</p><label className="archive-search"><span>SEARCH ALL 44 WORKS</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search titles or manuscript text…"/></label></div></div>
     <div className="archive-groups">{filtered.map(group=><section className="archive-group" id={group.id} key={group.id}>
       <header className="archive-group-heading"><span>{group.number} / DISCIPLINE</span><div><h3>{group.title}</h3><p>{group.intro}</p></div><b>{String(group.sections.reduce((n,s)=>n+s.works.length,0)).padStart(2,"0")}</b></header>
       {group.sections.map(section=><div className="archive-subsection" key={section.section}>
