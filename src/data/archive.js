@@ -28,7 +28,26 @@ export const archiveConfig = {
     "42cafc9a1d09818f9d4fde40abca1f6d": "storyboards/brands/04-range-rover-sport-the-chase.png",
     "42cafc9a1d0981b09483e0384c7269d2": "storyboards/brands/05-apple-big-cinema-small-camera.png",
     "42cafc9a1d098150ae05c98c125485b9": "storyboards/brands/06-amazon-the-neighborhood-route.png",
-    "42cafc9a1d0981bb8a1ffe63c3b9261c": "storyboards/brands/07-durex-a-christmas-surprise.png"
+    "brand-trojan-christmas-surprise": "storyboards/brands/07-trojan-a-christmas-surprise.png"
+  },
+  imageById: {
+    "42cafc9a1d09813eb890d45c5057df0d": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1400&q=85",
+    "42cafc9a1d098159be3aec65b2ed6d52": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1400&q=85",
+    "42cafc9a1d09810185a2d806638aaf5c": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1400&q=85",
+    "42cafc9a1d0981dbba9ac4e3eb954d97": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1400&q=85",
+    "42cafc9a1d0981218ed5c2942162fcfe": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1400&q=85",
+    "42cafc9a1d0981a8ace2ef1e88c17dc4": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1400&q=85",
+    "42cafc9a1d09810c8690dbbeeb65b06b": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400&q=85",
+    "42cafc9a1d0981039cd0c9f4514ea602": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1400&q=85",
+    "42cafc9a1d0981138a27e25869052930": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1400&q=85",
+    "42cafc9a1d098184af84f1a50abab85f": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1400&q=85",
+    "42cafc9a1d0980b4a2d4eaf9fd7eba57": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1400&q=85",
+    "42cafc9a1d09802685e8d2a2d2a05e41": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1400&q=85&sat=-25",
+    "42cafc9a1d09815b887fd9d51a5a8a3a": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400&q=85&sat=-30",
+    "42cafc9a1d09818f9a8cda83a91822aa": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1400&q=85&sat=-20",
+    "brand-tubi-rediscover-2026": "https://images.unsplash.com/photo-1489599849927-2ee91c9?auto=format&fit=crop&w=1400&q=85" 
+    "brand-nfl-from-fan-to-hero": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1400&q=85",
+    "brand-trojan-christmas-surprise": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=1400&q=85"
   }
 };
 export async function loadArchive(baseUrl = "/") {
