@@ -22,4 +22,9 @@
   Object.keys(batch).forEach(function (id) {
     window.SCRIPTS[id] = batch[id].content;
   });
+  /* Title-based aliases cover both the legacy archive slugs and current campaign titles. */
+  window.SCRIPTS["durex-crazzy-ho-gaya"] = batch["durex-a-christmas-surprise"].content;
+  window.SCRIPTS["nfl-two-minute-warning"] = batch["nfl-from-fan-to-hero"].content;
+  window.SCRIPTS["tubi-free-with-ads"] = batch["tubi-rediscover-the-joy-of-discovering"].content;
+  window.SCRIPTS["trojan-hold-the-line"] = batch["trojan-speculative-concept"].content;
 })();
