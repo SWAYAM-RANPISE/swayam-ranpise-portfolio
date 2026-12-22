@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="Swayam Ranpise is an independent writer and commercial scriptwriter working across YouTube scripts, advertising and editorial writing in English, Hinglish and Marathi.">
+  <title>Swayam Ranpise — Independent Writer & Commercial Scriptwriter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .archive-section{padding-top:110px;padding-bottom:110px;border-top:1px solid var(--line)}
+    .archive-tools{margin:44px 0 26px;display:grid;gap:14px}
+    .archive-search-label{font:9px var(--mono);letter-spacing:.11em;color:var(--muted)}
+    #archive-search{width:100%;max-width:620px;border:1px solid var(--line);background:transparent;padding:15px 16px;color:var(--ink);font:14px var(--sans);outline:none}
+    #archive-search:focus{border-color:var(--rust)}
+    .archive-filters{display:flex;gap:8px;flex-wrap:wrap}
+    .archive-filters button,.manuscript-top button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 13px;font:9px var(--mono);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+    .archive-filters button.active,.archive-filters button:hover,.manuscript-top button:hover{background:var(--dark);color:#fff;border-color:var(--dark)}
+    .archive-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;border-top:1px solid var(--line)}
+    .archive-item{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);cursor:pointer}
+    .archive-item h3{font:500 19px var(--serif);margin:5px 0 0;line-height:1.35}
+    .archive-item .archive-category{font:9px var(--mono);letter-spacing:.1em;color:var(--rust);text-transform:uppercase}
+    .archive-item .archive-open{font:18px var(--sans);color:var(--rust)}
+    .archive-loading,.archive-empty{font:13px var(--sans);color:var(--muted);padding:22px 0}
+    .manuscript-viewer{margin-top:50px;border-top:1px solid var(--ink);padding-top:22px}
+    .manuscript-top{display:flex;justify-content:space-between;align-items:center;gap:20px;font:9px var(--mono);letter-spacing:.1em;color:var(--muted)}
+    #manuscript-title{font:500 clamp(30px,5vw,58px) var(--serif);line-height:1.12;margin:34px 0 42px;max-width:900px}
+    .manuscript-content{max-width:850px;font:15px/1.85 var(--sans);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+    .manuscript-content h1,.manuscript-content h2,.manuscript-content h3{font-family:var(--serif);line-height:1.25;margin:30px 0 12px}
+    .manuscript-content h1{font-size:32px}.manuscript-content h2{font-size:26px}.manuscript-content h3{font-size:21px}
+    .manuscript-content strong{font-weight:700}.manuscript-content em{font-style:italic}
+    @media(max-width:700px){.archive-grid{grid-template-columns:1fr}.archive-section{padding-top:76px;padding-bottom:76px}.manuscript-top{align-items:flex-start}.manuscript-content{font-size:14px}}
+  </style>
+
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Swayam Ranpise home">SR<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#work">Selected work</a><a href="#film">Screenwriting</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-meta"><span class="eyebrow">INDEPENDENT WRITER · INDIA</span><span class="availability"><i></i> OPEN FOR SELECT PROJECTS</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="overline">WORDS WITH INTENTION. STORIES WITH DIRECTION.</p>
+          <h1>Swayam<br><em>Ranpise.</em></h1>
+          <p class="hero-description">I write scripts, shape commercial narratives and develop editorial stories through research, structure and a clear sense of audience.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#work">Explore selected work <span>↘</span></a><a class="text-link" href="#contact">Start a conversation <span>↗</span></a></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract editorial composition">
+          <div class="art-index">PORTFOLIO<br>2026 — 2027</div>
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-disc"><span>THE<br>STORY<br><i>MATTERS.</i></span></div>
+          <div class="art-caption">RESEARCH<br>× NARRATIVE<br>× PURPOSE</div>
+          <div class="art-number">01</div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>YOUTUBE · ADVERTISING · EDITORIAL</span><span>ENGLISH / HINGLISH / MARATHI</span><span class="scroll-cue">SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker"><span>01 / THE WRITER</span><span>ABOUT</span></div>
+      <div class="intro-grid">
+        <h2>Ideas deserve<br><em>to be told well.</em></h2>
+        <div class="intro-text"><p class="lead">I am an independent writer working across video storytelling, commercial advertising and editorial publishing.</p><p>My process brings together deep research, structured thinking and narrative craft. The goal is simple: make the message clear, make the story matter and make the work fit the medium it is created for.</p><p>I work directly with creators, brands, advertising agencies, publishers and editorial teams across Indian and international markets.</p><div class="language-line"><span>WORKING LANGUAGES</span><strong>English&nbsp; · &nbsp;Hinglish&nbsp; · &nbsp;Marathi</strong></div></div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-kicker"><span>02 / WHAT I DO</span><span>SERVICES</span></div>
+      <div class="section-heading"><h2>Three disciplines.<br><em>One writing practice.</em></h2><p>From the first research question to the final line, each assignment is developed for its audience, format and purpose.</p></div>
+      <div class="service-list">
+        <article class="service-row"><div class="service-no">01</div><div class="service-main"><h3>YouTube<br>scriptwriting</h3><p>Research-led scripts built for attention, clarity and narrative momentum.</p><div class="tag-list"><span>Documentaries</span><span>Explainers</span><span>Education</span><span>Business & tech</span><span>History & society</span><span>Short & long form</span></div></div><div class="service-side"><span class="service-mark">↗</span><span class="service-languages">EN · HI · MR</span><a href="https://app.notion.com/p/42bafc9a1d0980bfbbf9c92517781a03" target="_blank" rel="noopener">View script portfolio ↗</a></div></article>
+        <article class="service-row"><div class="service-no">02</div><div class="service-main"><h3>Commercial &<br>brand scripts</h3><p>Creative concepts and scripts that connect a brand message to a human insight.</p><div class="tag-list"><span>TVCs</span><span>Digital video ads</span><span>Brand films</span><span>Product commercials</span><span>Campaign concepts</span><span>Hooks & taglines</span></div></div><div class="service-side"><span class="service-mark">✳</span><span class="service-languages">CONCEPT · COPY · SCRIPT</span><a href="https://app.notion.com/p/42bafc9a1d098168aa38d2068ee0549a" target="_blank" rel="noopener">View advertising portfolio ↗</a></div></article>
+        <article class="service-row"><div class="service-no">03</div><div class="service-main"><h3>Newspaper &<br>magazine writing</h3><p>Thoughtful editorial work shaped around a strong angle, evidence and a distinct voice.</p><div class="tag-list"><span>Articles & features</span><span>Opinion</span><span>Columns</span><span>Explainers</span><span>Editorial stories</span><span>Digital & print</span></div></div><div class="service-side"><span class="service-mark">¶</span><span class="service-languages">EN · MR</span><a href="https://app.notion.com/p/42bafc9a1d09811f96d0c51d471f8702" target="_blank" rel="noopener">View editorial portfolio ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-kicker"><span>03 / THE BODY OF WORK</span><span>SELECTED PORTFOLIO</span></div>
+      <div class="section-heading work-heading"><h2>A growing archive<br><em>of original work.</em></h2><p>Explore selected collections across languages, formats and creative disciplines. Each collection opens its dedicated portfolio archive.</p></div>
+      <div class="work-grid">
+        <a class="work-card work-feature" href="https://app.notion.com/p/42bafc9a1d0980bfbbf9c92517781a03" target="_blank" rel="noopener"><div class="card-visual visual-film"><span class="visual-label">FIELD NOTES / 01</span><div class="visual-lines"></div><div class="visual-word">THE<br><i>WHY</i></div><span class="visual-foot">RESEARCH · NARRATIVE · VOICE</span></div><div class="card-info"><div><span class="card-type">YOUTUBE SCRIPTWRITING</span><h3>Stories built to hold attention.</h3><p>Documentaries, explainers and narrative-led scripts across three languages.</p></div><span class="card-arrow">↗</span></div><div class="card-stats"><strong>21</strong><span>SCRIPTS</span><i></i><span>11 ENGLISH · 7 HINGLISH · 3 MARATHI</span></div></a>
+        <a class="work-card" href="https://app.notion.com/p/42bafc9a1d098168aa38d2068ee0549a" target="_blank" rel="noopener"><div class="card-visual visual-ad"><span class="visual-label">CAMPAIGN STUDIES / 02</span><div class="ad-frame"><span>MAKE<br>IT<br><em>MEAN.</em></span><small>THE BRAND SCRIPT DESK</small></div><span class="visual-foot">INSIGHT → IDEA → EXECUTION</span></div><div class="card-info"><div><span class="card-type">COMMERCIAL ADVERTISING</span><h3>Ideas with a point of view.</h3><p>Speculative concepts for Indian and international brands.</p></div><span class="card-arrow">↗</span></div><div class="card-stats"><strong>07</strong><span>CONCEPTS</span><i></i><span>3 INDIAN · 4 INTERNATIONAL</span></div></a>
+        <a class="work-card" href="https://app.notion.com/p/42bafc9a1d09811f96d0c51d471f8702" target="_blank" rel="noopener"><div class="card-visual visual-editorial"><span class="visual-label">THE EDITORIAL DESK / 03</span><div class="editorial-sheet"><span>NOTES ON</span><strong>THE<br>WORLD<br><i>WE LIVE IN.</i></strong><small>ESSAYS · CULTURE · ANALYSIS</small></div><span class="visual-foot">ARGUMENT · CONTEXT · VOICE</span></div><div class="card-info"><div><span class="card-type">NEWSPAPER & MAGAZINE</span><h3>Ideas examined with care.</h3><p>Articles, features and editorial writing in English and Marathi.</p></div><span class="card-arrow">↗</span></div><div class="card-stats"><strong>10</strong><span>ARTICLES</span><i></i><span>5 ENGLISH · 5 MARATHI</span></div></a>
+      </div>
+      <p class="portfolio-note">Portfolio counts reflect the current collection. Advertising concepts are independent speculative work, not commissioned or official brand campaigns.</p>
+    </section>
+
+    <section class="film-section section-wrap" id="film">
+      <div class="film-panel"><div class="section-kicker light"><span>04 / BEYOND THE BRIEF</span><span>FILM & SCREENWRITING</span></div><div class="film-content"><div><p class="overline">STORY ARCHITECTURE FOR THE SCREEN</p><h2>Some stories<br>need a <em>different frame.</em></h2></div><div class="film-copy"><p>Alongside commercial writing, I develop original narrative work for film — from contained short-film storytelling to feature-length screenplay construction.</p><a class="light-link" href="https://app.notion.com/p/42cafc9a1d0981a89844dc03a31026cf" target="_blank" rel="noopener">Explore film & screenwriting ↗</a></div></div><div class="film-bottom"><span>SHORT FILM SCREENPLAYS</span><span>FEATURE FILM SCREENPLAYS</span><span>ORIGINAL NARRATIVE DEVELOPMENT</span></div></div>
+    </section>
+
+
+    <section class="archive-section section-wrap" id="archive">
+      <div class="section-kicker"><span>07 / THE COMPLETE ARCHIVE</span><span>MANUSCRIPTS</span></div>
+      <div class="section-heading"><h2>Read the work<br><em>in full.</em></h2><p>Browse the complete manuscript collection. Select any title to open its full text without leaving this page.</p></div>
+      <div class="archive-tools">
+        <label class="archive-search-label" for="archive-search">SEARCH THE ARCHIVE</label>
+        <input id="archive-search" type="search" placeholder="Search titles or manuscripts…" autocomplete="off">
+        <div class="archive-filters" id="archive-filters" aria-label="Filter manuscripts">
+          <button type="button" class="active" data-filter="all">All work</button>
+          <button type="button" data-filter="youtube">YouTube</button>
+          <button type="button" data-filter="brand">Brand campaigns</button>
+          <button type="button" data-filter="editorial">Editorial</button>
+          <button type="button" data-filter="film">Film scripts</button>
+        </div>
+      </div>
+      <div class="archive-grid" id="archive-grid" aria-live="polite"><p class="archive-loading">Loading manuscripts…</p></div>
+      <div class="manuscript-viewer" id="manuscript-viewer" hidden>
+        <div class="manuscript-top"><button type="button" id="manuscript-back">← Back to archive</button><span>FULL MANUSCRIPT</span></div>
+        <h2 id="manuscript-title"></h2>
+        <article id="manuscript-content" class="manuscript-content"></article>
+      </div>
+    </section>
+
+    <section class="process section-wrap">
+      <div class="section-kicker"><span>05 / HOW I WORK</span><span>PROCESS</span></div><div class="process-grid"><h2>Clarity before<br><em>cleverness.</em></h2><div class="process-steps"><div><span>01</span><h3>Understand</h3><p>Clarify the brief, audience, objective and context.</p></div><div><span>02</span><h3>Research</h3><p>Build a reliable foundation and identify the strongest angle.</p></div><div><span>03</span><h3>Structure</h3><p>Shape the argument or narrative before polishing the language.</p></div><div><span>04</span><h3>Write & refine</h3><p>Deliver writing suited to the medium, voice and intended outcome.</p></div></div></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact"><div class="contact-top"><span class="eyebrow">HAVE A STORY WORTH TELLING?</span><span class="contact-index">06 / CONTACT</span></div><h2>Let's make<br><em>it matter.</em></h2><div class="contact-bottom"><p>For script commissions, advertising projects, editorial assignments and ongoing collaborations.</p><div class="contact-links"><a class="email-link" href="mailto:swayamranpise.in31@gmail.com">swayamranpise.in31@gmail.com <span>↗</span></a><a href="https://www.linkedin.com/in/ranpise-swayam-31872b219/" target="_blank" rel="noopener">LinkedIn profile ↗</a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#top">SR<span>.</span></a><span>INDEPENDENT WRITER · COMMERCIAL SCRIPTWRITER</span><span>© <span id="year">2026</span> SWAYAM RANPISE</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+  <script src="notion-manuscripts/loader.js"></script>
+  <script>
+    (function(){
+      var activeFilter='all', query='';
+      var grid=document.getElementById('archive-grid');
+      var viewer=document.getElementById('manuscript-viewer');
+      var search=document.getElementById('archive-search');
+      var items=[];
+      function categoryFor(id,title){
+        var s=(id+' '+title).toLowerCase();
+        if(/screenplay|short-film|feature-film|film-script|three-chairs/.test(s)) return 'film';
+        if(/nvidia|shah-rukh|documentary|youtube|attention-economy|openai|wework|stasi|eichmann|india|business-of-loneliness/.test(s)) return 'youtube';
+        if(/durex|trojan|tubi|nfl|zomato|brand|campaign|amazon|apple|range-rover|nerolac|amul/.test(s)) return 'brand';
+        return 'editorial';
+      }
+      function displayCategory(c){return ({youtube:'YouTube script',brand:'Brand campaign',editorial:'Editorial article',film:'Film screenplay'})[c]||'Manuscript'}
+      function collect(){
+        var pages=window.NOTION_MANUSCRIPTS||{};
+        Object.keys(pages).forEach(function(id){var p=pages[id];if(p&&typeof p.content==='string')items.push({id:id,title:(p.title||id).replace(/^→\s*OPEN FULL SCRIPT\s*[—–-]\s*/i,''),content:p.content,category:categoryFor(id,p.title||'')})});
+        var extra={
+          'durex-crazzy-ho-gaya':{title:'DUREX INDIA — Crazzy Ho Gaya',content:window.SCRIPTS['durex-crazzy-ho-gaya']},
+          'nfl-two-minute-warning':{title:'NFL — Two-Minute Warning',content:window.SCRIPTS['nfl-two-minute-warning']},
+          'tubi-free-with-ads':{title:'TUBI — Free With Ads',content:window.SCRIPTS['tubi-free-with-ads']},
+          'trojan-hold-the-line':{title:'TROJAN — Hold the Line',content:window.SCRIPTS['trojan-hold-the-line']}
+        };
+        Object.keys(extra).forEach(function(id){var p=extra[id];if(p.content)items.push({id:id,title:p.title,content:p.content,category:'brand'})});
+        items.sort(function(a,b){return a.title.localeCompare(b.title)});render();
+      }
+      function render(){
+        if(!grid)return;
+        var filtered=items.filter(function(x){var ok=activeFilter==='all'||x.category===activeFilter;var q=query.toLowerCase();return ok&&(!q||(x.title+' '+x.content).toLowerCase().indexOf(q)!==-1)});
+        grid.innerHTML='';
+        if(!filtered.length){grid.innerHTML='<p class="archive-empty">No manuscripts match this search.</p>';return}
+        filtered.forEach(function(x){var el=document.createElement('button');el.type='button';el.className='archive-item';el.innerHTML='<span><span class="archive-category"></span><h3></h3></span><span class="archive-open">↗</span>';el.querySelector('.archive-category').textContent=displayCategory(x.category);el.querySelector('h3').textContent=x.title;el.addEventListener('click',function(){open(x)});grid.appendChild(el)});
+      }
+      function markdownToHtml(value){
+        var escaped=String(value||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+        return escaped.split('\n').map(function(line){
+          if(/^###\s+/.test(line))return '<h3>'+line.replace(/^###\s+/, '')+'</h3>';
+          if(/^##\s+/.test(line))return '<h2>'+line.replace(/^##\s+/, '')+'</h2>';
+          if(/^#\s+/.test(line))return '<h1>'+line.replace(/^#\s+/, '')+'</h1>';
+          if(/^---+$/.test(line.trim()))return '<hr>';
+          return line.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+        }).join('\n');
+      }
+      function open(x){document.getElementById('manuscript-title').textContent=x.title;document.getElementById('manuscript-content').innerHTML=markdownToHtml(x.content);viewer.hidden=false;viewer.scrollIntoView({behavior:'smooth',block:'start'})}
+      document.getElementById('manuscript-back').addEventListener('click',function(){viewer.hidden=true;document.getElementById('archive').scrollIntoView({behavior:'smooth'})});
+      search.addEventListener('input',function(){query=search.value;render()});
+      document.getElementById('archive-filters').addEventListener('click',function(e){var b=e.target.closest('button[data-filter]');if(!b)return;activeFilter=b.dataset.filter;this.querySelectorAll('button').forEach(function(x){x.classList.toggle('active',x===b)});render()});
+      window.route=function(){if(!items.length)collect();else render()};
+      if(window.NOTION_MANUSCRIPTS_READY)window.route();
+    })();
+  </script>
+
+</body>
+</html>
