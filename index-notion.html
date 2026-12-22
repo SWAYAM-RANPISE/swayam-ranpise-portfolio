@@ -152,7 +152,7 @@
       function displayCategory(c){return ({youtube:'YouTube script',brand:'Brand campaign',editorial:'Editorial article',film:'Film screenplay'})[c]||'Manuscript'}
       function collect(){
         var pages=window.NOTION_MANUSCRIPTS||{};
-        Object.keys(pages).forEach(function(id){var p=pages[id];if(p&&typeof p.content==='string')items.push({id:id,title:(p.title||id).replace(/^→\s*OPEN FULL SCRIPT\s*[—–-]\s*/i,''),content:p.content,category:categoryFor(id,p.title||'')})});
+        Object.keys(pages).forEach(function(id){var p=pages[id];if(p&&typeof p.content==='string')items.push({id:id,title:(p.title||id).replace(/^→\s*OPEN FULL SCRIPT\s*[—–-]\s*/i,''),content:p.content,category:p.category||categoryFor(id,p.title||'')})});
         var extra={
           'durex-crazzy-ho-gaya':{title:'DUREX INDIA — Crazzy Ho Gaya',content:window.SCRIPTS['durex-crazzy-ho-gaya']},
           'nfl-two-minute-warning':{title:'NFL — Two-Minute Warning',content:window.SCRIPTS['nfl-two-minute-warning']},
