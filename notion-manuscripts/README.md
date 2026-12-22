@@ -9,7 +9,8 @@ Append-only companion files for the original Gotham portfolio. No existing HTML,
 - 3 Indian Marathi YouTube documentaries
 - 5 English editorial articles
 - 5 Marathi editorial articles
-- 7 brand campaign manuscripts
+- 7 Notion brand campaign manuscripts
+- 4 user-supplied 30-second campaign shooting scripts (Durex India, NFL, Tubi and Trojan)
 - 4 film screenplays
 
 The manuscript bodies were exported from the individual Notion pages linked by the portfolio's archive pages. The loader converts Notion presentation tags to the lightweight Markdown format consumed by the existing reader.
@@ -31,7 +32,7 @@ The original HTML and original manuscript files remain untouched.
 
 ## Not yet in Notion
 
-Trojan, Tubi and NFL were not found as individual manuscript pages in the connected Notion archive during this export. They are intentionally not fabricated or inserted. Once their full manuscripts exist in Notion, they can be added to this integration.
+The four 30-second shooting scripts supplied directly by the user are included in `brand-campaigns-30s-dec-2026.js`. The new Durex India script replaces the older Durex content under the existing project key; it is not a second Durex listing. NFL, Tubi and Trojan use the existing archive project keys. These four scripts are user-supplied portfolio manuscripts and are not represented as Notion exports.
 
 ## Release status
 
