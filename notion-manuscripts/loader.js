@@ -47,8 +47,19 @@
   function loadNext() {
     if (index >= files.length) { finish(); return; }
     var script = document.createElement("script");
-    script.src = files[index++];
-    script.onload = loadNext;
+    var file = files[index++];
+    script.src = file;
+    script.onload = function () {
+      var category = file.indexOf("youtube-") >= 0 ? "youtube" :
+        file.indexOf("editorial-") >= 0 ? "editorial" :
+        file.indexOf("brand-campaigns") >= 0 ? "brand" :
+        file.indexOf("film-screenplays") >= 0 ? "film" : "editorial";
+      Object.keys(window.NOTION_MANUSCRIPTS || {}).forEach(function (id) {
+        var page = window.NOTION_MANUSCRIPTS[id];
+        if (page && !page.category) page.category = category;
+      });
+      loadNext();
+    };
     script.onerror = function () {
       console.error("Unable to load Notion manuscript file:", script.src);
       loadNext();
