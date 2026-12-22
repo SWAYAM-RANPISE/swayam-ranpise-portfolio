@@ -7,6 +7,7 @@
     "notion-manuscripts/editorial-english.js",
     "notion-manuscripts/editorial-marathi.js",
     "notion-manuscripts/brand-campaigns.js",
+    "notion-manuscripts/brand-campaigns-30s-dec-2026.js",
     "notion-manuscripts/film-screenplays.js"
   ];
   function cleanNotionMarkdown(input) {
