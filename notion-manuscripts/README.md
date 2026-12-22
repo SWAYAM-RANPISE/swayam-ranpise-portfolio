@@ -15,20 +15,13 @@ Append-only companion files for the original Gotham portfolio. No existing HTML,
 
 The manuscript bodies were exported from the individual Notion pages linked by the portfolio's archive pages. The loader converts Notion presentation tags to the lightweight Markdown format consumed by the existing reader.
 
-## Enable without changing the original file
+## Separate preview entry point
 
-1. Keep the original six website files together.
-2. Copy the original HTML and name the copy `index-notion.html`.
-3. In that copy only, add this single line immediately after the existing `<script src="scripts.js"></script>` line:
+A separate `index-notion.html` preview page is included. It uses the recovered beige editorial portfolio source as its base and adds a complete searchable manuscript archive with category filters and an in-page reader. The original source file is not modified.
 
-```html
-<script src="notion-manuscripts/loader.js"></script>
-```
+The preview requires these companion files at the repository root: `styles.css` and `script.js`. The manuscript loader is referenced by `index-notion.html` and loads the eight content batches from `notion-manuscripts/` in sequence.
 
-4. Keep the `notion-manuscripts/` folder beside `index-notion.html`.
-5. Open `index-notion.html`. The loader imports the seven content batches in sequence, normalizes the manuscript formatting, and refreshes the current route after import.
-
-The original HTML and original manuscript files remain untouched.
+Open `index-notion.html` to test the separate archive experience. The original `index.html` entry point remains untouched.
 
 ## Not yet in Notion
 
