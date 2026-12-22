@@ -1,2 +1,0 @@
-import { siteConfig } from "../data/siteConfig";
-export function Capabilities(){return <section className="practice section-pad" id="practice"><div className="section-index"><span>05 / THE PRACTICE</span><span>DISCIPLINES & COLLABORATION</span></div><h2>What I <em>make.</em></h2><div className="practice-list">{siteConfig.capabilities.map(([n,t,d])=><div key={n}><span>{n}</span><h3>{t}</h3><p>{d}</p><b>↗</b></div>)}</div></section>}
