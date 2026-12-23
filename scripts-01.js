@@ -585,7 +585,7 @@ If political friction threatened the fee engine, BlackRock simply stepped out of
 
 And while social media was busy arguing over old corporate letters and imaginary real-estate rumors, BlackRock quietly began pivoting into something far more permanent: <b>physical infrastructure</b>.
 
-In late 2024, BlackRock spent over twelve billion dollars to acquire Global Infrastructure Partners, one of the planet's largest owners of physical airports, energy pipelines, and deep-water ports. The strategy was unmistakable: don’t just hold paper stocks and bonds on Wall Street—own the physical arteries that modern governments and AI data center grids cannot function without.
+BlackRock completed its $12.5 billion acquisition of Global Infrastructure Partners on October 1, 2024, adding one of the world’s largest private infrastructure investors, with interests in airports, energy pipelines and deep-water ports. The strategy was unmistakable: don’t just hold paper stocks and bonds on Wall Street—own the physical arteries that modern governments and AI data center grids cannot function without.
 
 Then came the move that sent shockwaves through geopolitical circles in early 2025.
 
