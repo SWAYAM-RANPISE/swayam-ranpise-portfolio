@@ -617,6 +617,13 @@ function book(x){const B=$('book'),tx=SCRIPTS[x.id];setTheme(B,x.di);B.className
 B.innerHTML=`<div class="bk0"><b id="bkp"></b></div><div class="bt"><button id="bkb">← Back</button><button id="fm" aria-label="Smaller text">A−</button><button id="fp" aria-label="Larger text">A+</button></div><article class="bd"><p class="lb m">${esc(D[x.di].title)} · ${esc(x.col)}</p><h1>${esc(x.t)}</h1><p class="mt">BY SWAYAM RANPISE${tx?' · '+Math.max(1,Math.round(tx.split(/\s+/).length/220))+' MIN READ':''}${x.spec?' · SPECULATIVE CONCEPT':''}</p>${x.spec?'<p class="spn">Speculative portfolio concept. This campaign was written for portfolio purposes and was not commissioned by the brand.</p>':''}${tx?md(tx):`<div class="tbd">This script is being typeset for the page. Please check back soon.${x.url?`<br><br><a href="${x.url}" target="_blank" rel="noopener" style="color:var(--c)">Open the original manuscript ↗</a>`:''}</div>`}</article>`;
 $('bkb').onclick=()=>location.hash='script-'+x.id;$('fm').onclick=()=>{fs=Math.max(15,fs-1);B.style.setProperty('--fs',fs+'px')};$('fp').onclick=()=>{fs=Math.min(30,fs+1);B.style.setProperty('--fs',fs+'px')};
 B.scrollTop=0;B.onscroll=()=>{$('bkp').style.width=B.scrollTop/Math.max(1,B.scrollHeight-B.clientHeight)*100+'%'}}
+/* Clean URL tracking parameters automatically on load */
+(function() {
+  if (window.location.search.includes('utm_source') || window.location.search.includes('chatgpt')) {
+    const cleanUrl = window.location.origin + window.location.pathname + window.location.hash;
+    window.history.replaceState({}, document.title, cleanUrl);
+  }
+})();
 function route(){const h=decodeURIComponent(location.hash.slice(1));let m,open=false;const BK=$('book');if((m=h.match(/^read-(.+)$/))&&BY[m[1]]){const x=BY[m[1]];if(curP!==x.di||!PN.classList.contains('open'))buildPanel(x.di,x.ci);PN.classList.add('open');reader(x);book(x);document.body.style.overflow='hidden';return}BK.classList.remove('open');
 if((m=h.match(/^script-(.+)$/))&&BY[m[1]]){const x=BY[m[1]];if(curP!==x.di||!PN.classList.contains('open')){buildPanel(x.di,x.ci)}PN.classList.add('open');reader(x);open=true}
 else{RD.classList.remove('open');if((m=h.match(/^file-([\w-]+)$/))){const di=D.findIndex(d=>d.id===m[1]);if(di>=0){if(curP!==di||!PN.classList.contains('open'))buildPanel(di,0);PN.classList.add('open');open=true}}if(!open)PN.classList.remove('open')}
