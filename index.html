@@ -284,7 +284,7 @@ window.PORTFOLIO = {
    "number": "02",
    "title": "Brand Advertisements",
    "short": "ADVERTISING",
-   "count": 9,
+   "count": 10,
    "intro": "Commercial concepts developed around human insight, a central creative idea and memorable execution.",
    "detail": "Speculative portfolio concepts for television commercials, digital video, social campaigns and brand films.",
    "cover": "advertising",
@@ -329,8 +329,8 @@ window.PORTFOLIO = {
        1
       ],
       [
-       "nfl-from-fan-to-hero",
-       "NFL — From Fan to Hero",
+       "nfl-two-minute-warning",
+       "NFL — Two-Minute Warning",
        "Speculative Concept · Sports Campaign",
        "",
        1
@@ -342,8 +342,15 @@ window.PORTFOLIO = {
      "title": "Indian Brands",
      "subtitle": "Indian campaign concepts",
      "language": "Indian",
-     "count": 3,
+     "count": 4,
      "projects": [
+      [
+       "durex-india-crazzy-ho-gaya",
+       "Durex India — Crazzy Ho Gaya",
+       "Personal Care · TV / Social Commercial",
+       "",
+       1
+      ],
       [
        "amul-yeh-apna-hai",
        "Amul — Yeh Apna Hai",
@@ -652,7 +659,7 @@ const d=Math.abs(tg-cur);if(d>2)moving=true;else if(moving&&d<.5&&!drag){moving=
 requestAnimationFrame(loop)}requestAnimationFrame(loop);
 // counters
 const spec=ALL.filter(x=>x.spec).length,cols=D.reduce((a,d)=>a+d.collections.length,0);
-$('st').innerHTML=[[ALL.length,'MANUSCRIPTS','Scripts, articles and screenplays in the archive.'],[D.length,'DISCIPLINES','Documentary, advertising, editorial writing and film.'],[cols,'COLLECTIONS','From international brands to Marathi articles.'],[spec,'SPECULATIVE CONCEPTS','Trojan, Tubi and NFL, written as portfolio concepts.']].map(s=>`<div class="sb"><div class="sn b" data-v="${s[0]}">${still?s[0]:0}</div><p class="m">${s[1]}</p><p class="sd">${s[2]}</p></div>`).join('');
+$('st').innerHTML=[[ALL.length,'MANUSCRIPTS','Scripts, articles and screenplays in the archive.'],[D.length,'DISCIPLINES','Documentary, advertising, editorial writing and film.'],[cols,'COLLECTIONS','From international brands to Marathi articles.'],[spec,'SPECULATIVE CONCEPTS','Durex, Trojan, Tubi and NFL, written as portfolio concepts.']].map(s=>`<div class="sb"><div class="sn b" data-v="${s[0]}">${still?s[0]:0}</div><p class="m">${s[1]}</p><p class="sd">${s[2]}</p></div>`).join('');
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target.querySelector('.sn'),v=+el.dataset.v;if(still)return;const t0=performance.now();(function tk(t){const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(v*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tk)})(t0)}),{threshold:.5});document.querySelectorAll('.sb').forEach(e=>cio.observe(e));
 // footer
 $('fa').innerHTML=D.map(d=>`<a href="#file-${d.id}">${esc(d.title)} · ${d.count}</a>`).join('');$('fm').href='mailto:'+P.identity.email;$('fm').textContent=P.identity.email;
