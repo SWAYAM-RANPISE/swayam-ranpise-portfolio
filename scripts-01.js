@@ -319,7 +319,7 @@ On the surface, Alice Huang looked like an ambitious tech broker. She had toured
 
 Behind the scenes, US counterintelligence was sounding alarms.
 
-By 2025, the Commerce Department and later the Justice Department were investigating alleged chip diversion involving Singapore-based Megaspeed and affiliates. A 2026 U.S. indictment described an alleged $2.5 billion scheme involving Nvidia-powered servers diverted to China. Those are prosecutorial allegations, not findings of guilt; the public indictment did not accuse Alice Huang of participating in that scheme.
+U.S. prosecutors charged Shuwei Shao and two former Super Micro executives in an alleged $2.5 billion scheme to divert Nvidia-powered servers to China. Megaspeed, where Alice Huang had worked, was not charged and said it had never authorised Shao to act on its behalf. Reuters reported records showing business dealings between a Megaspeed affiliate and Shao’s company, but said the records did not establish that the transactions involved export-controlled Nvidia chips. Alice Huang has not been charged, and the Justice Department had not concluded she was a Chinese intelligence asset.
 
 Worse still, intelligence reports alleged Alice Huang had been recruited by China’s Ministry of State Security. Beijing denied the claims.
 
