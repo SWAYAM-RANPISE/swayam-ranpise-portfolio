@@ -15,7 +15,7 @@ Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
 
 Think about how strange this is.
 
-In late 2012, inside a cramped bedroom in Toronto, a PhD student named Alex Krizhevsky was using two off-the-shelf gaming cards to solve a computer science puzzle that had stumped researchers for thirty years.
+In late 2012, inside a University of Toronto research lab, PhD student Alex Krizhevsky was using two off-the-shelf gaming cards to solve a computer science puzzle that had stumped researchers for decades.
 
 These weren't military processors. They weren't classified government silicon. They were GTX 580s—the exact cards teenagers were slotting into desktops to run <i>Crysis</i> and <i>Call of Duty</i>.
 
@@ -319,7 +319,7 @@ On the surface, Alice Huang looked like an ambitious tech broker. She had toured
 
 Behind the scenes, US counterintelligence was sounding alarms.
 
-Federal investigators had quietly targeted Megaspeed in late 2024, escalating the case from the Commerce Department to a criminal probe at the Department of Justice. The reason? Megaspeed had facilitated roughly twelve billion dollars in Nvidia hardware deals—and Washington suspected the firm was operating as an illicit pipeline funneling restricted high-end AI chips straight into China.
+By 2025, the Commerce Department and later the Justice Department were investigating alleged chip diversion involving Singapore-based Megaspeed and affiliates. A 2026 U.S. indictment described an alleged $2.5 billion scheme involving Nvidia-powered servers diverted to China. Those are prosecutorial allegations, not findings of guilt; the public indictment did not accuse Alice Huang of participating in that scheme.
 
 Worse still, intelligence reports alleged Alice Huang had been recruited by China’s Ministry of State Security. Beijing denied the claims.
 
@@ -897,7 +897,7 @@ It is about an entire financial era that decided charisma was a substitute for m
 
 In June 2025, the World Health Organization released a report with a number that should have stopped every government on earth in its tracks.
 
-According to their data, chronic loneliness and social isolation are linked to roughly one hundred deaths every single hour—more than 870,000 deaths a year worldwide. One in six people on the planet reports feeling deeply lonely. And it isn’t mostly elderly retirees sitting in quiet nursing homes anymore. The highest rates on earth are among teenagers and young adults in their twenties.
+According to their data, chronic loneliness and social isolation are linked to roughly one hundred deaths every single hour—more than 870,000 deaths a year worldwide. One in six people on the planet reports feeling deeply lonely. And it isn’t mostly elderly retirees sitting in quiet nursing homes anymore. WHO’s 2025 estimates found the highest reported loneliness rate among adolescents: 21% said they were lonely.
 
 Two years earlier, US Surgeon General Vivek Murthy put it in blunt medical terms: chronic loneliness damages your health roughly as much as smoking fifteen cigarettes a day.
 
@@ -967,7 +967,7 @@ Now pause and think like a Wall Street investor for ten seconds.
 
 If a publicly traded company actually succeeds in making you delete its app, it loses a paying customer forever.
 
-That contradiction sits right at the heart of the modern dating economy. To keep quarterly revenue climbing for institutional shareholders, apps like Tinder, Hinge, and Bumble couldn’t survive on people matching happily in two weeks and leaving. They needed users suspended in the middle—frustrated enough to purchase \$30 monthly subscriptions, profile "boosts," and algorithmic priority, yet hopeful enough not to delete their account.
+That contradiction sits right at the heart of the modern dating economy. Subscription-based platforms such as Tinder, Hinge and Bumble earn revenue from paid tiers, boosts and ongoing engagement. That creates a structural tension: when users find a partner and leave, the service may lose a paying customer. This incentive does not prove that apps deliberately sabotage matches or keep people single.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1075,13 +1075,13 @@ You just have to be willing to be slightly uncomfortable—and open the front do
 
 1. The Business of Loneliness: How Modern Tech Monetized Human Isolation
 2. The Business of Loneliness: How Modern Tech Monetizes Isolation
-3. Why Dating Apps & AI Friends Were Built to Keep You Single
+3. How Dating Apps and AI Companions Monetize Engagement
 
  <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> Split composition. On the left: A young person sitting in a dark blue room illuminated only by a phone screen displaying an AI chat saying <i>"I'll always be here for you."</i> On the right: A digital credit card receipt with recurring monthly fees popping out of the screen.
 - <b>Top Badge:</b> "THE ISOLATION ECONOMY"
-- <b>Bold Text Overlay:</b> DESIGNED TO KEEP YOU ALONE`,
+- <b>Bold Text Overlay:</b> THE ISOLATION ECONOMY`,
   "upi-payments-network": ` SCRIPT NAVIGATION
 
 
@@ -1185,15 +1185,15 @@ First: "Free" is never actually free.
 
 In 2020, the government introduced a zero-MDR framework for UPI merchant payments. That framework changed in 2026: from October 15, 2026, merchants pay 0.4% MDR on P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. Small-value payments up to ₹2,000 remain zero-MDR, and consumers continue to pay no UPI transaction fee.
 
-For the private banks and fintech apps maintaining server farms that process<br />twenty billion real-time transactions a month, it is an escalating balance-sheet<br />headache. Industry bodies estimate it costs over ten thousand crore rupees every<br />year simply to maintain, upgrade, and secure the network infrastructure—while<br />government annual incentive subsidies for payment providers have hovered closer<br />to fifteen hundred to two thousand crore rupees.
+For the private banks and fintech apps maintaining server farms that process<br />24.715 billion real-time transactions in November 2026, it is an escalating balance-sheet headache. A Ministry of Finance submission estimated industry costs of about ₹20,700 crore for FY 2025–26 (using ₹1.38 per P2M transaction), against a ₹2,000 crore budget provision for FY 2026–27. Label these as ecosystem-wide estimates, not the cost borne by one app.
 
-That is why consumer payment apps constantly nudge users toward micro-personal<br />loans, co-branded credit cards, and insurance schemes the split-second your<br />transaction finishes. Because moving your money itself earns them zero.
+That is why consumer payment apps promote micro-personal loans, co-branded credit cards and insurance after transactions. Historically, most UPI P2M payments carried zero MDR; from October 15, 2026, a 0.4% MDR applies to merchant transactions above ₹2,000, while payments up to ₹2,000 remain zero-MDR and consumers pay no transaction fee.
 
 Second—and even more ironic—UPI was designed specifically to prevent private<br />monopolies. Yet look at who actually holds the keys to the front door.
 
-\[EDIT / VISUAL\]<br />Simple pie chart graphic: Walmart-backed PhonePe (\~46–48%) and Google Pay<br />(\~35–37%) controlling over 80% of aggregate transaction volume. Show NPCI's '30%<br />Market Share Cap' deadline repeatedly extended to December 31, 2026.
+\[EDIT / VISUAL\]<br />Simple pie chart graphic using NPCI November 2026 data: PhonePe 44.93%, Google Pay 31.41%, combined 76.34% of UPI transaction volume. Show NPCI's '30%<br />Market Share Cap' deadline repeatedly extended to December 31, 2026.
 
-\[VO\]<br />Two foreign-owned tech giants—Walmart-backed PhonePe and Google Pay—quietly<br />cornered over eighty percent of all UPI volume.
+\[VO\]<br />Two foreign-owned tech giants—Walmart-backed PhonePe and Google Pay—accounted for 76.34% of UPI volume in November 2026, according to NPCI data.
 
 NPCI tried to curb this concentration by introducing a rule capping any single<br />third-party app at thirty percent market share—and then had to postpone<br />enforcing its own directive over and over again, pushing the deadline out to<br />December 31, 2026.
 
