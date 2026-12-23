@@ -152,78 +152,73 @@ Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
 
 <b>SUPER:</b> TROJAN`,
 
-  "tubi-rediscover-the-joy-of-discovering": String.raw`<b>TUBI — “Free With Ads”</b>
+  "tubi-rediscover-the-joy-of-discovering": String.raw`<b>TUBI — “Sunday Morning”</b>
 <i>Full 30-Second Shooting Script</i>
 
-<b>Format:</b> 30-Second Streaming / Social Commercial (Speculative / Unaffiliated Concept)
+<b>Format:</b> 30-second emotion-first brand spot (Speculative / Unaffiliated Concept — Archive/Moodboard References Only)
 <b>Aspect Ratio:</b> 16:9 Broadcast Master (9:16 Social Safe-Zone Framing)
-<b>Cast:</b> Two dramatic leads; Hardware-store announcer (O.S.).
-<b>Mix Notes:</b> Rain-slicked noir cello bed; abrupt fluorescent/PA-system smash cut; dead-air pause before VO.
+<b>Voice-Over:</b> Soft, unhurried, nostalgic—like someone remembering a room they still love
+<b>Mix Notes:</b> Cool morning room tone and subtle lamp click; warm ceramic spoon clinks; archive/moodboard cartoon SFX tucked low; clean breath before the final logo hit.
 
 ---
 
-<b>SCENE 1 — NOIR SETUP (0:00–0:06)</b>
+<b>SCENE 1 — FIRST LIGHT (0:00–0:07)</b>
 
-<b>Shot:</b> Low-angle tracking shot past wet venetian blinds into a velvet-draped living room.
+<b>Shot:</b> Slow static wide across a quiet hardwood living room.
 
-<b>Visual:</b> Cigarette-smoke haze, harsh key light, two prestige-drama leads standing inches apart.
+<b>Visual:</b> Cool morning light slants across the floorboards. One table lamp clicks on; the rest of the house stays asleep.
 
-<b>Audio:</b> Low cello drone + distant thunder.
+<b>Audio:</b> Soft room tone, crisp lamp-switch click.
 
----
-
-<b>SCENE 2 — THE THRESHOLD (0:06–0:12)</b>
-
-<b>Shot:</b> Tight over-the-shoulder close-up.
-
-<b>Visual:</b> Eyes lock; jaw unclenches; lips part right as the camera begins a slow push for the kiss.
-
-<b>Audio:</b> Cello swells to a tight, melodramatic peak.
+<b>VO:</b> “Before anyone else wakes up on a Sunday morning, the house was yours.”
 
 ---
 
-<b>SCENE 3 — THE SMASH CUT (0:12–0:17)</b>
+<b>SCENE 2 — PRIVATE KINGDOM (0:07–0:15)</b>
 
-<b>Shot:</b> Hard, unmotivated smash-cut to a blindingly bright fluorescent hardware-store aisle.
+<b>Shot:</b> Low-angle insert to medium close-up on the low coffee table.
 
-<b>Visual:</b> Rows of orange plastic buckets and PVC pipe fill the frame with zero transition.
+<b>Visual:</b> A bowl of cereal slides into frame. Brief, warm flashes of Looney Tunes and Scooby-Doo (archive/moodboard references) glow on the screen; a spoon clinks gently against ceramic.
 
-<b>Audio:</b> Cello snaps off.
+<b>Audio:</b> Gentle ceramic clinks over muted, nostalgic cartoon beds.
 
-<b>ANNOUNCER (O.S., tinny PA):</b>
-“WE’RE BACK—AND BUCKETS ARE 20% OFF!”
-
----
-
-<b>SCENE 4 — BANNER OVERLAY (0:17–0:22)</b>
-
-<b>Shot:</b> Snap back to the noir couch.
-
-<b>Visual:</b> Both actors remain frozen mid-lean while a loud, tacky orange promo banner crawls across their faces.
-
-<b>Audio:</b> Cheery retail jingle bed underneath.
+<b>VO:</b> “It felt like a private kingdom—when cartoons and cereal were the only reason to get out of bed.”
 
 ---
 
-<b>SCENE 5 — CHECKING THE CLOCK (0:22–0:25)</b>
+<b>SCENE 3 — STILLNESS (0:15–0:21)</b>
 
-<b>Shot:</b> Medium two-shot, lighting slightly flatter.
+<b>Shot:</b> Hold on a tight medium close-up.
 
-<b>Visual:</b> She pulls back, lets out a long, unimpressed sigh, and taps her watch.
+<b>Visual:</b> The kid’s quiet grin holds as the morning light shifts from cool slate to warm gold.
 
-<b>Audio:</b> Retail jingle fades down.
+<b>Audio:</b> Cartoon audio softens into a warm room hum.
+
+<b>VO:</b> “That was what home felt like.”
 
 ---
 
-<b>SCENE 6 — LOCKED END FRAME (0:25–0:30)</b>
+<b>SCENE 4 — THE SHADE OF IT (0:21–0:27)</b>
 
-<b>Shot:</b> Hold on the frozen embrace with the Tubi watermark locked in the corner.
+<b>Shot:</b> Slow dissolve into a present-day living room at dusk.
 
-<b>Audio:</b> Dry VO.
+<b>Visual:</b> Someone settles onto the sofa with zero hesitation—no checkout screen, no price tag in sight.
 
-<b>VO:</b> “Worth the interruption.”
+<b>Audio:</b> Low, comforting ambient bed; one unhurried exhale.
 
-<b>SUPER:</b> TUBI`,
+<b>VO:</b> “You can’t buy that time back—but you can still sit in the shade of that feeling. You shouldn’t have to pay just to feel at home.”
+
+---
+
+<b>SCENE 5 — SIGN-OFF (0:27–0:30)</b>
+
+<b>Shot:</b> Hold on the room settling into a soft, warm amber-and-gold glow (matching the dissolve continuity). The Tubi mark fades in cleanly.
+
+<b>Audio:</b> Warm tone resolves and holds.
+
+<b>VO:</b> “Tubi.”
+
+<b>SUPER:</b> TUBI — Free to watch.`
 
   "nfl-two-minute-warning": String.raw`<b>NFL — “Two-Minute Warning”</b>
 <i>Full 30-Second Shooting Script</i>
