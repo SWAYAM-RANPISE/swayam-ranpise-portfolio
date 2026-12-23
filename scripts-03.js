@@ -292,7 +292,7 @@ Put Scytale next to James Bond and the Amazon MGM gamble starts making a sharper
 Pattinson is forty now, though he still moves on screen like someone ready to bolt through a side exit. He wears confidence like a borrowed jacket that pinches under the arms, letting you catch the vanity or the panic underneath the posture. Pairing him with Villeneuve—a director drawn to cold architecture and quiet dread—suggests nobody at the studio wants a cosy nostalgia tour.
 
 Still, Bond is the most relentlessly policed corporate property in British cinema. Five years of boardroom caution went into choosing him, and billion-dollar IP has a long history of sanding down the very oddness it hires for spice. Pattinson has spent twenty years pulling tidy leading men apart to see which screws come loose first. Now he has to walk onto a Pinewood soundstage carrying sixty years of corporate furniture on his shoulders, and nobody—least of all the people signing the cheques—knows which one gives out first.`,
-  "windowless-hallway": `## EDITORIAL CONTROL
+  "windowless-hallway": ` EDITORIAL CONTROL
 
 DOCUMENTARY SCRIPT · PRODUCTION HANDOFF
 
