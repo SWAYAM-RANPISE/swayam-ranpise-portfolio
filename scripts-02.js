@@ -778,7 +778,7 @@ Aaj jab hum AI aur naye futuristic technologies ke baare mein baat karte hain, t
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Start on a clean black-and-white 2015 press release screenshot: "Introducing OpenAI — A non-profit AI research company..." Hard cut to October 2025 / 2026 valuation headlines (\$500B+ Public Benefit Corporation) and Elon Musk vs. Sam Altman courtroom filings.</i>
+<i>Start on a clean black-and-white 2015 press release screenshot: "Introducing OpenAI — A non-profit AI research company..." Hard cut to October 2025 Public Benefit Corporation restructuring headlines, a separate reported $500 billion secondary-market valuation, and Elon Musk vs. Sam Altman courtroom filings.</i>
 
 <b>\[VO — sharp, analytical, conversational Hinglish\]</b>
 
@@ -1102,7 +1102,7 @@ Kyunki technology wait nahi karti—woh hamesahi pehle aati hai, aur samaj uske 
 →→
 \`\`\`
 
-ऑगस्ट २०२६ (MPSC पेपर लीक आंदोलन)
+जुलै–ऑक्टोबर २०२६ (MPSC पेपर लीक आणि आंदोलन)
 
 \`\`\`txt
 →→
