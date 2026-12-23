@@ -1885,7 +1885,7 @@ To understand why the 2028 race is igniting so early, look at the scale of the 2
 
 Second-term midterm elections are historically brutal for sitting presidents. But 2026 wasn't just standard political wear-and-tear.
 
-Independent suburban voters—the exact demographic that decided the 2016, 2020, and 2024 elections—hit the emergency brake.
+Suburban voters in several battleground states shifted against the administration; they were an important part of the coalition change, not the sole demographic that decided the 2016, 2020 and 2024 elections.
 
 Persistent living-cost fatigue, friction from global trade tariffs, and ongoing foreign entanglements pushed moderate swing districts back toward Democrats.
 
@@ -1959,7 +1959,7 @@ Democrats, meanwhile, face the opposite dilemma.
 
 Winning a midterm wave against an embattled White House is relatively easy. Agreeing on a governing vision for the next decade is where the trouble begins.
 
-Barely days after celebrating their congressional victory, potential 2028 Democratic contenders began quietly hiring campaign strategists, fanning out to Denver donor retreats, and visiting early primary states like New Hampshire and South Carolina.
+Barely days after celebrating their congressional victory, potential 2028 Democratic contenders and aligned political networks began early positioning, including donor outreach and exploratory travel to early primary states. These are signs of positioning, not formal campaign launches.
 
 The field is vast, crowded, and philosophically divided.
 
@@ -2343,13 +2343,13 @@ Unhone R&AW ka budget aur staff lagbhag tees se chaalis percent tak cut kar diya
 
 Aur yahin se shuru hoti hai Indian intelligence history ki sabse debated controversy—<b>Kahuta</b>.
 
-Former senior R&AW officers, jaise B. Raman aur kai intelligence historians ke mutabik, 1970s ke end mein R&AW ke ground sources ne Pakistan ke Kahuta mein chal rahe secret nuclear enrichment program ke solid clues pakad liye the. Unke scientists ke baalon ke samples tak lab testing ke liye nikale gaye the.
+Former senior R&AW officer B. Raman later recounted that Indian intelligence obtained hair samples from a barbershop used by scientists near Pakistan’s Kahuta enrichment facility. This detail comes from retrospective intelligence accounts, not a publicly released operational record; the precise method and extent of the intelligence gained remain disputed.
 
 Lekin unhi insider accounts ke according, jab Morarji Desai ki Pakistani military ruler General Zia-ul-Haq se phone par baat hui, toh Desai ne galti se Zia ko hint de diya ki India ko unke Kahuta nuclear plant ke baare mein sab pata hai.
 
 Us ek call ke baad, Pakistan ne apni security tight kar li—aur R&AW ka local human network wahan compromise ho gaya.
 
-Desai ke supporters is story ki exact wording par debate karte hain—lekin ek baat sab maante hain: 1977 ke baad R&AW ki capability ko jo jhatka laga, usse recover karne mein agency ko saalon lag gaye.
+Former officers have argued that the post-1977 political shake-up disrupted R&AW’s sources and capabilities. The scale of the damage and the time required for recovery remain matters of historical debate; do not present them as a universally agreed conclusion.
 
 ---
 
@@ -2381,15 +2381,15 @@ Is ek report ne India ke modern intelligence architecture ko redesign kar diya.
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Clean modern news graphics: Ottawa (Sept 2023 Trudeau statement in Parliament) vs. New York SDNY federal indictment (Nikhil Gupta & Vikash Yadav) vs. MEA India official press conferences.</i>
+<i>Clean modern news graphics with two clearly separate tracks: Ottawa/Nijjar homicide investigation (Trudeau’s September 2023 allegation; four men charged in Canada in May 2024; RCMP’s July 2026 statement that its organised-crime investigation found no evidence linking Indian government officials) and the separate New York/Pannun assassination-plot case (Nikhil Gupta and Vikash Yadav). Do not visually imply the U.S. Pannun case was the same case as Nijjar’s murder.</i>
 
 <b>\[VO — sharp, strictly factual, non-partisan journalism\]</b>
 
 Pachaas saal tak R&AW ka sabse bada rule tha: silent raho, koi footprints mat chhodo.
 
-Lekin 2023 se 2026 ke beech, India ki external intelligence achanak global headlines ke center mein aa gayi—is baar Pakistan ya China ki wajah se nahi, balki Canada aur United States ke saath diplomatic friction ki wajah se.
+Lekin 2023 se 2026 ke beech, Indian government-linked intelligence allegations do alag legal aur diplomatic tracks par global headlines mein aaye: Canada mein Hardeep Singh Nijjar ki 2023 murder investigation, aur United States mein Gurpatwant Singh Pannun ke khilaaf 2023 assassination plot. Dono cases ko alag rakhna zaroori hai.
 
-September 2023 mein Canadian Prime Minister Justin Trudeau ne Parliament mein publicly claim kiya ki June 2023 mein Surrey mein hue Hardeep Singh Nijjar ke murder ke peeche Indian government agents se jude "credible allegations" hain.
+September 2023 mein Canadian Prime Minister Justin Trudeau ne Parliament mein kaha ki June 2023 mein Surrey mein Hardeep Singh Nijjar ki hatya aur Indian government agents ke beech possible link ke "credible allegations" ki jaanch ho rahi hai. India ne is allegation ko reject kiya. May 2024 mein Canada ne chaar Indian nationals par murder aur conspiracy ke charges lagaye; trial proceedings alag se chalti rahi. July 2026 mein RCMP ne kaha ki organised-crime investigation mein Indian government officials ke involvement ka evidence nahi mila, lekin Nijjar homicide ki alag investigation ab bhi open thi.
 
 India ne un claims ko turant "absurd aur motivated" kehkar reject kar diya, aur dono deshon ke rishte decades ke sabse low point par pahunch gaye.
 
@@ -2410,6 +2410,8 @@ Kyunki Washington ne pehle privately evidence share kiya, Delhi ne ek high-level
 <i>Slow pull-back from New Delhi’s South Block / Cabinet Secretariat buildings at dusk, overlaid subtly with a modern cyber-data network graphic.</i>
 
 <b>\[VO — grounded, unhurried ending\]</b>
+
+United States ke alag Pannun case mein, DOJ ke mutabik Nikhil Gupta ne February 2026 mein guilty plea diya aur 20 November 2026 ko 235 months ki prison sentence mili. Vikash Yadav—jise DOJ ne Indian government employee bataya aur FBI ne Cabinet Secretariat se linked identify kiya—abhi bhi charged hai aur arrest nahi hua. Cabinet Secretariat R&AW ko house karta hai, lekin public filings ko R&AW ke institutional direction ka proof kehna sahi nahi hoga. India ne state involvement deny kiya hai aur inquiry committee banayi thi.
 
 Aaj R&AW 1968 ke "Kaoboys" wali agency nahi rahi.
 
