@@ -269,7 +269,7 @@ The following title and thumbnail concepts are packaging options for the video. 
 
 <b>\[VO — dry, measured, letting the absurdity land\]</b>
 
-On November 23, 2026, Republican Senator John Kennedy went on national television and called an extramarital affair "the most expensive sex since Helen of Troy."
+On November 22, 2026, Republican Senator John Kennedy said on NBC’s Meet the Press that the affair was "the most expensive sex since Helen of Troy."
 
 He wasn’t talking about a Hollywood actor or a disgraced politician. He was talking about Jensen Huang—the sixty-three-year-old billionaire behind Nvidia, the most valuable company on the face of the earth.
 
@@ -289,7 +289,7 @@ And this week, Huang was hauled onto Capitol Hill—enduring an eleven-hour clos
 
 To outsiders, this looked like Silicon Valley’s messiest billionaire gossip scandal.
 
-It isn't. It’s a story about what happens when one man’s private secrets collide with twelve billion dollars in restricted AI hardware, a desperate White House, and a company that has simply grown too powerful to fire.
+It isn't. It’s a story about what happens when one man’s private secrets collide with an alleged $2.5 billion Nvidia-server diversion scheme, a desperate White House, and a company that has simply grown too powerful to fire.
 
 ---
 
@@ -297,7 +297,7 @@ It isn't. It’s a story about what happens when one man’s private secrets col
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Minimalist motion graphic map: Santa Clara -> Singapore -> Taipei. Subtle digital calendar ticking down to October 29, 2026.</i>
+<i>Minimalist motion graphic map: Santa Clara -> Singapore -> Taipei. Subtle digital calendar ticking down to October 29, 2025—the date Nvidia became the first company to reach a $5 trillion market valuation.</i>
 
 <b>\[VO — steady investigative pace\]</b>
 
@@ -853,7 +853,7 @@ Thousands of ordinary employees—who worked sixty-hour weeks, took below-market
 
 And Adam Neumann?
 
-To get him to quietly step down and surrender his super-voting stock in 2019, SoftBank handed him a golden parachute package valued at <b>nearly half a billion dollars</b> in cash, stock sales, and consulting fees.
+To get him to surrender control in 2019, SoftBank negotiated an extraordinary separation package. The original terms included a proposed $185 million consulting fee, an offer to buy up to $970 million of his shares, and up to $500 million in debt refinancing. These were separate components of an evolving deal; the stock-purchase offer and consulting arrangements were later changed, and not all original terms were completed.
 
 He didn't lose his fortune. In 2022, venture capital powerhouse Andreessen Horowitz wrote a three-hundred-and-fifty-million-dollar check to back his brand-new real estate startup, Flow.
 
@@ -1074,7 +1074,7 @@ You just have to be willing to be slightly uncomfortable—and open the front do
  <b>Title Options:</b>
 
 1. The Business of Loneliness: How Modern Tech Monetized Human Isolation
-2. The \$100 Billion Reason You’re Still Lonely
+2. The Business of Loneliness: How Modern Tech Monetizes Isolation
 3. Why Dating Apps & AI Friends Were Built to Keep You Single
 
  <b>Thumbnail Concept:</b>
@@ -1177,13 +1177,13 @@ For Western fintech executives—and global credit card networks quietly watchin
 
 ACT 4: THE BILLION-DOLLAR CATCH NOBODY TALKS ABOUT
 
-\[EDIT / VISUAL\]<br />Slow down the pace. Transition from bright growth curves to stark financial<br />balance sheets: Zero MDR (\$0 per swipe) vs. PhonePe + Google Pay controlling<br />\~80%+ of total market share.
+\[EDIT / VISUAL\]<br />Slow down the pace. Transition from bright growth curves to stark financial<br />balance sheets: The 2026 merchant-fee structure: 0% MDR up to ₹2,000; 0.4% MDR above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. Consumer payments remain free. Show PhonePe + Google Pay share only with a dated NPCI market-share source.
 
 \[VO — shifting cleanly from celebration to investigative scrutiny\]<br />Yet if you listen only to keynote speeches at fintech summits, you miss two<br />massive structural fissures sitting right underneath UPI’s success.
 
 First: "Free" is never actually free.
 
-In 2020, the Indian government prohibited banks and fintech apps from charging<br />merchants any transaction fee on UPI—enforcing a strict Zero Merchant Discount<br />Rate (MDR). For micro-merchants and consumers, that was revolutionary.
+In 2020, the government introduced a zero-MDR framework for UPI merchant payments. That framework changed in 2026: from October 15, 2026, merchants pay 0.4% MDR on P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. Small-value payments up to ₹2,000 remain zero-MDR, and consumers continue to pay no UPI transaction fee.
 
 For the private banks and fintech apps maintaining server farms that process<br />twenty billion real-time transactions a month, it is an escalating balance-sheet<br />headache. Industry bodies estimate it costs over ten thousand crore rupees every<br />year simply to maintain, upgrade, and secure the network infrastructure—while<br />government annual incentive subsidies for payment providers have hovered closer<br />to fifteen hundred to two thousand crore rupees.
 
@@ -1224,14 +1224,14 @@ VIDEO PACKAGING & ASSETS (For the Creative Team)
 Title Options:
 
 1. How a Cash Economy Built the World’s Fastest Payment System (UPI)
-2. The \$0 Software That Replaced Credit Cards for 1.4 Billion People
+2. UPI: The Public Payment Rail Processing 24.7 Billion Monthly Transactions
 3. Why Silicon Valley & Wall Street Are Terrified of India’s Payment Rail
 
 Thumbnail Concept:
 
-- Visual: High-contrast split. On the left: A dusty roadside tea vendor<br />pointing to a cheap laminated QR code. On the right: A giant glowing<br />Visa/Mastercard credit card cracking in half with an overlaid chart showing<br />"20 BILLION TRANSACTIONS / MONTH".
-- Top Badge: "THE ZERO-FEE REVOLUTION"
-- Bold Text Overlay: 0% FEES. 1.4 BILLION PEOPLE.`,
+- Visual: High-contrast split. On the left: A dusty roadside tea vendor<br />pointing to a cheap laminated QR code. On the right: A giant glowing<br />Visa/Mastercard credit card cracking in half with an overlaid chart showing<br />"24.715 BILLION TRANSACTIONS / NOVEMBER 2026".
+- Top Badge: "THE PUBLIC PAYMENT RAIL"
+- Bold Text Overlay: 24.7 BILLION MONTHLY TRANSACTIONS.`,
   "uk-squeeze": ` SCRIPT NAVIGATION
 
 
@@ -1681,11 +1681,11 @@ For ten years, Ricardo Klement lived in plain sight. He raised rabbits, worked a
 
 The breakthrough didn't come from the CIA, MI6, or Interpol. It came from a blind man sitting in an armchair.
 
-Lothar Hermann was a German Jew who had survived Dachau, lost his eyesight to Nazi beatings, and fled to Argentina. In 1956, his teenage daughter Sylvia started dating an arrogant young German boy who lived nearby. His name was Nicolas Eichmann.
+Lothar Hermann was a German Jew who had survived Dachau, lost his eyesight to Nazi beatings, and fled to Argentina. In 1956, his teenage daughter Sylvia started dating an arrogant young German boy who lived nearby. His name was Klaus Eichmann.
 
 During dinner at the Hermann household, the boy began casually bragging about his father’s wartime authority, lamenting that the Nazis hadn’t finished the job.
 
-Sylvia told her blind father. Lothar’s memory sparked. He knew that Adolf Eichmann’s son was named Nicolas.
+Sylvia told her blind father. Lothar’s memory sparked. He knew that the young man was connected to Adolf Eichmann’s family.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1741,7 +1741,7 @@ Aharoni cabled Tel Aviv with a three-word coded message: <i>The package is ident
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Show a blueprint of the operation: 30 Mossad operatives, multiple safe houses, rented sedans. The date May 11, 1960 stamped in red.</i>
+<i>Show a blueprint of the operation: the four-member snatch team—Rafi Eitan, Peter Malkin, Zvi Aharoni and Moshe Tabor—supported by a wider Mossad operation. The date May 11, 1960 stamped in red.</i>
 
 <b>\[VO\]</b>
 
@@ -1813,7 +1813,7 @@ Watching from the press box, philosopher Hannah Arendt coined the phrase that de
 
 Eichmann proved that the greatest catastrophes in human history are not committed by madmen with swords. They are committed by quiet functionaries who sign forms, look the other way, and treat human slaughter as an administrative assignment.
 
-On May 31, 1962, Adolf Eichmann was executed by hanging in Ramla Prison—the only civil death penalty ever carried out in the history of the State of Israel. His body was cremated, and his ashes were scattered into the Mediterranean Sea beyond Israel’s territorial waters, ensuring that no grave would ever exist on this earth to honor his name.
+On the night of May 31–June 1, 1962, Adolf Eichmann was executed by hanging in Ramla Prison—the only judicial execution carried out by the State of Israel. His body was cremated, and his ashes were scattered into the Mediterranean Sea beyond Israel’s territorial waters, ensuring that no grave would ever exist on this earth to honor his name.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1867,7 +1867,7 @@ Yet the real earthquake of November 2026 isn’t about two years of legislative 
 
 It is about what happens next.
 
-Because the Constitution bars Donald Trump from seeking a third term, 2028 marks an unprecedented historical rupture: the first presidential election since 2012 without Donald Trump as the Republican nominee, the first since 2016 with no incumbent president on the ballot, and the first time since 1884 that America will experience two consecutive presidential cycles without a sitting president running.
+Because the Twenty-Second Amendment bars Donald Trump from seeking a third elected term, 2028 will be the first presidential election since 2012 without him as the Republican nominee. It will also follow two consecutive elections—2024 and 2028—in which the sitting president did not appear on the ballot: Joe Biden withdrew in 2024, while Trump is term-limited in 2028. The last comparable pair of cycles is generally identified as 1880 and 1884.
 
 Both American political parties are staring at a completely blank canvas—and behind closed doors, the civil war for 2028 has already begun.
 
@@ -1881,7 +1881,7 @@ Both American political parties are staring at a completely blank canvas—and b
 
 <b>\[VO — procedural, driving political analysis\]</b>
 
-To understand why the 2028 race is igniting so early, look at why the White House lost Congress in late 2026.
+To understand why the 2028 race is igniting so early, look at the scale of the 2026 result: Democrats won control of both chambers, taking the House 260–175 and the Senate 56–44.
 
 Second-term midterm elections are historically brutal for sitting presidents. But 2026 wasn't just standard political wear-and-tear.
 
@@ -1933,7 +1933,7 @@ And lingering in third is Florida Governor <b>Ron DeSantis</b>, waiting to see i
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Line graph showing Republican turnout in 2018, 2022, and 2026: Highlight the sharp drop-off when Donald Trump’s personal name is not physically printed on the ballot.</i>
+<i>Use a sourced comparison of Republican vote share and seat changes in 2018, 2022 and 2026. Do not present a national turnout drop-off as a proven Trump-on-ballot effect without a consistent, cited dataset.</i>
 
 <b>\[VO\]</b>
 
@@ -2147,7 +2147,7 @@ ACT 3: THE DAY THE PAPER CASTLE CRUMBLED
 
 \[VO — pace quickens with urgency\]<br />And then, in a single chaotic night, the nightmare collapsed.
 
-On November 9, 1989, an East German government spokesperson fumbled a press<br />conference, border gates opened, and hundreds of thousands of citizens flooded<br />across the Berlin Wall.
+On November 9, 1989, an East German government spokesperson fumbled a press<br />conference, border gates opened, and thousands of East Germans crossed the Berlin Wall that night, with much larger crowds following in the days after.
 
 While Berliners danced on concrete, absolute panic erupted inside Stasi<br />headquarters on Normannenstraße.
 
