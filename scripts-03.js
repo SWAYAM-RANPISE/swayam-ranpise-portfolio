@@ -6,7 +6,7 @@ Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
 Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
 </callout>
 
-## CAMPAIGN CONTROL
+ CAMPAIGN CONTROL
 
 - <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
 - <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
@@ -33,70 +33,10 @@ Speculative portfolio concept unless the project page explicitly identifies comm
 
 ---
 
-### <b>PORTFOLIO CLASSIFICATION</b>
-
-<table>
-<tr>
-<td>
-<b>Attribute</b>
-</td>
-<td>
-<b>Details</b>
-</td>
-</tr>
-<tr>
-<td>
-<b>Brand</b>
-</td>
-<td>
-Zomato
-</td>
-</tr>
-<tr>
-<td>
-<b>Campaign Title</b>
-</td>
-<td>
-Apno Ka Saath
-</td>
-</tr>
-<tr>
-<td>
-<b>Format</b>
-</td>
-<td>
-60-Second Cinematic Brand Film <i>(9-Shot Storyboard)</i>
-</td>
-</tr>
-<tr>
-<td>
-<b>Core Theme</b>
-</td>
-<td>
-Love, loss, memory, and generational continuity
-</td>
-</tr>
-<tr>
-<td>
-<b>Brand Objective</b>
-</td>
-<td>
-Position food delivery as a quiet enabler of meaningful family rituals
-</td>
-</tr>
-<tr>
-<td>
-<b>Creative Approach</b>
-</td>
-<td>
-Chronological time-jumps, restrained dialogue, contextual app integration
-</td>
-</tr>
-</table>
 
 ---
 
-### <b>SHOT 1 </b><i><b>(0:00–0:08)</b></i><b> — 2011 \| AGE 8</b>
+ <b>SHOT 1 </b><i><b>(0:00–0:08)</b></i><b> — 2011 \| AGE 8</b>
 
 <b>Camera & Lighting:</b> Warm, natural afternoon light. Late-afternoon sunbeams cut across a lived-in Indian apartment living room.
 
@@ -112,7 +52,7 @@ Chronological time-jumps, restrained dialogue, contextual app integration
 
 ---
 
-### <b>SHOT 2 </b><i><b>(0:08–0:15)</b></i><b> — 2016 \| AGE 13</b>
+ <b>SHOT 2 </b><i><b>(0:08–0:15)</b></i><b> — 2016 \| AGE 13</b>
 
 <b>Camera & Lighting:</b> Match cut to 2016. Warm dining-table glow; thirteen candles flickering on a birthday cake.
 
@@ -128,7 +68,7 @@ Chronological time-jumps, restrained dialogue, contextual app integration
 
 ---
 
-### <b>SHOT 3 </b><i><b>(0:15–0:22)</b></i><b> — 2021 \| AGE 18</b>
+ <b>SHOT 3 </b><i><b>(0:15–0:22)</b></i><b> — 2021 \| AGE 18</b>
 
 <b>Camera & Lighting:</b> Sudden tonal shift. Cool, desaturated evening light inside a quiet, shadowed living room.
 
@@ -142,7 +82,7 @@ On the wall hangs a framed portrait of his father, garlanded with fresh marigold
 
 ---
 
-### <b>SHOT 4 </b><i><b>(0:22–0:28)</b></i>
+ <b>SHOT 4 </b><i><b>(0:22–0:28)</b></i>
 
 <b>Camera & Lighting:</b> Medium shot. Mother enters quietly; soft dusk light catches her tired, gentle eyes.
 
@@ -158,7 +98,7 @@ On the wall hangs a framed portrait of his father, garlanded with fresh marigold
 
 ---
 
-### <b>SHOT 5 </b><i><b>(0:28–0:35)</b></i>
+ <b>SHOT 5 </b><i><b>(0:28–0:35)</b></i>
 
 <b>Camera & Lighting:</b> Medium close-up in the kitchen doorway. A phone screen softly illuminates the mother’s face.
 
@@ -174,7 +114,7 @@ She taps <b>Place Order</b>.
 
 ---
 
-### <b>SHOT 6 </b><i><b>(0:35–0:41)</b></i>
+ <b>SHOT 6 </b><i><b>(0:35–0:41)</b></i>
 
 <b>Camera & Lighting:</b> Medium shot at the apartment entrance. Warm amber hallway light contrasts against the dim living room behind him.
 
@@ -190,7 +130,7 @@ A <b>Zomato</b> delivery partner in a red T-shirt stands outside holding a white
 
 ---
 
-### <b>SHOT 7 </b><i><b>(0:41–0:49)</b></i>
+ <b>SHOT 7 </b><i><b>(0:41–0:49)</b></i>
 
 <b>Camera & Lighting:</b> Medium two-shot inside the doorway. Warm tungsten light wraps softly around mother and son.
 
@@ -208,7 +148,7 @@ The son breaks down and buries his face in her shoulder. She pulls him tight, re
 
 ---
 
-### <b>SHOT 8 </b><i><b>(0:49–0:54)</b></i>
+ <b>SHOT 8 </b><i><b>(0:49–0:54)</b></i>
 
 <b>Camera & Lighting:</b> Medium close-up of the delivery partner in the corridor. Soft hallway light frames his profile.
 
@@ -220,7 +160,7 @@ The son breaks down and buries his face in her shoulder. She pulls him tight, re
 
 ---
 
-### <b>SHOT 9 </b><i><b>(0:54–1:00)</b></i>
+ <b>SHOT 9 </b><i><b>(0:54–1:00)</b></i>
 
 <b>Camera & Lighting:</b> Wide tracking shot from behind the delivery partner walking down the quiet corridor.
 
@@ -234,7 +174,7 @@ The son breaks down and buries his face in her shoulder. She pulls him tight, re
 
 ---
 
-### <b>CREATIVE SYNOPSIS & TAGLINE OPTIONS</b>
+ <b>CREATIVE SYNOPSIS & TAGLINE OPTIONS</b>
 
 Built around a father-and-son birthday ritual, <i>“Apno Ka Saath”</i> explores the quiet void left after a father’s passing—and a mother’s determination to keep his promise alive. Moving beyond transactional food-delivery tropes, the campaign shows how a familiar everyday service can step gently into deeply personal human moments without ever forcing itself into the spotlight.
 
