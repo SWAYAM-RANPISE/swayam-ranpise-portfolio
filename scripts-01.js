@@ -1177,13 +1177,13 @@ For Western fintech executives—and global credit card networks quietly watchin
 
 ACT 4: THE BILLION-DOLLAR CATCH NOBODY TALKS ABOUT
 
-\[EDIT / VISUAL\]<br />Slow down the pace. Transition from bright growth curves to stark financial<br />balance sheets: The 2026 merchant-fee structure: 0% MDR up to ₹2,000; 0.4% MDR above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. Consumer payments remain free. Show PhonePe + Google Pay share only with a dated NPCI market-share source.
+\[EDIT / VISUAL\]<br />Slow down the pace. Transition from bright growth curves to stark financial<br />balance sheets: The 2026 merchant-fee structure: P2P payments remain free; 0% MDR applies to P2M payments up to ₹2,000 and qualifying small merchants. A 0.4% MDR applies only to specified P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. Essential sectors have a flat ₹5 charge and capital-market transactions 0.02%; approximately 96% of P2M transactions remain unaffected. Consumers do not pay MDR. Show PhonePe + Google Pay share only with a dated NPCI market-share source.
 
 \[VO — shifting cleanly from celebration to investigative scrutiny\]<br />Yet if you listen only to keynote speeches at fintech summits, you miss two<br />massive structural fissures sitting right underneath UPI’s success.
 
 First: "Free" is never actually free.
 
-In 2020, the government introduced a zero-MDR framework for UPI merchant payments. That framework changed in 2026: from October 15, 2026, merchants pay 0.4% MDR on P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. Small-value payments up to ₹2,000 remain zero-MDR, and consumers continue to pay no UPI transaction fee.
+In 2020, the government introduced a zero-MDR framework for UPI merchant payments. That framework changed in 2026: from October 15, 2026, a 0.4% MDR applies only to specified P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. P2P payments remain free; P2M payments up to ₹2,000 and qualifying small merchants remain zero-MDR. Essential sectors have a flat ₹5 charge and capital-market transactions 0.02%; approximately 96% of P2M transactions remain unaffected. Consumers continue to pay no MDR.
 
 For the private banks and fintech apps maintaining server farms that process<br />24.715 billion real-time transactions in November 2026, it is an escalating balance-sheet headache. A Ministry of Finance submission estimated industry costs of about ₹20,700 crore for FY 2025–26 (using ₹1.38 per P2M transaction), against a ₹2,000 crore budget provision for FY 2026–27. Label these as ecosystem-wide estimates, not the cost borne by one app.
 
