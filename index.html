@@ -601,7 +601,9 @@ const md=s=>{
     if(/^&gt; /.test(b))return'<blockquote>'+b.replace(/^&gt; ?/gm,'').replace(/\n/g,'<br>')+'</blockquote>';
     if(/^(INT\.|EXT\.)/i.test(b))return'<p class="sl">'+b+'</p>';
     return'<p>'+b.replace(/\n/g,'<br>')+'</p>';
-  }).join('');
+  }).join('')
+    .replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')
+    .replace(/\*(.+?)\*/g,'<i>$1</i>');
 };
 let fs=19;
 function book(x){const B=$('book'),tx=SCRIPTS[x.id];setTheme(B,x.di);B.className='ov open t'+x.di;B.style.setProperty('--fs',fs+'px');
