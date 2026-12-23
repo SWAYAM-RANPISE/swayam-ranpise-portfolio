@@ -650,7 +650,47 @@ if((m=h.match(/^script-(.+)$/))&&BY[m[1]]){const x=BY[m[1]];if(curP!==x.di||!PN.
 else{RD.classList.remove('open');if((m=h.match(/^file-([\w-]+)$/))){const di=D.findIndex(d=>d.id===m[1]);if(di>=0){if(curP!==di||!PN.classList.contains('open'))buildPanel(di,0);PN.classList.add('open');open=true}}if(!open)PN.classList.remove('open')}
 document.body.style.overflow=open?'hidden':'';if(open)setTimeout(()=>(RD.classList.contains('open')?$('rb'):$('pc'))&&(RD.classList.contains('open')?$('rb'):$('pc')).focus({preventScroll:true}),50)}
 addEventListener('hashchange',route);addEventListener('keydown',e=>{if(e.key==='Escape'){if($('book').classList.contains('open'))$('bkb').click();else if(RD.classList.contains('open'))$('rb').click();else if(PN.classList.contains('open'))$('pc').click()}});
+
 document.querySelectorAll('#fl button').forEach(b=>b.onclick=()=>location.hash='file-'+D[+b.dataset.i].id);route();
+
+// GA4: track meaningful portfolio views within this single-page experience.
+(function(){
+  let lastTrackedHash = null;
+  function trackPortfolioView(){
+    const raw = decodeURIComponent(location.hash.slice(1));
+    if (!raw || raw === lastTrackedHash || typeof gtag !== 'function') return;
+    let item = null;
+    const match = raw.match(/^(read|script)-(.+)$/);
+    if (match && BY[match[2]]) {
+      const x = BY[match[2]];
+      item = {
+        content_id: x.id,
+        content_title: x.t,
+        content_type: match[1] === 'read' ? 'manuscript' : 'script_detail',
+        section_name: D[x.di].title
+      };
+    } else {
+      const sectionMatch = raw.match(/^file-([\\w-]+)$/);
+      if (sectionMatch) {
+        const di = D.findIndex(d => d.id === sectionMatch[1]);
+        if (di >= 0) {
+          item = {
+            content_id: D[di].id,
+            content_title: D[di].title,
+            content_type: 'portfolio_section',
+            section_name: D[di].title
+          };
+        }
+      }
+    }
+    lastTrackedHash = raw;
+    if (item) {
+      gtag('event', 'portfolio_content_view', item);
+    }
+  }
+  addEventListener('hashchange', trackPortfolioView);
+  trackPortfolioView();
+})();
 
 
 const DR={on:0,a:0};
