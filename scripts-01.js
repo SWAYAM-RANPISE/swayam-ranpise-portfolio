@@ -2447,7 +2447,7 @@ Kisi bhi democracy mein, ek secret agency ko jitni zyada power aur secrecy milti
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Start with real contrast: bright cinema-hall footage of fans throwing confetti at a massive Vijay film cutout, cutting sharply to May 2026 Tamil Nadu Assembly election tally graphics (DMK+ 166, AIADMK+BJP 49, TVK 15).</i>
+<i>Start with real contrast: bright cinema-hall footage of fans throwing confetti at a massive Vijay film cutout, cutting sharply to the final May 2026 Tamil Nadu Assembly results: TVK 108 seats, DMK 59, AIADMK 47.</i>
 
 <b>\[VO — calm, analytical, conversational Hinglish\]</b>
 
@@ -2459,11 +2459,11 @@ Aur ek din aap achanak sab kuch band karke kehte hain—main cinema chhod raha h
 
 2024 mein jab Thalapathy Vijay ne apni political party <b>Tamilaga Vettri Kazhagam—yaani TVK</b>—launch ki, toh aadhe desh ko laga ki MGR ka itihaas phir repeat hone wala hai.
 
-Phir aaya May 2026 ka Tamil Nadu Assembly election. Results aaye, aur M.K. Stalin ki DMK alliance ne 234 mein se 166 seats jeetkar clean sweep kar diya. Vijay ki party TVK ko mili sirf 15 seats.
+Phir aaya May 2026 ka Tamil Nadu Assembly election. Results ne poori political calculation badal di: TVK 234 mein se 108 seats jeetkar single-largest party bani. DMK ko 59 aur AIADMK ko 47 seats mili. M.K. Stalin apni Kolathur seat bhi haar gaye.
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Zoom subtly into one key number next to TVK’s 15 seats: "19.65% Vote Share — 1st Election, Zero Alliance."</i>
+<i>Zoom subtly into one key number next to TVK’s 108 seats: "34.92% Vote Share — 1st Assembly Election."</i>
 
 <b>\[VO\]</b>
 
@@ -2471,7 +2471,7 @@ Surface par dekho toh lagta hai ki Vijay pehle election mein CM nahi ban paaye, 
 
 Lekin agar aap Tamil Nadu ke numbers ko dhyan se padho, toh kahani bilkul ulta dikhti hai.
 
-Ek brand-new party ne, bina kisi bade coalition partner ke, akele ladkar lagbhag bees percent vote share kheench liya—aur Vijay khud Perambur seat se jeetkar pehli baar Assembly mein pahunch gaye.
+Ek brand-new party ne, alliance ke bina election ladkar, 34.92% vote share aur 108 seats hasil ki. Vijay khud Perambur se jeete aur TVK Tamil Nadu ki single-largest party ban gayi.
 
 Toh sawal yeh nahi hai ki Vijay pehle election mein CM kyun nahi bane.
 
@@ -2561,7 +2561,7 @@ Us ek din ke baad, Tamil Nadu mein koi unhe part-time celebrity nahi keh sakta t
 
 <b>\[VO — slower, serious tone\]</b>
 
-Lekin cinema hall ki bheed aur political ground ki administrative zimmedari mein zameen-aasman ka farq hota hai—aur 2025 mein Vijay ne iski sabse bhaari keemat chukayi.
+Lekin cinema hall ki bheed aur political ground ki administrative zimmedari mein zameen-aasman ka farq hota hai—aur 2025 mein Vijay ki party ko is farq ka sabse bhaari reminder mila.
 
 September 2025 mein, Karur mein Vijay ki ek mega-rally ke dauran crowd control fail hone se bhayankar stampede hua, jisme 41 logon ki jaan chali gayi. Is tragedy ne poore Tamil Nadu ko hila diya.
 
@@ -2579,23 +2579,19 @@ Aur saamne khada tha M.K. Stalin ka DMK election machinery—jiske paas decades 
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Clear, crisp bar breakdown of May 2026 Tamil Nadu results (234 seats): DMK+ (166), AIADMK+BJP (49), TVK (15 seats / \~19.65% vote share), NTK (4). Highlight Perambur constituency.</i>
+<i>Clear, crisp bar breakdown of final May 2026 Tamil Nadu Assembly results (234 seats): TVK 108 (34.92% vote share), DMK 59 (24.19%), AIADMK 47 (21.21%). Add alliance context separately: DMK-led SPA 73; AIADMK-led NDA 53. Highlight Perambur constituency.</i>
 
 <b>\[VO — sharp political analysis\]</b>
 
-Jab May 2026 mein vote ginti hui, toh headline straightforward dikh rahi thi: DMK alliance 166 seats jeetkar comfortably wapas power mein aa gayi.
+Jab May 2026 mein vote ginti hui, TVK 108 seats aur 34.92% vote share ke saath single-largest party bankar ubhri. DMK ne 59 seats aur AIADMK ne 47 seats jeeti. DMK-led Secular Progressive Alliance ke partners ko mila kar 73 seats hui; AIADMK-led National Democratic Alliance ko 53.
 
-AIADMK-BJP alliance 49 seats par simat gaya. Aur TVK ko mili 15 seats—jisme Vijay khud Perambur se jeetkar pehli baar MLA bane.
+Vijay ne Perambur constituency 120,365 votes ke saath jeeti. TVK ko apne pehle Assembly election mein sabse zyada seats mili, lekin 234-member House mein 108 apne aap mein majority ke liye kaafi nahi the; majority mark 118 hai.
 
-Ab yahan aata hai sabse interesting political takeaway.
+Yahan result ka institutional lesson important hai: Tamil Nadu ke first-past-the-post system mein vote share aur seat share alag outcomes hain. TVK ka 34.92% vote share usse 108 seats tak le gaya, jabki DMK ka 24.19% vote share 59 seats mein convert hua. Alliance arithmetic ne government formation ka agla phase tay kiya.
 
-Pehla: Vijay 2026 mein isliye nahi jeet paaye kyunki unhone akele ladne ka decision liya. Tamil Nadu ke first-past-the-post system mein, jab ek taraf itna bada multi-party alliance khada ho, toh akeli nayi party 20% vote laakar bhi seats mein convert nahi ho paati—uske votes second ya third position par phas jaate hain.
+Election ke baad Congress, Left parties, VCK aur IUML ke support se Vijay ne majority ka daawa pesh kiya. 10 May 2026 ko unhone Tamil Nadu ke Chief Minister ke roop mein oath li.
 
-Doosra: Unke is 19.65% vote share ne sabse bada nuksan AIADMK-BJP alliance ko pahunchaya. Anti-incumbency vote—khaaskar youth aur first-time voters—TVK aur opposition ke beech split ho gaya, jisse Stalin ki jeet aur aasaan ho gayi.
-
-Aur teesra—jo baat ab har political strategist ko gaur karne par majboor kar rahi hai: <b>20% vote share in your very first election is monumental.</b>
-
-Compare kijiye: Kamal Haasan ki party ko apne pehle election mein lagbhag 3% votes mile the. Even MGR ke baad kisi bhi naye non-Dravidian alliance platform ne akele utarkar lagbhag har paanchve Tamil voter ko apni taraf nahi khincha tha.
+Isliye 2026 ko Vijay ki electoral failure story kehna factual taur par galat hoga. Yeh ek debuting party ka single-largest-party result, post-poll support-building aur government formation ka case study hai.
 
 ---
 
@@ -2607,17 +2603,11 @@ Compare kijiye: Kamal Haasan ki party ko apne pehle election mein lagbhag 3% vot
 
 <b>\[VO — grounded, clear-eyed ending\]</b>
 
-Thalapathy Vijay ne apna 200-crore-per-film stardom chhodkar jo gamble khela, usne unhe 2026 mein Chief Minister toh nahi banaya.
+Vijay ne apna film stardom chhodkar jo political gamble khela, uska result 10 May 2026 ko Chief Minister ke roop mein unke oath tak pahunchा. TVK ne 108 seats jeeti; post-poll support ke baad Vijay ne government banayi.
 
-Lekin usne unhe Rajinikanth ya Kamal Haasan ki category mein jaane se bacha liya.
+Ab unke saamne opposition leader ki nahi, governing party ke leader ki zimmedari hai: cabinet coordination, legislative majority ko sambhalna, public services deliver karna, aur Karur tragedy ki accountability ko due process ke saath address karna.
 
-Woh ab Tamil Nadu Assembly ke andar baithe hue ek 15-MLA legislative bloc ke leader hain, jinke peeche state ka lagbhag har paanchva voter khada hai.
-
-Ab Vijay ke liye unki real-life script shuru hui hai—aur isme koi scriptwriter ya retake nahi hai.
-
-Agle paanch saal tak bina movie releases ke, bina mass hero lighting ke, unhe Karur tragedy jaise organizational flaws ko theek karna hoga aur ek serious opposition leader ki tarah sadak par aana hoga.
-
-Agar woh 2031 tak is 20% base ko ek disciplined cadre mein convert kar le gaye, toh Tamil Nadu ki politics hamesha ke liye badal jayegi.
+2031 ka election abhi door hai. TVK ka 34.92% vote share aur 108-seat mandate ek strong starting position hai, lekin long-term political durability governance performance, organisation aur coalition management par depend karegi.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2635,7 +2625,7 @@ Agar woh 2031 tak is 20% base ko ek disciplined cadre mein convert kar le gaye, 
 
  <b>Thumbnail Concept:</b>
 
-- <b>Visual:</b> High-contrast split. On the left: Vijay looking back in sunglasses amidst a roaring crowd of cinema fans. On the right: Vijay in a simple white shirt walking through the gates of the Tamil Nadu Legislative Assembly, with the bold graphic: "20% VOTE SHARE".
+- <b>Visual:</b> High-contrast split. On the left: Vijay looking back in sunglasses amidst a roaring crowd of cinema fans. On the right: Vijay in a simple white shirt walking through the gates of the Tamil Nadu Legislative Assembly, with the bold graphic: "35% VOTE SHARE".
 - <b>Top Badge:</b> "TAMIL NADU POLITICAL DEEP DIVE"
 - <b>Bold Text Overlay:</b> 200 CR GAMBLE`
 });
