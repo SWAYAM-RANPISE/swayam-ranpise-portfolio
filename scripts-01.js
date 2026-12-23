@@ -1325,7 +1325,7 @@ For seventy years, the NHS was treated less like a government service and more l
 
 Today, that religion is buckling under structural reality.
 
-Over seven million people in England alone are currently waiting for non-emergency hospital treatment—hip replacements, cataract surgeries, heart scans. That is more than one out of every ten people in the country living in pain on a waiting list.
+As of September 2026, the NHS England elective waiting list stood at roughly 7.4 million treatment pathways, representing about 6.2 million individual patients. One person can have more than one pathway, and not every pathway is for surgery or associated with pain.
 
 <b>\[EDIT / VISUAL\]</b>
 
