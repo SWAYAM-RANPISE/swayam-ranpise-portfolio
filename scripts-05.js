@@ -218,7 +218,7 @@ Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
 
 <b>VO:</b> “Tubi.”
 
-<b>SUPER:</b> TUBI — Free to watch.`
+<b>SUPER:</b> TUBI — Free to watch.`,
 
   "nfl-two-minute-warning": String.raw`<b>NFL — “Two-Minute Warning”</b>
 <i>Full 30-Second Shooting Script</i>
