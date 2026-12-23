@@ -201,7 +201,7 @@ Dono tasveerein ek hi desh ki hain—ek hi din ki.
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Clean split-screen data graphic: On the left, India climbing past \~\$4 Trillion GDP (4th largest economy globally). On the right: \~\$2,800–\$3,000 Per Capita GDP (ranking \~135th+ globally).</i>
+<i>Clean split-screen data graphic using IMF World Economic Outlook (October 2026) estimates: India’s nominal GDP at approximately $4.06 trillion and GDP per capita at approximately $2,750 in 2026. Do not add a per-capita rank unless the same dataset and year are cited.</i>
 
 <b>\[VO\]</b>
 
@@ -221,7 +221,7 @@ Yeh samajhne ke liye hai ki jab kisi desh ke macro numbers itni tezi se record t
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Simple visual scale showing "GDP Growth (Total National Output)" vs. "GDP Per Capita (\~\$2,900)". Contrast a sleek luxury SUV showroom launch with flat sales numbers for rural entry-level two-wheelers.</i>
+<i>Simple visual scale showing "GDP Growth (Total National Output)" vs. "GDP Per Capita (~$2,750, 2026 IMF estimate)". Contrast a sleek luxury SUV showroom launch with rural household purchasing-power constraints.</i>
 
 <b>\[VO — clear, analytical pace\]</b>
 
@@ -265,7 +265,7 @@ Ab ek fair reality maanni padegi—pichle ek decade mein physical infrastructure
 
 1980s mein former Prime Minister Rajiv Gandhi ka famous statement tha ki Delhi se ek rupiya chalta hai toh aam gareeb tak sirf pandrah paise pahunchte hain. Us administrative leakage ko Aadhaar, Jan Dhan, aur Direct Benefit Transfer (DBT) ne fundamentally cut down kiya hai.
 
-Jal Jeevan Mission ne 2019 ke lagbhag satrah percent tap-water coverage ko badhakar modern standards ke mutabik rural households tak mass infrastructure pahunchaya—bhale hi kai states mein water regularity aur maintenance ek ongoing challenge hai.
+Jal Jeevan Mission ke launch ke waqt, August 2019 mein, sirf 16.72% rural households ke paas tap-water connection tha. 15 December 2026 tak yeh coverage 82.73% tak pahunchi. Lekin connection hona aur rozana adequate, regular, safe water milna ek hi cheez nahi—functionality aur maintenance ab bhi important challenges hain.
 
 Lekin yahan aati hai sabse badi policy vulnerability:
 
@@ -407,7 +407,7 @@ Agar aap kisi chhabees saal ke ladke se poochiye ki woh theek hai ya nahi, toh l
 
 Lekin official data bilkul alag kahani sunata hai.
 
-India ke National Crime Records Bureau—yaani NCRB—ke data ke mutabik, desh mein har saal hone wale kareeb 1.7 lakh suicides mein se lagbhag bahattar se tihattar percent victims mard hote hain.
+NCRB ki Accidental Deaths & Suicides in India 2024 report ke mutabik, 2024 mein 1,70,746 suicides record hue. Victims mein 73.5% male aur 26.5% female the. Yeh national totals hain; inhe kisi ek age group ya cause ka statistic samajhna galat hoga.
 
 Aur yeh sirf India ka isolated trend nahi hai.
 
@@ -683,7 +683,7 @@ Ab Nokia ke paas duniya ka sabse bada hardware brand toh tha, lekin unke paas ko
 
 <b>\[VO — tense, fast-paced\]</b>
 
-2011 tak, Nokia ka empire bikharne laga tha. Market share 40% se girkar 15% par aa gaya tha.
+2011 tak, Nokia ka smartphone business tezi se gir raha tha. Strategy Analytics ke mutabik, global smartphone market share Q2 2010 ke 38.1% se girkar Q2 2011 mein 15.2% ho gaya. Yeh smartphone share tha—not Nokia’s share of all mobile-phone shipments.
 
 Tab entry hoti hai Nokia ke naye CEO ki—Stephen Elop. Unhone ek bahut hi controversial memo release kiya jise duniya <b>"The Burning Platform"</b> ke naam se jaanti hai.
 
@@ -806,7 +806,7 @@ Toh sawal ab yeh nahi hai ki "AI smart hoga ya nahi." Asli sawal yeh hai: jab sa
 
 OpenAI ke andar ki ladaai samajhne ke liye aapko ek basic constraint samajhna hoga: AI train karna insaani history ki sabse mehngi cheezon mein se ek hai.
 
-2015 mein OpenAI ke paas talent tha—Ilya Sutskever jaise top researchers the—lekin donation ke paison se supercomputers nahi chal sakte the. Elon Musk 2018 mein board se alag ho gaye. 2019 mein Sam Altman ne ek weird hybrid structure banaya: ek non-profit board jo upar se control karega, aur uske niche ek "capped-profit" company jo investors se billions utha sake. Microsoft ne turant pehla billion—aur phir billions aur—daal diye.
+2015 mein OpenAI ek non-profit research organisation ke roop mein shuru hua. Elon Musk 2018 mein board se alag ho gaye. 2019 mein OpenAI ne ek capped-profit subsidiary banayi, jise non-profit board govern karta tha; Microsoft ne us saal $1 billion investment commit kiya, aur baad mein additional funding di.
 
 November 2022 mein jab ChatGPT launch hua, toh duniya badal gayi. Lekin OpenAI ke andar ek silent civil war shuru ho gayi: <b>Speed vs. Safety.</b>
 
@@ -822,7 +822,7 @@ Agle paanch din mein poora drama palat gaya. Microsoft ne Sam ko hire karne ka o
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Show exits cleanly on screen: Ilya Sutskever (SSI), Mira Murati (Thinking Machines Lab), Jan Leike (Anthropic) -> October 2025 Public Benefit Corporation conversion (\~27% Microsoft stake).</i>
+<i>Show exits cleanly on screen: Ilya Sutskever (Safe Superintelligence), Mira Murati (Thinking Machines Lab), Jan Leike (Anthropic) -> October 2025 Public Benefit Corporation recapitalisation (Microsoft’s roughly 27% stake, valued at about $135 billion at that time).</i>
 
 <b>\[VO — investigative, factual clarity\]</b>
 
@@ -830,7 +830,7 @@ November 2023 ke baad power balance hamesya ke liye shift ho gaya.
 
 2024 mein ek ke baad ek top safety aur technical leaders company chhodkar chale gaye—Ilya Sutskever ne apna alag lab Safe Superintelligence khola, CTO Mira Murati alag hui, aur safety lead Jan Leike rival Anthropic chale gaye.
 
-Aur October 2025 mein OpenAI ne woh step poora kar diya jiske liye yeh poori jang chal rahi thi: unhone apna commercial business ek regular profit-seeking Public Benefit Corporation mein convert kar diya, jisme Microsoft ko lagbhag 27% stake mila aur non-profit foundation ko equity share mila.
+October 2025 mein OpenAI ne apne commercial business ko Public Benefit Corporation structure mein recapitalise kiya. Microsoft ne OpenAI Group PBC mein approximately 27% stake rakha, jiska us waqt agreed value lagbhag $135 billion bataya gaya; OpenAI Foundation ne bhi equity stake retain kiya. Is restructuring ko alag rakhein from private secondary-market transactions that reported a roughly $500 billion valuation.
 
 Company ki valuation \$500 billion cross kar gayi, aur 2026 mein investors isse usse bhi upar le jaane ki race mein lag gaye.
 
