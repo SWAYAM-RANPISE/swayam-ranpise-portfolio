@@ -2453,7 +2453,7 @@ Kisi bhi democracy mein, ek secret agency ko jitni zyada power aur secrecy milti
 
 Imagine kijiye ki aap apne career ke absolute peak par hain.
 
-Ek movie sign karne par aapko do sau crore rupaye se zyada ki fees mil rahi hai. Theatres mein subah chaar baje se fans aapke cutouts par doodh chadha rahe hain. Har producer aapke ghar ke bahar line lagakar khada hai.
+Aapki film <i>GOAT</i> ke liye producer Archana Kalpathi ne ₹200 crore remuneration confirm ki thi—yeh ek specific film ki fee thi, har film ki standard fee nahi. Theatres mein subah chaar baje se fans aapke cutouts par doodh chadha rahe hain. Har producer aapke ghar ke bahar line lagakar khada hai.
 
 Aur ek din aap achanak sab kuch band karke kehte hain—main cinema chhod raha hoon, aur ab main full-time politics karunga.
 
@@ -2529,7 +2529,7 @@ Vijay ki political entry kisi ek din ka emotional impulse nahi tha.
 
 2009 mein hi unhone apne fan clubs ko ek structured welfare organization mein badal diya tha: <b>Vijay Makkal Iyakkam</b>. Saalon tak is ground team ne blood donation drives, free night study centers, aur flood relief kaam kiya.
 
-2021 ke Tamil Nadu local body elections mein, jab kisi political pundit ne expect bhi nahi kiya tha, unke fan-club backed independent candidates ne 100 se zyada local seats jeetkar ground test run pass kar liya.
+2021 ke Tamil Nadu rural local body elections mein, All India Thalapathy Vijay Makkal Iyakkam se jude candidates ne independent roop se contest kiya. Association ke general secretary ke mutabik, 169 candidates mein se 115 jeete; contemporary reports mein counts alag-alag the, isliye ise ECI-registered party ki official seat tally na batayein.
 
 Aur saath hi, pichle kuch saalon mein unki films—<i>Mersal</i>, <i>Sarkar</i>, <i>Master</i>—continuously GST, demonetization, medical corruption, aur corrupt political systems par seedha satire kar rahi thi.
 
@@ -2543,7 +2543,7 @@ Phir 2 February 2024 ko Vijay ne officially <b>Tamilaga Vettri Kazhagam (TVK)</b
 
 27 October 2024 ko Vikravandi mein hui TVK ki pehli mega-conference ne political circles ko hila diya.
 
-Lakho young voters wahan jama hue. Aur speech mein Vijay ne safe diplomatic middle-ground lene ke bajaye seedhi lakeer khinchi: unhone Periyar, B.R. Ambedkar, aur K. Kamaraj ko apna ideological icon bataya.
+Vikravandi mein ek bahut badi bheed jama hui; crowd ke liye exact number ya sabhi ko young voters kehne ka verified demographic data available nahi hai. Aur speech mein Vijay ne safe diplomatic middle-ground lene ke bajaye seedhi lakeer khinchi: unhone Periyar, B.R. Ambedkar, aur K. Kamaraj ko apna ideological icon bataya.
 
 Aur khulkar BJP ko apna "ideological enemy" aur ruling DMK ko apna "political enemy" declare kar diya.
 
@@ -2619,7 +2619,7 @@ Ab unke saamne opposition leader ki nahi, governing party ke leader ki zimmedari
 
  <b>Title Options:</b>
 
-1. Thalapathy Vijay: The \$200 Crore Gamble That Shook Tamil Nadu Politics
+1. Thalapathy Vijay: The ₹200 Crore Gamble That Shook Tamil Nadu Politics
 2. Why Vijay Leaving Cinema for Politics Was Never a Failure
 3. Can TVK Break the Dravidian Duopoly by 2031?
 
