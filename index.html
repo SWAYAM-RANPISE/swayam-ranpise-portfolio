@@ -577,7 +577,32 @@ RD.innerHTML=`<button class="cl" id="rb">← Back to ${esc(D[x.di].short||D[x.di
 $('rb').onclick=()=>location.hash='file-'+D[x.di].id;$('pv').onclick=()=>location.hash='script-'+pv.id;$('nx').onclick=()=>location.hash='script-'+nx.id;RD.scrollTop=0;
 const pz=$('pz');RD.onpointermove=e=>{pz.style.setProperty('--ry',((e.clientX/innerWidth)-.5)*-26+'deg');pz.style.setProperty('--rx',((e.clientY/innerHeight)-.5)*-14+'deg')}}
 
-const md=s=>esc(s).split(/\n{2,}/).map(b=>{b=b.trim();if(!b)return'';if(/^#{1,3} /.test(b))return'<h3>'+b.replace(/^#+ /,'')+'</h3>';if(/^&gt; /.test(b))return'<blockquote>'+b.replace(/^&gt; ?/gm,'').replace(/\n/g,'<br>')+'</blockquote>';if(/^(INT\.|EXT\.)/i.test(b))return'<p class="sl">'+b+'</p>';return'<p>'+b.replace(/\n/g,'<br>')+'</p>'}).join('').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+const md=s=>{
+  // Convert the Notion-export markup used by the manuscript batches before escaping text.
+  // Only known formatting tags are interpreted; manuscript text remains escaped.
+  const source=String(s)
+    .replace(/<callout\b[^>]*>/gi,'\n\n')
+    .replace(/<\/callout>/gi,'\n\n')
+    .replace(/<p\s*\/?>/gi,'\n\n')
+    .replace(/<\/p>/gi,'\n\n')
+    .replace(/<br\s*\/?>/gi,'\n')
+    .replace(/<b>([\s\S]*?)<\/b>/gi,'**$1**')
+    .replace(/<i>([\s\S]*?)<\/i>/gi,'*$1*')
+    .replace(/<u>([\s\S]*?)<\/u>/gi,'*$1*')
+    .replace(/<quote>([\s\S]*?)<\/quote>/gi,(_,q)=>q.trim().split(/\r?\n/).map(line=>'> '+line).join('\n'))
+    .replace(/<\/td>/gi,' | ')
+    .replace(/<td>/gi,'')
+    .replace(/<\/tr>/gi,'\n')
+    .replace(/<tr>/gi,'')
+    .replace(/<\/?table>/gi,'');
+  return esc(source).split(/\n{2,}/).map(b=>{
+    b=b.trim();if(!b)return'';
+    if(/^#{1,3} /.test(b))return'<h3>'+b.replace(/^#+ /,'')+'</h3>';
+    if(/^&gt; /.test(b))return'<blockquote>'+b.replace(/^&gt; ?/gm,'').replace(/\n/g,'<br>')+'</blockquote>';
+    if(/^(INT\.|EXT\.)/i.test(b))return'<p class="sl">'+b+'</p>';
+    return'<p>'+b.replace(/\n/g,'<br>')+'</p>';
+  }).join('');
+};
 let fs=19;
 function book(x){const B=$('book'),tx=SCRIPTS[x.id];setTheme(B,x.di);B.className='ov open t'+x.di;B.style.setProperty('--fs',fs+'px');
 B.innerHTML=`<div class="bk0"><b id="bkp"></b></div><div class="bt"><button id="bkb">← Back</button><button id="fm" aria-label="Smaller text">A−</button><button id="fp" aria-label="Larger text">A+</button></div><article class="bd"><p class="lb m">${esc(D[x.di].title)} · ${esc(x.col)}</p><h1>${esc(x.t)}</h1><p class="mt">BY SWAYAM RANPISE${tx?' · '+Math.max(1,Math.round(tx.split(/\s+/).length/220))+' MIN READ':''}${x.spec?' · SPECULATIVE CONCEPT':''}</p>${x.spec?'<p class="spn">Speculative portfolio concept. This campaign was written for portfolio purposes and was not commissioned by the brand.</p>':''}${tx?md(tx):`<div class="tbd">This script is being typeset for the page. Please check back soon.${x.url?`<br><br><a href="${x.url}" target="_blank" rel="noopener" style="color:var(--c)">Open the original manuscript ↗</a>`:''}</div>`}</article>`;
