@@ -171,7 +171,7 @@ He spent six years and hundreds of millions of dollars paving a six-lane highway
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Return to the 2012 Toronto bedroom. Push in on Ilya Sutskever at the keyboard. Line connects from Sutskever -> OpenAI co-founding (2015) -> Jensen handing over the first DGX-1 supercomputer in 2016.</i>
+<i>Return to the University of Toronto research lab in 2012. Push in on Ilya Sutskever at the keyboard. Line connects from Sutskever -> OpenAI co-founding (2015) -> Jensen handing over the first DGX-1 supercomputer in 2016.</i>
 
 <b>\[VO\]</b>
 
