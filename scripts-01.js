@@ -9,7 +9,7 @@ Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Pitch-black screen. Just the faint, rhythmic whine of desktop fans spinning up. Slowly fade up on a dimly lit Toronto bedroom in late 2012. An open computer case sits on the floor with desk fans pointed directly at two exposed, chunky graphics cards: Nvidia GTX 580s.</i>
+<i>Pitch-black screen. Just the faint, rhythmic whine of desktop fans spinning up. Slowly fade up on a University of Toronto research lab in late 2012. An open computer case sits on the floor with desk fans pointed directly at two exposed, chunky graphics cards: Nvidia GTX 580s.</i>
 
 <b>\[VO — quiet, conversational, letting the contrast land\]</b>
 
@@ -1255,15 +1255,15 @@ If an elderly relative falls and breaks a hip that evening, the ambulance might 
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Graphic sequence: Headline flashes from British newspapers—COUNCIL TAX SURGE, MORTGAGE RATES JUMP, NHS WAITING LISTS AT 7 MILLION+, RECORD CHANNEL CROSSINGS.</i>
+<i>Graphic sequence: Headline flashes from British newspapers—COUNCIL TAX SURGE, MORTGAGE RATES JUMP, NHS ELECTIVE WAITING LIST AT APPROXIMATELY 7.4 MILLION PATHWAYS (SEPTEMBER 2026), HIGH SMALL-BOAT CROSSING NUMBERS.</i>
 
 <b>\[VO\]</b>
 
 Britain isn’t in the middle of a sudden, dramatic revolution. It is suffering from something far more exhausting: a slow, suffocating squeeze.
 
-The cost of an ordinary weekly food shop has jumped thirty percent. Council taxes are rising at the legal maximum every single spring, while local municipal councils declare bankruptcy. The national debt is hovering right near one hundred percent of the country’s entire economic output.
+Food prices rose by roughly thirty percent between 2020 and 2024. Many councils have raised council tax close to permitted limits, while a small number of local authorities issued Section 114 notices after being unable to balance their budgets. By November 2026, public sector net debt stood at approximately £3.06 trillion, or 95.8 percent of GDP.
 
-And after fourteen years of Conservative rule ended in 2024, the newly elected Labour government under Keir Starmer walked into Downing Street, opened the Treasury books, and delivered a brutal message to the public: there is no money left.
+And after fourteen years of Conservative rule ended in 2024, the newly elected Labour government under Keir Starmer walked into Downing Street, opened the Treasury books and argued that the public finances left very little room for new spending.
 
 How did one of the world's wealthiest nations, the birthplace of the industrial revolution and modern public healthcare, become a country where almost nothing seems to work properly?
 
@@ -1297,7 +1297,7 @@ By November 2026, UK public sector net debt stood at approximately <b>£3.06 tri
 
 Now, look at where your taxes actually go.
 
-Because global interest rates spiked, the British government now spends over one hundred billion pounds a year <i>just paying interest on its existing debt</i>. That’s more than the entire national budget for transport, policing, and defense combined.
+Because global interest rates spiked, the British government now spends over one hundred billion pounds a year <i>just paying interest on its existing debt</i>. That is a major and volatile fiscal burden that competes with other public spending; it should not be described as exceeding the combined budgets of transport, policing and defence.
 
 Add to that an aging population. Under Britain’s famous "triple lock" policy, state pensions legally rise every year by inflation, average wage growth, or 2.5 percent—whichever is highest.
 
@@ -1737,7 +1737,7 @@ Aharoni cabled Tel Aviv with a three-word coded message: <i>The package is ident
 
 ---
 
- <b>ACT 3: TEN DAYS IN A SAFE HOUSE</b>
+ <b>ACT 3: THE SAFE HOUSE — UNTIL THE FLIGHT TO ISRAEL</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1751,7 +1751,7 @@ Extradition through Argentine courts was impossible; President Arturo Frondizi�
 
 On the night of May 11, the snatch squad waited.
 
-When Eichmann got off the 203 bus, Peter Malkin tackled him into the ditch. Operatives Rafi Eitan and Abraham Shalom piled on, wrestling the screaming man into the back of a rented Buick. They taped his eyes shut, threw a blanket over his body, and sped into the night toward a secluded safe house codenamed "Tira."
+When Eichmann got off the 203 bus, Peter Malkin seized him and forced him into the ditch. The other members of the four-person snatch team secured him and bundled him into the waiting Buick. Abraham Shalom was part of the wider support team, not one of the four-member snatch team. They covered Eichmann’s eyes, placed a blanket over him, and drove to a secluded safe house codenamed "Tira."
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1759,7 +1759,7 @@ When Eichmann got off the 203 bus, Peter Malkin tackled him into the ditch. Oper
 
 <b>\[VO\]</b>
 
-For ten days, the world had no idea the operation was underway.
+For the next several days, the world had no idea the operation was underway.
 
 Nazi sympathizers in Buenos Aires organized armed search parties, while inside the safe house, Zvi Aharoni began the interrogation.
 
