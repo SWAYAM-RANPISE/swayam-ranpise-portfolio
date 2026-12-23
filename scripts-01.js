@@ -2469,13 +2469,13 @@ Phir aaya May 2026 ka Tamil Nadu Assembly election. Results ne poori political c
 
 <b>\[VO\]</b>
 
-Surface par dekho toh lagta hai ki Vijay pehle election mein CM nahi ban paaye, isliye unka gamble fail ho gaya.
+Surface par TVK ke 108 seats majority mark 118 se kam lag sakte hain. Lekin post-poll support ne government formation ka raasta khola, aur Vijay 10 May 2026 ko Chief Minister ke roop mein oath le chuke hain.
 
 Lekin agar aap Tamil Nadu ke numbers ko dhyan se padho, toh kahani bilkul ulta dikhti hai.
 
 Ek brand-new party ne, alliance ke bina election ladkar, 34.92% vote share aur 108 seats hasil ki. Vijay khud Perambur se jeete aur TVK Tamil Nadu ki single-largest party ban gayi.
 
-Toh sawal yeh nahi hai ki Vijay pehle election mein CM kyun nahi bane.
+Toh sawal yeh nahi hai ki Vijay CM ban paaye ya nahi—woh oath le chuke hain. Asli sawal yeh hai ki 108-seat mandate ko coalition support aur effective governance mein kaise translate kiya jaata hai.
 
 Asli sawal yeh hai: kya cinema stardom aaj ke Tamil Nadu mein kaam karta bhi hai—ya Vijay ne ek aisi political zameen taiyar kar di hai jo 2031 mein poori state ki politics hila sakti hai?
 
