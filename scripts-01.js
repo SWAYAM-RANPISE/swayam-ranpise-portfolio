@@ -2395,7 +2395,7 @@ India ne un claims ko turant "absurd aur motivated" kehkar reject kar diya, aur 
 
 Lekin kuch mahine baad, United States Justice Department ne New York ki ek federal court mein ek detailed indictment file ki.
 
-Usme ek Indian citizen Nikhil Gupta—aur baad mein Vikash Yadav, jinhe US prosecutors ne Cabinet Secretariat ke under ek former Indian intelligence officer bataya—par aarop lagaya gaya ki unhone US soil par Khalistani separatist Gurpatwant Singh Pannun ki assassination ki plot banayi thi, jise US agencies ne fail kar diya.
+Yeh Canada wale Nijjar case se alag investigation thi. U.S. DOJ ne allege kiya ki Nikhil Gupta aur Indian government employee Vikash Yadav ne U.S. citizen Gurpatwant Singh Pannun ki New York mein assassination plot ki. DOJ ne Yadav ko Indian government employee bataya; FBI ne baad mein kaha ki woh Cabinet Secretariat mein employed tha, jo R&AW ko house karta hai. Yeh institutional context hai, R&AW ke official direction ka proof nahi.
 
 Yahan India ka reaction Canada se bilkul alag tha.
 
@@ -2411,7 +2411,7 @@ Kyunki Washington ne pehle privately evidence share kiya, Delhi ne ek high-level
 
 <b>\[VO — grounded, unhurried ending\]</b>
 
-United States ke alag Pannun case mein, DOJ ke mutabik Nikhil Gupta ne February 2026 mein guilty plea diya aur 20 November 2026 ko 235 months ki prison sentence mili. Vikash Yadav—jise DOJ ne Indian government employee bataya aur FBI ne Cabinet Secretariat se linked identify kiya—abhi bhi charged hai aur arrest nahi hua. Cabinet Secretariat R&AW ko house karta hai, lekin public filings ko R&AW ke institutional direction ka proof kehna sahi nahi hoga. India ne state involvement deny kiya hai aur inquiry committee banayi thi.
+Pannun case mein Nikhil Gupta ne February 2026 mein guilty plea diya aur 20 November 2026 ko 235 months ki prison sentence mili; Vikash Yadav abhi bhi charged hai aur arrest nahi hua. Nijjar homicide Canada ka alag case hai: July 2026 mein RCMP ne kaha ki organised-crime investigation mein Indian government officials ke involvement ka evidence nahi mila, lekin homicide investigation alag se open rahi. India ne state involvement deny kiya aur U.S. allegations ke baad high-level inquiry committee banayi thi.
 
 Aaj R&AW 1968 ke "Kaoboys" wali agency nahi rahi.
 
