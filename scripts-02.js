@@ -385,7 +385,7 @@ Asli test yeh hai ki top ke das percent privileged India aur baaki ke nabbe perc
 
  <b>Thumbnail Concept:</b>
 
-- <b>Visual:</b> High-contrast graphic split. On the left: A sleek bullet train and gleaming glass skyscrapers with a bold green banner reading: "\$4 TRILLION GDP". On the right: A rural student studying under a dim bulb next to a cracked government school blackboard with red text: "RANK 135".
+- <b>Visual:</b> High-contrast graphic split. On the left: A sleek bullet train and gleaming glass skyscrapers with a bold green banner reading: "\$4 TRILLION GDP". On the right: A rural student studying under a dim bulb next to a cracked government school blackboard with red text: "~$2,750 PER CAPITA".
 - <b>Top Badge:</b> "THE ECONOMIC AUTOPSY"
 - <b>Bold Text Overlay:</b> WHO IS WINNING?`,
   "modern-men-loneliness": ` SCRIPT NAVIGATION
@@ -407,11 +407,11 @@ Agar aap kisi chhabees saal ke ladke se poochiye ki woh theek hai ya nahi, toh l
 
 Lekin official data bilkul alag kahani sunata hai.
 
-NCRB ki Accidental Deaths & Suicides in India 2024 report ke mutabik, 2024 mein 1,70,746 suicides record hue. Victims mein 73.5% male aur 26.5% female the. Yeh national totals hain; inhe kisi ek age group ya cause ka statistic samajhna galat hoga.
+NCRB ki Accidental Deaths & Suicides in India 2024 report ke mutabik, 2024 mein 1,70,746 suicides record hue. Victims mein 73.5% male aur 26.5% female the. Yeh national totals hain; inhe kisi ek age group ya cause ka statistic samajhna galat hoga. Aur ek zaroori caveat: suicide data loneliness ko directly measure nahi karta, aur in deaths ko loneliness ka direct result kehna evidence se aage jaana hoga.
 
 Aur yeh sirf India ka isolated trend nahi hai.
 
-Global level par Gallup ke surveys dikhate hain ki lagbhag har chaar mein se ek young man din ke bade hisse mein extreme social loneliness feel karta hai. Research surveys mein un mardon ka hissa—jinhone kaha ki unka ek bhi close personal dost nahi hai—nineties ke teen percent se badhkar pichle kuch saalon mein pandrah percent, yaani seedha paanch guna badh chuka hai.
+Gallup ke 2023–24 aggregated data ke mutabik, United States mein 15–34 saal ke 25% mardon ne kaha ki woh pichhle din ke bade hisse mein lonely feel kar rahe the; young women aur US adults overall ke liye yeh figure 18% tha. Alag se, Survey Center on American Life ke 2021 American Perspectives Survey mein US men ke beech close friends bilkul na hone ka share 1990 ke 3% se badhkar 2021 mein 15% hua. Yeh US datasets hain—India ke direct estimates nahi.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -599,7 +599,7 @@ Kabhi-kabhi bas us ek purane school ya hostel ke dost ko bina kisi formality ke 
 
 Ek waqt tha... jab duniya mein sirf ek hi naam chalta tha.
 
-Agar aap 2000s ke shuruat mein kisi se phone maangte, toh 10 mein se 8 log wahi purana, blue ya grey rang ka Nokia nikaalte the. Woh sirf ek phone nahi tha—woh ek status symbol tha. Ek aisa device jo itna mazboot tha ki log kehte the ise plane se fenk do, tab bhi yeh kaam karega.
+Agar aap 2000s ke shuruat mein kisi se phone maangte, toh bahut se log wahi purana, blue ya grey rang ka Nokia nikaalte the. Woh sirf ek phone nahi tha—woh ek status symbol tha. Ek aisa device jo itna mazboot tha ki log kehte the ise plane se fenk do, tab bhi yeh kaam karega.
 
 Nokia ke paas duniya ka sabse bada market share tha. Unke paas duniya ke sabse smartest engineers the. Unke paas itna cash tha ki unhe lagta tha woh kabhi nahi gir sakte.
 
@@ -627,7 +627,7 @@ Nahi. Nokia isliye nahi gira kyunki unhone koi galti ki thi. Nokia isliye gira k
 
 <b>\[VO — storytelling, energetic tone\]</b>
 
-1990s ke end aur 2000s ki shuruat mein, Nokia ek unstoppable force thi. Unka market share 40% se bhi upar tha.
+1990s ke end aur 2000s ki shuruat mein, Nokia global mobile-phone market ki sabse badi company thi. Nokia ki 2007 annual report ke mutabik, us saal uska worldwide mobile-device market share 38% tha.
 
 Unka ecosystem itna solid tha ki unke paas har tarah ke customer ke liye ek phone tha—student ke liye sasta keypad phone, professionals ke liye Symbian-powered smart devices, aur elite logon ke liye luxury N-series.
 
@@ -788,7 +788,7 @@ Unka mission ekdum clear aur idealistic tha: Google jaise giant tech corporation
 
 Ab fast forward karke 2025 aur 2026 dekhiye.
 
-Wahi chhota sa non-profit aaj OpenAI ban chuka hai—ek aisi company jo October 2025 mein apni corporate structure badalkar \$500 billion se upar ki valuation par pahunch gayi. Unhi ke co-founder Elon Musk ab unpar court mein case lad rahe hain. Unke apne safety leaders company chhodkar naye labs khol chuke hain.
+Wahi chhota sa non-profit aaj OpenAI ban chuka hai—ek aisi company jisne October 2025 mein apna commercial business Public Benefit Corporation structure mein recapitalise kiya. Microsoft ne us waqt OpenAI Group PBC mein lagbhag 27% stake rakha; alag secondary-market share transactions ne OpenAI ko roughly $500 billion value kiya. Unhi ke co-founder Elon Musk ab unpar court mein case lad rahe hain. Unke apne safety leaders company chhodkar naye labs khol chuke hain.
 
 Aur jis AI se hum 2023 mein sirf emails aur essays likhwa rahe the, woh 2026 mein code likh rahi hai, software operate kar rahi hai, aur India ke IT sector mein hazaaron jobs ka structure badal rahi hai.
 
@@ -832,7 +832,7 @@ November 2023 ke baad power balance hamesya ke liye shift ho gaya.
 
 October 2025 mein OpenAI ne apne commercial business ko Public Benefit Corporation structure mein recapitalise kiya. Microsoft ne OpenAI Group PBC mein approximately 27% stake rakha, jiska us waqt agreed value lagbhag $135 billion bataya gaya; OpenAI Foundation ne bhi equity stake retain kiya. Is restructuring ko alag rakhein from private secondary-market transactions that reported a roughly $500 billion valuation.
 
-Company ki valuation \$500 billion cross kar gayi, aur 2026 mein investors isse usse bhi upar le jaane ki race mein lag gaye.
+2025 ke secondary-market share transaction ne OpenAI ki reported valuation lagbhag $500 billion tak pahunchayi. Yeh October 2025 ke PBC restructuring ki official valuation se alag figure tha; 2026 mein investors ne higher valuations par naye funding rounds explore kiye.
 
 Lekin tab tak OpenAI akela nahi raha.
 
@@ -876,7 +876,7 @@ Sabse pehle woh cheez jo already shuru ho chuki hai—aur woh Terminator nahi ha
 
 Pichle 25 saal se India ka IT model ek simple pyramid par chalta tha: lakhon fresh engineering graduates hire karo, unhe basic coding, testing, aur repetitive maintenance par lagao, aur Western clients ko bill karo.
 
-2025 aur 2026 mein woh bottom layer tezi se shrink ho rahi hai. Jab TCS jaisi India ki sabse badi IT company ko lagbhag 12,000 roles—apne workforce ka kareeb 2%—skill shifts aur AI-era restructuring ki wajah se cut karne ki announcement karni padi, toh ek clear message poore sector mein gaya: sirf basic syntax coding ya routine testing se ab career safe nahi rahega.
+2025 mein TCS ne lagbhag 12,000 roles—global workforce ka kareeb 2%—ko impact karne wali restructuring announce ki. Company ne ise organisational restructuring aur future-readiness/skill alignment se joda; ise 12,000 AI-only job cuts kehna sahi nahi hoga. Iska broader lesson yeh hai ki sirf basic syntax coding ya routine testing par dependent roles zyada exposed ho sakte hain.
 
 Doosri taraf, India sirf job loss ki story nahi hai. India aaj ChatGPT aur major AI tools ke duniya ke sabse bade user bases mein se ek hai, aur khud OpenAI ne India mein apna local footprint aur affordable access badhaya hai. Government ke IndiaAI Mission ke under local compute clusters aur Indian-language models par kaam chal raha hai.
 
