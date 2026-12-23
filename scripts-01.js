@@ -275,9 +275,9 @@ He wasn’t talking about a Hollywood actor or a disgraced politician. He was ta
 
 In the span of just three wild weeks, the tech world watched something almost unimaginable unfold. Jensen Huang admitted to cheating on his wife of forty years. Reporting linked him not only to direct subordinates inside Nvidia, but to a Chinese executive whom US intelligence suspected of acting as an asset for Beijing.
 
-On November 12, after thirty-three uninterrupted years running the empire he founded, Huang resigned.
+On November 11, 2026, NVIDIA’s board accepted Huang’s resignation after citing his lack of candor about relationships. The company publicly disclosed the resignation the following day.
 
-Eleven days later, Nvidia’s board put him right back in the CEO chair—after President Donald Trump personally intervened to bring him back.
+Eleven days later, on November 22, the board reinstated Huang, effective immediately; NVIDIA announced the decision publicly on November 23. President Trump publicly claimed that his intervention helped secure the reversal, while NVIDIA’s filing says the board received input from senior U.S. government officials.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -285,11 +285,11 @@ Eleven days later, Nvidia’s board put him right back in the CEO chair—after 
 
 <b>\[VO\]</b>
 
-And this week, Huang was hauled onto Capitol Hill—enduring an eleven-hour closed-door interrogation by House committees, followed by a blistering public grilling by the Senate Banking Committee over possible semiconductor smuggling to China.
+In early December, Huang faced a marathon closed-door interview with the House Foreign Affairs Committee and the House Select Committee on China on December 1, followed by a public hearing before the Senate Banking Committee on December 3. He also submitted a statement for a separate classified House Intelligence Committee briefing on December 10. Avoid calling the first session an eleven-hour interrogation unless a reliable source confirms the duration.
 
 To outsiders, this looked like Silicon Valley’s messiest billionaire gossip scandal.
 
-It isn't. It’s a story about what happens when one man’s private secrets collide with an alleged $2.5 billion Nvidia-server diversion scheme, a desperate White House, and a company that has simply grown too powerful to fire.
+It isn't. It’s a story about what happens when one man’s private secrets collide with an alleged $2.5 billion Nvidia-server diversion scheme, a desperate White House, and a company that has become too strategically important to lose.
 
 ---
 
@@ -371,7 +371,7 @@ To the entire financial world, an empire had fallen.
 
 That exile lasted exactly eleven days.
 
-To understand how Jensen Huang was fired and re-hired in under two weeks, you have to look beyond corporate bylaws and look directly at the Oval Office.
+To understand how Jensen Huang resigned and returned eleven days later, you have to look beyond corporate bylaws and examine the board’s governance process and the White House’s public involvement.
 
 Almost immediately after Huang resigned, the government’s counterintelligence case began looking murky in public. On November 12, Attorney General Todd Blanche stated that the DOJ had reached no formal conclusion that Alice Huang was an active foreign operative. CNN reported that intelligence agencies had not definitively proven espionage—even as officials maintained she was flagged as an intelligence contact.
 
@@ -385,7 +385,7 @@ Meanwhile, Wall Street was panicking. Nvidia’s stock was tumbling toward \$3.5
 
 <b>\[VO\]</b>
 
-On Monday, November 23, Nvidia’s board executed one of the most astonishing reversals in American corporate history: they voted unanimously to reinstate Jensen Huang as CEO and director.
+On November 23, NVIDIA publicly announced that its board had voted unanimously to reinstate Jensen Huang as CEO and director, effective immediately on November 22.
 
 The stock spiked over thirty-one percent in one trading day. President Trump immediately called into CNBC to claim credit, stating he had personally convinced the board to reverse course, calling Huang "exonerated" and an "American national treasure."
 
@@ -429,7 +429,7 @@ Thirty years ago, Jensen Huang couldn't afford to pay his payroll after a failed
 
 1. How Nvidia’s CEO Triggered a National Security Scandal
 2. The Extramarital Affair That Shook Modern AI
-3. Why Jensen Huang Was Fired… and Rehired in 11 Days
+3. Why Jensen Huang Resigned… and Returned in 11 Days
 
  <b>Thumbnail Concept:</b>
 
