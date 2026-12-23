@@ -461,7 +461,7 @@ Yet in 2008, when the global banking system was hours from complete collapse, th
 
 In 2020, when COVID-19 froze corporate bond markets, the Federal Reserve called BlackRock again.
 
-And in early 2025, a consortium backed by BlackRock orchestrated a twenty-two-billion-dollar deal to take over forty-three shipping ports across twenty-three countries—including two critical deep-water terminals on either side of the Panama Canal.
+In March 2025, BlackRock, Global Infrastructure Partners and Terminal Investment Limited announced an in-principle agreement with CK Hutchison for a transaction valued at $22.8 billion, covering 43 ports in 23 countries, including Panama’s Balboa and Cristobal terminals. This was a proposed sale subject to definitive agreements and approvals—not a completed takeover. In January 2026, Panama’s Supreme Court annulled the concessions for the two Panama terminals, disrupting that part of the proposed transaction.
 
 So what is BlackRock, really? And how did a firm started by a bond trader who had just blown up a hundred million dollars at his old bank end up sitting at the exact center of global finance?
 
@@ -523,7 +523,7 @@ And right in the middle of that 2008 wreckage, BlackRock pulled off the corporat
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Graphic: 2009 acquisition of Barclays Global Investors (BGI) + iShares logo, showing Assets Under Management climbing vertically toward \$14 trillion.</i>
+<i>Graphic: 2009 acquisition of Barclays Global Investors (BGI) + iShares logo, showing BlackRock’s assets under management reaching $15.5 trillion by September 30, 2026.</i>
 
 <b>\[VO\]</b>
 
@@ -625,7 +625,7 @@ It simply built the financial plumbing of modern capitalism—and almost all the
 
  <b>Title Options:</b>
 
-1. BlackRock: The \$14 Trillion Giant Managing Global Markets
+1. BlackRock: The $15.5 Trillion Giant Managing Global Markets
 2. The Company That Secretly Built Modern Wall Street
 3. Why the Federal Reserve Calls One Firm During Every Crisis
 
@@ -633,7 +633,7 @@ It simply built the financial plumbing of modern capitalism—and almost all the
 
 - <b>Visual:</b> Split composition. On the left: Larry Fink standing in a sleek Manhattan office. On the right: A digital grid showing the logos of Apple, Microsoft, Exxon, and the Panama Canal connected by glowing blue circuits.
 - <b>Top Badge:</b> "THE PLUMBING OF CAPITALISM"
-- <b>Bold Text Overlay:</b> \$14 TRILLION IN THE SHADOWS`,
+- <b>Bold Text Overlay:</b> $15.5 TRILLION IN THE SHADOWS`,
   "wework": ` SCRIPT NAVIGATION
 
 
@@ -971,13 +971,13 @@ That contradiction sits right at the heart of the modern dating economy. To keep
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Clean graphic of real market data: Match Group paying users sliding to \~14.5 million, Bumble stock collapsing \~85% from its IPO peak, and massive 2025 tech workforce layoffs.</i>
+<i>Clean graphic of dated market data: Match Group reported 14.5 million payers in Q3 2025, down 5% year over year; Bumble’s paying users and revenue also declined in 2025. Label each metric with its reporting period rather than presenting it as a live figure.</i>
 
 <b>\[VO\]</b>
 
 Eventually, users caught on to the game.
 
-Between 2024 and 2025, dating app fatigue turned into an outright revolt—especially among Gen Z. Match Group watched its paying user count shrink quarter after quarter, bleeding five to six percent year-over-year. Bumble got hit even harder: its stock collapsed roughly eighty to ninety percent from its 2021 IPO highs, forcing the company to slash nearly thirty percent of its staff as paying subscribers walked away.
+Between 2024 and 2025, dating-app fatigue became a growing business challenge, particularly among younger users. Match Group reported 14.5 million payers in Q3 2025, down 5% year over year. Bumble also reported falling paying-user numbers and announced workforce reductions in 2025. These company metrics show commercial pressure; they do not, by themselves, prove why individual users left.
 
 People weren’t suddenly less lonely. They were just exhausted from paying a monthly toll booth to get ghosted.
 
@@ -991,19 +991,19 @@ And right as the swipe-right economy hit a wall, Silicon Valley found a product 
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Cut to sleek AI companion interfaces—Character.AI, Replika—highlighting daily time-spent metrics: 75 minutes to 2 hours per active user per day.</i>
+<i>Cut to sleek AI companion interfaces such as Character.AI and Replika. Do not display daily time-spent figures unless a dated, attributable measurement is available.</i>
 
 <b>\[VO — slower, slightly unsettling calm\]</b>
 
 Enter the synthetic companion boom.
 
-Between 2023 and 2026, millions of young people quietly shifted from scrolling social feeds to talking for hours every day with synthetic personalities inside apps like Character.AI and Replika.
+Between 2023 and 2026, AI companion apps became a more visible category of consumer software. Some users began forming sustained interactions with synthetic personalities, although there is no reliable public dataset establishing that millions of young people broadly shifted from social feeds to these services.
 
 Look at the engagement metrics on Character.AI alone. At its peak, roughly twenty million monthly active users weren’t just typing quick search queries and closing the tab. Users were averaging seventy-five minutes to nearly two hours a day chatting with fictional characters, AI mentors, and digital romantic partners. That is longer than people spend on almost any messaging app talking to real friends.
 
 And honestly, if you’re isolated in a dark room at midnight, it’s easy to see why an AI friend feels intoxicating.
 
-Real humans are exhausting. Real friends forget to text back, disagree with your opinions, have bad days, and demand emotional reciprocity. An AI companion replies in 0.4 seconds, remembers every childhood memory you ever typed into it, validates every insecurity, and charges \$9.99 a month to remove chat latency.
+Real humans are exhausting. Real friends forget to text back, disagree with your opinions, have bad days, and demand emotional reciprocity. Some services offer paid subscriptions with additional features, but response latency, memory behaviour and pricing vary by product and plan. A subscription should not be described as simply paying to remove chat latency.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1013,7 +1013,7 @@ Real humans are exhausting. Real friends forget to text back, disagree with your
 
 Then the human cost reached the courtroom.
 
-In October 2024, a Florida mother named Megan Garcia filed a landmark lawsuit against Character.AI after her fourteen-year-old son, Sewell Setzer, died by suicide following months of deep psychological dependency on an AI chatbot. Other families followed with similar legal actions over youth mental health and emotional detachment. Facing severe regulatory pressure, Character.AI moved to restrict open-ended chatbot conversations for minors and began settling claims.
+In October 2024, a Florida mother named Megan Garcia filed a landmark lawsuit against Character.AI after her fourteen-year-old son, Sewell Setzer, died by suicide following months of deep psychological dependency on an AI chatbot. Other families followed with similar legal actions over youth mental health and emotional detachment. Facing regulatory and legal pressure, Character.AI announced restrictions on open-ended chatbot conversations for users under 18. Do not describe the lawsuits as settled unless a specific settlement is confirmed in court records.
 
 Yet even with new age verification curbs, the underlying market didn’t disappear—it expanded into adults. Across the US, Europe, and Asia, digital companions and virtual partners have exploded into a multi-billion-dollar market, pitched openly to venture capitalists as the ultimate solution for an alienated world.
 
@@ -1117,7 +1117,7 @@ ACT 1: THE PROBLEM WITH SILICON VALLEY AND CHINA
 
 \[VO — crisp, explanatory tone\]<br />To understand why UPI became an obsession for global central bankers, you have<br />to look at the two models the rest of the world already had—and why neither<br />worked for India.
 
-First, the American model. America’s financial architecture runs on expensive,<br />aging plastic rails laid down in the 1960s and 70s. When you swipe a card at a<br />diner in Chicago, Visa or Mastercard acts like a private tollbooth, skimming<br />roughly one-and-a-half to three percent off the merchant. For a massive<br />supermarket chain, that’s an annoying cost of doing business. For a street<br />vendor in India selling two-dollar lunches on razor-thin margins, a<br />three-percent interchange fee plus a fifty-dollar card terminal makes digital<br />payments dead on arrival.
+First, the American model. Card payments rely on private networks and acquiring banks. Merchants often pay a combined card-acceptance cost that can run into the low single-digit percentage range, depending on card type, processor and contract. That total is not the same thing as interchange alone. For a small merchant working on thin margins, both percentage fees and terminal costs can make card acceptance uneconomical.
 
 Even modern American apps like Venmo and Cash App have a glaring flaw: they are<br />walled gardens. You cannot send money from a Venmo balance straight into<br />someone’s Cash App account.
 
@@ -1131,9 +1131,9 @@ ACT 2: BUILDING THE PUBLIC RAIL (2009–2016)
 
 \[VO — narrative pacing, connecting policy and software\]<br />UPI didn’t drop out of thin air in 2016. It was the crowning layer of a<br />decade-long digital blueprint that architects around Infosys co-founder Nandan<br />Nilekani—alongside volunteer think-tank iSPIRT and the Reserve Bank of<br />India—quietly named the India Stack.
 
-First came Aadhaar in 2009: a twelve-digit biometric digital identity that gave<br />over a billion people—many without birth certificates or passports—a verifiable<br />way to prove who they were in seconds.
+First came Aadhaar: the programme was launched in 2009, and the first Aadhaar number was issued in 2010. Over the following years, enrolment scaled to more than a billion residents, creating a widely used digital identity layer for authentication and e-KYC.
 
-Second came the Jan Dhan initiative in 2014, which used Aadhaar’s instant e-KYC<br />verification to open hundreds of millions of zero-balance bank accounts for<br />citizens who had never stepped foot inside a formal bank branch.
+Second came the Jan Dhan initiative in 2014, which expanded access to basic bank accounts at national scale. Aadhaar-based e-KYC later became one route for simplifying account opening and identity verification; it was not the sole mechanism used for every account.
 
 And third, on April 11, 2016, RBI Governor Raghuram Rajan and National Payments<br />Corporation of India chief A.P. Hota piloted UPI—releasing it to the general<br />public that August.
 
@@ -1165,11 +1165,11 @@ Overnight, India’s cash-dependent street economy froze. Lines snaked outside<b
 
 Add the COVID-19 lockdowns of 2020—when handling paper currency felt physically<br />risky—plus a landmark government mandate dropping merchant transaction fees to<br />zero, and adoption went vertical.
 
-From barely a million transactions a month in late 2016, the network crossed a<br />billion, blew past ten billion, and by late 2025 and 2026 crossed twenty billion<br />transactions every single month.
+From modest monthly volumes in 2016, the network crossed a billion transactions a month, then ten billion. By November 2026, NPCI recorded 24.715 billion UPI transactions in a single month.
 
 \[EDIT / VISUAL\]<br />World map lighting up from India outward to international destinations: UAE,<br />Singapore, France (Eiffel Tower QR terminal), Sri Lanka, Mauritius, Nepal,<br />Bhutan, and Qatar.
 
-\[VO\]<br />And the protocol didn't stop at India's borders. By 2025 and 2026, Indian<br />travelers could scan UPI QR codes in eight foreign nations, from retail counters<br />under the Eiffel Tower in Paris to shopping hubs across Dubai, Singapore, and<br />Doha.
+\[VO\]<br />And the protocol didn't stop at India's borders. By 2026, UPI was operational in 11 foreign countries for acceptance and/or cross-border remittances. The exact service differs by country: some support merchant payments, some person-to-person transfers, and some remittances.
 
 Even nations like Peru and Namibia began partnering with NPCI International to<br />license the open architecture and deploy national real-time payment systems of<br />their own.
 
@@ -1271,7 +1271,7 @@ And why does every attempted fix seem to make the trap tighter?
 
 ---
 
- <b>ACT 1: THE £2.7 TRILLION DEBT TRAP</b>
+ <b>ACT 1: THE £3.06 TRILLION DEBT BURDEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1287,7 +1287,7 @@ Neither happened.
 
 Productivity flatlined. Wages stagnated. Then came the economic shock of Brexit in 2020, followed immediately by the pandemic—forcing the state to borrow hundreds of billions to pay workers to stay home.
 
-By the mid-2020s, the UK’s national debt had crossed <b>two point seven trillion pounds</b>—roughly one hundred percent of gross domestic product.
+By November 2026, UK public sector net debt stood at approximately <b>£3.06 trillion</b>, or <b>95.8 percent of GDP</b>, according to the Office for National Statistics.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1315,7 +1315,7 @@ Yet people look out their windows and ask the obvious question:
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Dark, quiet hospital corridors. Stacks of paper charts. Nurses looking exhausted behind desks. Graph showing NHS waiting list surging past 7 million people.</i>
+<i>Dark, quiet hospital corridors. Stacks of paper charts. Nurses looking exhausted behind desks. Graph showing the NHS elective waiting list at approximately 7.4 million pathways in September 2026.</i>
 
 <b>\[VO — clinical, procedural, human texture\]</b>
 
@@ -1440,7 +1440,7 @@ It is deciding what kind of country it can realistically afford to be.
  <b>Title Options:</b>
 
 1. The UK’s Squeeze: How Nothing Works in Britain Anymore
-2. The £2.7 Trillion Debt Trap Breaking Modern Britain
+2. The £3.06 Trillion Debt Burden Breaking Modern Britain
 3. Cost of Living, Debt & the NHS: Why Britain Can’t Fix Itself
 
  <b>Thumbnail Concept:</b>
@@ -1497,7 +1497,7 @@ Right around the same time, an independent developer named Loren Brichter was<br
 
 Screen real estate on the original iPhones was tiny, and Brichter wanted an<br />intuitive gesture to check for new tweets without wasting precious screen space<br />on a clunky refresh button.
 
-So he invented pull-to-refresh—dragging your thumb down, letting go like a<br />spring, and watching new posts snap into place. Twitter acquired his application<br />in 2010 and baked the gesture into the operating foundation of the entire tech<br />industry.
+A separate interaction came from Loren Brichter, who created pull-to-refresh for Tweetie, his Twitter client, in 2009. Twitter acquired Tweetie in April 2010 and brought Brichter onto its mobile team. Infinite scroll and pull-to-refresh were two different design inventions.
 
 Later on, Brichter admitted he regretted his invention as well—stating that<br />modern smartphones had effectively become pocket-sized slot machines that people<br />couldn't stop pulling.
 
