@@ -6,7 +6,7 @@ Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
 Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
 </callout>
 
-## CAMPAIGN CONTROL
+ CAMPAIGN CONTROL
 
 - <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
 - <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
@@ -33,70 +33,10 @@ Speculative portfolio concept unless the project page explicitly identifies comm
 
 ---
 
-### <b>PORTFOLIO CLASSIFICATION</b>
-
-<table>
-<tr>
-<td>
-<b>Attribute</b>
-</td>
-<td>
-<b>Details</b>
-</td>
-</tr>
-<tr>
-<td>
-<b>Brand</b>
-</td>
-<td>
-Zomato
-</td>
-</tr>
-<tr>
-<td>
-<b>Campaign Title</b>
-</td>
-<td>
-Apno Ka Saath
-</td>
-</tr>
-<tr>
-<td>
-<b>Format</b>
-</td>
-<td>
-60-Second Cinematic Brand Film <i>(9-Shot Storyboard)</i>
-</td>
-</tr>
-<tr>
-<td>
-<b>Core Theme</b>
-</td>
-<td>
-Love, loss, memory, and generational continuity
-</td>
-</tr>
-<tr>
-<td>
-<b>Brand Objective</b>
-</td>
-<td>
-Position food delivery as a quiet enabler of meaningful family rituals
-</td>
-</tr>
-<tr>
-<td>
-<b>Creative Approach</b>
-</td>
-<td>
-Chronological time-jumps, restrained dialogue, contextual app integration
-</td>
-</tr>
-</table>
 
 ---
 
-### <b>SHOT 1 </b><i><b>(0:00–0:08)</b></i><b> — 2011 \| AGE 8</b>
+ <b>SHOT 1 </b><i><b>(0:00–0:08)</b></i><b> — 2011 \| AGE 8</b>
 
 <b>Camera & Lighting:</b> Warm, natural afternoon light. Late-afternoon sunbeams cut across a lived-in Indian apartment living room.
 
@@ -112,7 +52,7 @@ Chronological time-jumps, restrained dialogue, contextual app integration
 
 ---
 
-### <b>SHOT 2 </b><i><b>(0:08–0:15)</b></i><b> — 2016 \| AGE 13</b>
+ <b>SHOT 2 </b><i><b>(0:08–0:15)</b></i><b> — 2016 \| AGE 13</b>
 
 <b>Camera & Lighting:</b> Match cut to 2016. Warm dining-table glow; thirteen candles flickering on a birthday cake.
 
@@ -128,7 +68,7 @@ Chronological time-jumps, restrained dialogue, contextual app integration
 
 ---
 
-### <b>SHOT 3 </b><i><b>(0:15–0:22)</b></i><b> — 2021 \| AGE 18</b>
+ <b>SHOT 3 </b><i><b>(0:15–0:22)</b></i><b> — 2021 \| AGE 18</b>
 
 <b>Camera & Lighting:</b> Sudden tonal shift. Cool, desaturated evening light inside a quiet, shadowed living room.
 
@@ -142,7 +82,7 @@ On the wall hangs a framed portrait of his father, garlanded with fresh marigold
 
 ---
 
-### <b>SHOT 4 </b><i><b>(0:22–0:28)</b></i>
+ <b>SHOT 4 </b><i><b>(0:22–0:28)</b></i>
 
 <b>Camera & Lighting:</b> Medium shot. Mother enters quietly; soft dusk light catches her tired, gentle eyes.
 
@@ -158,7 +98,7 @@ On the wall hangs a framed portrait of his father, garlanded with fresh marigold
 
 ---
 
-### <b>SHOT 5 </b><i><b>(0:28–0:35)</b></i>
+ <b>SHOT 5 </b><i><b>(0:28–0:35)</b></i>
 
 <b>Camera & Lighting:</b> Medium close-up in the kitchen doorway. A phone screen softly illuminates the mother’s face.
 
@@ -174,7 +114,7 @@ She taps <b>Place Order</b>.
 
 ---
 
-### <b>SHOT 6 </b><i><b>(0:35–0:41)</b></i>
+ <b>SHOT 6 </b><i><b>(0:35–0:41)</b></i>
 
 <b>Camera & Lighting:</b> Medium shot at the apartment entrance. Warm amber hallway light contrasts against the dim living room behind him.
 
@@ -190,7 +130,7 @@ A <b>Zomato</b> delivery partner in a red T-shirt stands outside holding a white
 
 ---
 
-### <b>SHOT 7 </b><i><b>(0:41–0:49)</b></i>
+ <b>SHOT 7 </b><i><b>(0:41–0:49)</b></i>
 
 <b>Camera & Lighting:</b> Medium two-shot inside the doorway. Warm tungsten light wraps softly around mother and son.
 
@@ -208,7 +148,7 @@ The son breaks down and buries his face in her shoulder. She pulls him tight, re
 
 ---
 
-### <b>SHOT 8 </b><i><b>(0:49–0:54)</b></i>
+ <b>SHOT 8 </b><i><b>(0:49–0:54)</b></i>
 
 <b>Camera & Lighting:</b> Medium close-up of the delivery partner in the corridor. Soft hallway light frames his profile.
 
@@ -220,7 +160,7 @@ The son breaks down and buries his face in her shoulder. She pulls him tight, re
 
 ---
 
-### <b>SHOT 9 </b><i><b>(0:54–1:00)</b></i>
+ <b>SHOT 9 </b><i><b>(0:54–1:00)</b></i>
 
 <b>Camera & Lighting:</b> Wide tracking shot from behind the delivery partner walking down the quiet corridor.
 
@@ -234,7 +174,7 @@ The son breaks down and buries his face in her shoulder. She pulls him tight, re
 
 ---
 
-### <b>CREATIVE SYNOPSIS & TAGLINE OPTIONS</b>
+ <b>CREATIVE SYNOPSIS & TAGLINE OPTIONS</b>
 
 Built around a father-and-son birthday ritual, <i>“Apno Ka Saath”</i> explores the quiet void left after a father’s passing—and a mother’s determination to keep his promise alive. Moving beyond transactional food-delivery tropes, the campaign shows how a familiar everyday service can step gently into deeply personal human moments without ever forcing itself into the spotlight.
 
@@ -352,58 +292,29 @@ Put Scytale next to James Bond and the Amazon MGM gamble starts making a sharper
 Pattinson is forty now, though he still moves on screen like someone ready to bolt through a side exit. He wears confidence like a borrowed jacket that pinches under the arms, letting you catch the vanity or the panic underneath the posture. Pairing him with Villeneuve—a director drawn to cold architecture and quiet dread—suggests nobody at the studio wants a cosy nostalgia tour.
 
 Still, Bond is the most relentlessly policed corporate property in British cinema. Five years of boardroom caution went into choosing him, and billion-dollar IP has a long history of sanding down the very oddness it hires for spice. Pattinson has spent twenty years pulling tidy leading men apart to see which screws come loose first. Now he has to walk onto a Pinewood soundstage carrying sixty years of corporate furniture on his shoulders, and nobody—least of all the people signing the cheques—knows which one gives out first.`,
-  "windowless-hallway": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
+  "windowless-hallway": ` EDITORIAL CONTROL
 
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
-
-## EDITORIAL CONTROL
-
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
-
----
-
-<b>Before the sirens started, my biggest fight with my wife was over thirty dollars for a leaking sink pipe. Three months into the shelling, I am mostly trying to stop my thumb from shaking when the lights go out.</b>
-
----
-
-Until the Tuesday sirens began, my worst argument with my wife was about thirty dollars for a plumber to fix the elbow joint under our kitchen sink. Water had been dripping into a plastic ice-cream tub since August. I kept swearing I would tighten the washer myself on Sunday, and every Sunday I stayed late at the garage instead.
+DOCUMENTARY SCRIPT · PRODUCTION HANDOFF
 
 I bring up the sink because television anchors only ever show my city as grey dust and red arrows on an interactive map. Three months ago I was thirty-four years old, running a one-bay motorbike shop out of a rented lockup and buying my six-year-old boy cheap vinyl footballs that went soft by Wednesday. My fingernails stayed black with axle grease.
 
 War hits differently depending on what sits in your checking account. Families with foreign relatives and savings packed their suitcases in the first forty-eight hours-the line of sedans toward the border stretched past the cement factory before dark. People like me stayed put. Moving costs money we don't have, and if I padlock my shutter and walk away from two hydraulic jacks and a box of spark plugs, nobody feeds the three of us next month.
 
----
-
 Within two weeks, you learn the architecture of a cheap flat by touch. In our two-room place, the only spot with no exterior glass sits between the bathroom doorframe and the gas stove-barely wide enough for three knees-up bodies on cold tile. A sharp crack nearby means the glass is already coming in; you don't bother ducking for those. What sends us scrambling is the heavy, low boom from two districts over, the kind that makes the mismatched teacups chatter against the metal rack. My wife grabs the torn supermarket bag holding our birth certificates and our son's blue asthma inhaler. I scoop the boy up under one arm.
 
 He feels lighter every Tuesday. Nothing clinical-just a six-year-old shooting up half an inch while dinner shrinks by two spoonfuls. Cooking oil moved onto the top cupboard beside the cough syrup last month, measured out with a teaspoon instead of poured from the bottle. Yesterday my wife boiled plain rice with salt and a small fistful of red lentils, dished out two bowls, and told our son she wasn't hungry because she had been tasting the pot as she cooked. Watching her throat work when she drank warm tap water over the sink, I kept my eyes glued to my plate. If you call out a lie like that at the table, you take away the only dignity left in the room.
 
-<p>
 Television makes people under siege look saintly, always whispering brave encouragements in basements. Mostly we are exhausted and mean to each other over nothing. On Thursday, when my wife accidentally kicked over the water bucket in the dark, I shouted at her so harshly our son froze against the wall. Five minutes later I sat next to her scrubbing dirty grout with an old rag because neither of us knew how to apologize for being terrified. 
-</p>
-
----
 
 The hardest part of fatherhood here has nothing to do with shrapnel. At six years old, my boy still assumes I can stop anything bigger than a stray dog. When the grid cuts at eight every night and the stairwell goes pitch-black, he feels around in the dark until all five of his small fingers lock onto my thumb. If my pulse jumps through my skin, he goes dead quiet and stares at where my face ought to be.
 
 So I keep my voice flat and stupid. When plaster dust sifts onto our hair from a strike four streets south, I tell him the clouds have head colds and just sneezed, or that drunken giants upstairs dropped an old wardrobe. Once in a while he actually laughs-a thin, bright giggle bouncing off dark bathroom tiles while the living-room windowpane vibrates behind masking tape.That sound turns my stomach every time. I am lying to him with a straight face because I cannot keep a single piece of hot steel off this roof. Last week the rubber sole peeled clean off his left sneaker; I scraped the dirt out, smeared black workshop rubber cement along the seam, clamped it under a car battery overnight, and sold him on his brand-new “racing boots.”
 
----
-
 Outsiders watching from quiet kitchens always seem puzzled why ordinary men here don't either pack a handcart and walk out or pick a loud political side. Sitting on hallway tiles at two in the morning while a child coughs up plaster grit, your brain stops holding big words like sovereignty or surrender. You count AA batteries. You calculate whether two kilos of flour will stretch past Monday, and wonder whether the cheap brown packing tape X-ed across the bedroom glass will hold if the next shockwave lands closer.
 
 Last Tuesday night around 9:14, the ceiling bulb blinked violently and stayed lit for twenty minutes. My boy cheered as if we had qualified for the World Cup, spinning around the narrow rug just because he could see both of us clearly without a flashlight. By ten to ten the street went black again, and nobody in any history department will ever write a footnote about those twenty minutes of yellow electricity.
 
-The sirens went quiet an hour before dawn, though none of us bothered taking off our coats before lying down. My wife pulled two damp wool blankets over the tiles. Our son fell asleep with his cheek jammed against my greasy work sleeve, still wearing his glued-up sneakers in case a whistle blows before sunrise. In an hour I will walk four blocks and lift my garage shutter just high enough to duck underneath, hoping somebody on this street still needs a punctured inner tube patched before noon.
-
----`,
+The sirens went quiet an hour before dawn, though none of us bothered taking off our coats before lying down. My wife pulled two damp wool blankets over the tiles. Our son fell asleep with his cheek jammed against my greasy work sleeve, still wearing his glued-up sneakers in case a whistle blows before sunrise. In an hour I will walk four blocks and lift my garage shutter just high enough to duck underneath, hoping somebody on this street still needs a punctured inner tube patched before noon.`,
   "washington-gravity-well": `<callout icon="📝" color="gray_bg">
 <b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
 

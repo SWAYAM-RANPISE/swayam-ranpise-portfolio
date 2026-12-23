@@ -1,57 +1,21 @@
 /* Notion manuscript batch 1; project keys match index.html. */
 Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
-  "nvidia-the-gambling-chip-maker": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led business and technology documentary tracing how Nvidia's early hardware gamble and long-term software strategy positioned it at the centre of the AI computing boom.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | Nvidia · GPU Computing · AI Infrastructure |
-| Structure | Cold Open · 3 Acts · Conclusion |
-| Production material | Visual directions · Voice-over · Packaging assets |
-
----
-
-## SCRIPT NAVIGATION
-
+  "nvidia-the-gambling-chip-maker": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Pitch-black screen. Just the faint, rhythmic whine of desktop fans spinning up. Slowly fade up on a dimly lit Toronto bedroom in late 2012. An open computer case sits on the floor with desk fans pointed directly at two exposed, chunky graphics cards: Nvidia GTX 580s.</i>
+<i>Pitch-black screen. Just the faint, rhythmic whine of desktop fans spinning up. Slowly fade up on a University of Toronto research lab in late 2012. An open computer case sits on the floor with desk fans pointed directly at two exposed, chunky graphics cards: Nvidia GTX 580s.</i>
 
 <b>\[VO — quiet, conversational, letting the contrast land\]</b>
 
 Think about how strange this is.
 
-In late 2012, inside a cramped bedroom in Toronto, a PhD student named Alex Krizhevsky was using two off-the-shelf gaming cards to solve a computer science puzzle that had stumped researchers for thirty years.
+In late 2012, inside a University of Toronto research lab, PhD student Alex Krizhevsky was using two off-the-shelf gaming cards to solve a computer science puzzle that had stumped researchers for decades.
 
 These weren't military processors. They weren't classified government silicon. They were GTX 580s—the exact cards teenagers were slotting into desktops to run <i>Crysis</i> and <i>Call of Duty</i>.
 
@@ -85,7 +49,7 @@ They ended up here because a former Denny’s dishwasher made an almost fatal te
 
 ---
 
-### <b>ACT 1: PANCAKES, CURVES, AND THIRTY DAYS TO LIVE</b>
+ <b>ACT 1: PANCAKES, CURVES, AND THIRTY DAYS TO LIVE</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -153,7 +117,7 @@ They junked the curved geometry, rebuilt their entire pipeline around Microsoft�
 
 ---
 
-### <b>ACT 2: WALL STREET’S FAVORITE MISTAKE</b>
+ <b>ACT 2: WALL STREET’S FAVORITE MISTAKE</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -203,11 +167,11 @@ He spent six years and hundreds of millions of dollars paving a six-lane highway
 
 ---
 
-### <b>ACT 3: THE CHOKEPOINT OF THE AI ERA</b>
+ <b>ACT 3: THE CHOKEPOINT OF THE AI ERA</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Return to the 2012 Toronto bedroom. Push in on Ilya Sutskever at the keyboard. Line connects from Sutskever -> OpenAI co-founding (2015) -> Jensen handing over the first DGX-1 supercomputer in 2016.</i>
+<i>Return to the University of Toronto research lab in 2012. Push in on Ilya Sutskever at the keyboard. Line connects from Sutskever -> OpenAI co-founding (2015) -> Jensen handing over the first DGX-1 supercomputer in 2016.</i>
 
 <b>\[VO\]</b>
 
@@ -239,7 +203,7 @@ Nvidia stopped being a component vendor. They became the electrical grid of the 
 
 ---
 
-### <b>CONCLUSION: THIRTY DAYS FROM EXTINCTION</b>
+ <b>CONCLUSION: THIRTY DAYS FROM EXTINCTION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -271,7 +235,7 @@ It was built by three engineers who ate pancakes in a roadside diner, stared dow
 
 <br />
 
-## VIDEO PACKAGING & ASSETS
+ VIDEO PACKAGING & ASSETS
 
 <callout icon="🎯" color="gray_bg">
 <b>CREATIVE TEAM HANDOFF</b>
@@ -279,61 +243,25 @@ It was built by three engineers who ate pancakes in a roadside diner, stared dow
 The following title and thumbnail concepts are packaging options for the video. Select the final combination during editorial and thumbnail testing.
 </callout>
 
-#### Title Options:
+ Title Options:
 
 1. How a Failing Gaming Company Quietly Cornered AI
 2. The \$5 Trillion Gamble Wall Street Laughed At
 3. How Nvidia Built The Chokepoint of Modern AI
 
-#### Thumbnail Concept:
+ Thumbnail Concept:
 
 - <b>Visual:</b> Split screen. On the left: Grungy 1993 Denny’s booth with a stack of unsold chips. On the right: Massive glowing black-and-green AI server room.
 - <b>Center Focus:</b> Jensen Huang in his leather jacket looking back at the diner.
 - <b>Bold Text Overlay:</b> 30 DAYS FROM ZERO
 
 <p />`,
-  "five-trillion-ceo": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | HOW A \$5 TRILLION CEO TRIGGERED A NATIONAL SECURITY CRISIS OVER AN AFFAIR |
-| Target length | \~11 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "five-trillion-ceo": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -341,15 +269,15 @@ A research-led documentary script developed for a global English-speaking audien
 
 <b>\[VO — dry, measured, letting the absurdity land\]</b>
 
-On November 23, 2026, Republican Senator John Kennedy went on national television and called an extramarital affair "the most expensive sex since Helen of Troy."
+On November 22, 2026, Republican Senator John Kennedy said on NBC’s Meet the Press that the affair was "the most expensive sex since Helen of Troy."
 
 He wasn’t talking about a Hollywood actor or a disgraced politician. He was talking about Jensen Huang—the sixty-three-year-old billionaire behind Nvidia, the most valuable company on the face of the earth.
 
 In the span of just three wild weeks, the tech world watched something almost unimaginable unfold. Jensen Huang admitted to cheating on his wife of forty years. Reporting linked him not only to direct subordinates inside Nvidia, but to a Chinese executive whom US intelligence suspected of acting as an asset for Beijing.
 
-On November 12, after thirty-three uninterrupted years running the empire he founded, Huang resigned.
+On November 11, 2026, NVIDIA’s board accepted Huang’s resignation after citing his lack of candor about relationships. The company publicly disclosed the resignation the following day.
 
-Eleven days later, Nvidia’s board put him right back in the CEO chair—after President Donald Trump personally intervened to bring him back.
+Eleven days later, on November 22, the board reinstated Huang, effective immediately; NVIDIA announced the decision publicly on November 23. President Trump publicly claimed that his intervention helped secure the reversal, while NVIDIA’s filing says the board received input from senior U.S. government officials.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -357,19 +285,19 @@ Eleven days later, Nvidia’s board put him right back in the CEO chair—after 
 
 <b>\[VO\]</b>
 
-And this week, Huang was hauled onto Capitol Hill—enduring an eleven-hour closed-door interrogation by House committees, followed by a blistering public grilling by the Senate Banking Committee over possible semiconductor smuggling to China.
+In early December, Huang faced a marathon closed-door interview with the House Foreign Affairs Committee and the House Select Committee on China on December 1, followed by a public hearing before the Senate Banking Committee on December 3. He also submitted a statement for a separate classified House Intelligence Committee briefing on December 10. Avoid calling the first session an eleven-hour interrogation unless a reliable source confirms the duration.
 
 To outsiders, this looked like Silicon Valley’s messiest billionaire gossip scandal.
 
-It isn't. It’s a story about what happens when one man’s private secrets collide with twelve billion dollars in restricted AI hardware, a desperate White House, and a company that has simply grown too powerful to fire.
+It isn't. It’s a story about what happens when one man’s private secrets collide with an alleged $2.5 billion Nvidia-server diversion scheme, a desperate White House, and a company that has become too strategically important to lose.
 
 ---
 
-### <b>ACT 1: THE SINGAPORE CONNECTION AND THE OCTOBER BOMBSHELL</b>
+ <b>ACT 1: THE SINGAPORE CONNECTION AND THE OCTOBER BOMBSHELL</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Minimalist motion graphic map: Santa Clara -> Singapore -> Taipei. Subtle digital calendar ticking down to October 29, 2026.</i>
+<i>Minimalist motion graphic map: Santa Clara -> Singapore -> Taipei. Subtle digital calendar ticking down to October 29, 2025—the date Nvidia became the first company to reach a $5 trillion market valuation.</i>
 
 <b>\[VO — steady investigative pace\]</b>
 
@@ -391,7 +319,7 @@ On the surface, Alice Huang looked like an ambitious tech broker. She had toured
 
 Behind the scenes, US counterintelligence was sounding alarms.
 
-Federal investigators had quietly targeted Megaspeed in late 2024, escalating the case from the Commerce Department to a criminal probe at the Department of Justice. The reason? Megaspeed had facilitated roughly twelve billion dollars in Nvidia hardware deals—and Washington suspected the firm was operating as an illicit pipeline funneling restricted high-end AI chips straight into China.
+U.S. prosecutors charged Shuwei Shao and two former Super Micro executives in an alleged $2.5 billion scheme to divert Nvidia-powered servers to China. Megaspeed, where Alice Huang had worked, was not charged and said it had never authorised Shao to act on its behalf. Reuters reported records showing business dealings between a Megaspeed affiliate and Shao’s company, but said the records did not establish that the transactions involved export-controlled Nvidia chips. Alice Huang has not been charged, and the Justice Department had not concluded she was a Chinese intelligence asset.
 
 Worse still, intelligence reports alleged Alice Huang had been recruited by China’s Ministry of State Security. Beijing denied the claims.
 
@@ -399,7 +327,7 @@ For ten days, Jensen tried to survive in place. On Sunday, November 8, he sent a
 
 ---
 
-### <b>ACT 2: THE DOMINOES INSIDE SANTA CLARA</b>
+ <b>ACT 2: THE DOMINOES INSIDE SANTA CLARA</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -433,7 +361,7 @@ To the entire financial world, an empire had fallen.
 
 ---
 
-### <b>ACT 3: THE ELEVEN-DAY REVERSAL</b>
+ <b>ACT 3: THE ELEVEN-DAY REVERSAL</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -443,7 +371,7 @@ To the entire financial world, an empire had fallen.
 
 That exile lasted exactly eleven days.
 
-To understand how Jensen Huang was fired and re-hired in under two weeks, you have to look beyond corporate bylaws and look directly at the Oval Office.
+To understand how Jensen Huang resigned and returned eleven days later, you have to look beyond corporate bylaws and examine the board’s governance process and the White House’s public involvement.
 
 Almost immediately after Huang resigned, the government’s counterintelligence case began looking murky in public. On November 12, Attorney General Todd Blanche stated that the DOJ had reached no formal conclusion that Alice Huang was an active foreign operative. CNN reported that intelligence agencies had not definitively proven espionage—even as officials maintained she was flagged as an intelligence contact.
 
@@ -457,7 +385,7 @@ Meanwhile, Wall Street was panicking. Nvidia’s stock was tumbling toward \$3.5
 
 <b>\[VO\]</b>
 
-On Monday, November 23, Nvidia’s board executed one of the most astonishing reversals in American corporate history: they voted unanimously to reinstate Jensen Huang as CEO and director.
+On November 23, NVIDIA publicly announced that its board had voted unanimously to reinstate Jensen Huang as CEO and director, effective immediately on November 22.
 
 The stock spiked over thirty-one percent in one trading day. President Trump immediately called into CNBC to claim credit, stating he had personally convinced the board to reverse course, calling Huang "exonerated" and an "American national treasure."
 
@@ -469,7 +397,7 @@ That very same afternoon, the US Commerce Department quietly placed Megaspeed an
 
 ---
 
-### <b>CONCLUSION: TOO INDISPENSABLE TO PUNISH?</b>
+ <b>CONCLUSION: TOO INDISPENSABLE TO PUNISH?</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -495,63 +423,27 @@ Thirty years ago, Jensen Huang couldn't afford to pay his payroll after a failed
 
 ---
 
-### <b>VIDEO PACKAGING (For YouTube Editors)</b>
+ <b>VIDEO PACKAGING (For YouTube Editors)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. How Nvidia’s CEO Triggered a National Security Scandal
 2. The Extramarital Affair That Shook Modern AI
-3. Why Jensen Huang Was Fired… and Rehired in 11 Days
+3. Why Jensen Huang Resigned… and Returned in 11 Days
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> A high-contrast split: Jensen Huang in his black leather jacket looking down solemnly, overlaid against a faint red map connecting Washington, D.C. to Beijing with glowing chip circuits.
 - <b>Top Badge:</b> "TOP SECRET INTELLIGENCE"
 - <b>Bold Text Overlay:</b> TOO BIG TO FIRE?
 
-## SCRIPT & PRODUCTION STANDARD`,
-  "blackrock": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | BlackRock |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+ SCRIPT & PRODUCTION STANDARD`,
+  "blackrock": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -569,13 +461,13 @@ Yet in 2008, when the global banking system was hours from complete collapse, th
 
 In 2020, when COVID-19 froze corporate bond markets, the Federal Reserve called BlackRock again.
 
-And in early 2025, a consortium backed by BlackRock orchestrated a twenty-two-billion-dollar deal to take over forty-three shipping ports across twenty-three countries—including two critical deep-water terminals on either side of the Panama Canal.
+In March 2025, BlackRock, Global Infrastructure Partners and Terminal Investment Limited announced an in-principle agreement with CK Hutchison for a transaction valued at $22.8 billion, covering 43 ports in 23 countries, including Panama’s Balboa and Cristobal terminals. This was a proposed sale subject to definitive agreements and approvals—not a completed takeover. In January 2026, Panama’s Supreme Court annulled the concessions for the two Panama terminals, disrupting that part of the proposed transaction.
 
 So what is BlackRock, really? And how did a firm started by a bond trader who had just blown up a hundred million dollars at his old bank end up sitting at the exact center of global finance?
 
 ---
 
-### <b>ACT 1: THE \$100 MILLION HUMILIATION THAT BUILT ALADDIN</b>
+ <b>ACT 1: THE \$100 MILLION HUMILIATION THAT BUILT ALADDIN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -611,7 +503,7 @@ So BlackRock started licensing the software straight to its own competitors.
 
 ---
 
-### <b>ACT 2: THE 2008 CALL AND THE PASSIVE MONEY FLOOD</b>
+ <b>ACT 2: THE 2008 CALL AND THE PASSIVE MONEY FLOOD</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -631,7 +523,7 @@ And right in the middle of that 2008 wreckage, BlackRock pulled off the corporat
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Graphic: 2009 acquisition of Barclays Global Investors (BGI) + iShares logo, showing Assets Under Management climbing vertically toward \$14 trillion.</i>
+<i>Graphic: 2009 acquisition of Barclays Global Investors (BGI) + iShares logo, showing BlackRock’s assets under management reaching $15.5 trillion by September 30, 2026.</i>
 
 <b>\[VO\]</b>
 
@@ -647,7 +539,7 @@ That’s why BlackRock’s name sits near the top of Apple’s, Microsoft’s, E
 
 ---
 
-### <b>ACT 3: WHERE THE REAL POWER ACTUALLY SITS</b>
+ <b>ACT 3: WHERE THE REAL POWER ACTUALLY SITS</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -683,7 +575,7 @@ If political friction threatened the fee engine, BlackRock simply stepped out of
 
 ---
 
-### <b>ACT 4: FROM PAPER STOCKS TO PORTS AND POWER GRIDS</b>
+ <b>ACT 4: FROM PAPER STOCKS TO PORTS AND POWER GRIDS</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -693,7 +585,7 @@ If political friction threatened the fee engine, BlackRock simply stepped out of
 
 And while social media was busy arguing over old corporate letters and imaginary real-estate rumors, BlackRock quietly began pivoting into something far more permanent: <b>physical infrastructure</b>.
 
-In late 2024, BlackRock spent over twelve billion dollars to acquire Global Infrastructure Partners, one of the planet's largest owners of physical airports, energy pipelines, and deep-water ports. The strategy was unmistakable: don’t just hold paper stocks and bonds on Wall Street—own the physical arteries that modern governments and AI data center grids cannot function without.
+BlackRock completed its $12.5 billion acquisition of Global Infrastructure Partners on October 1, 2024, adding one of the world’s largest private infrastructure investors, with interests in airports, energy pipelines and deep-water ports. The strategy was unmistakable: don’t just hold paper stocks and bonds on Wall Street—own the physical arteries that modern governments and AI data center grids cannot function without.
 
 Then came the move that sent shockwaves through geopolitical circles in early 2025.
 
@@ -705,7 +597,7 @@ When Washington needed to secure a critical trade chokepoint against geopolitica
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -729,61 +621,25 @@ It simply built the financial plumbing of modern capitalism—and almost all the
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
-1. BlackRock: The \$14 Trillion Giant Managing Global Markets
+1. BlackRock: The $15.5 Trillion Giant Managing Global Markets
 2. The Company That Secretly Built Modern Wall Street
 3. Why the Federal Reserve Calls One Firm During Every Crisis
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> Split composition. On the left: Larry Fink standing in a sleek Manhattan office. On the right: A digital grid showing the logos of Apple, Microsoft, Exxon, and the Panama Canal connected by glowing blue circuits.
 - <b>Top Badge:</b> "THE PLUMBING OF CAPITALISM"
-- <b>Bold Text Overlay:</b> \$14 TRILLION IN THE SHADOWS`,
-  "wework": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | WEWORK |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+- <b>Bold Text Overlay:</b> $15.5 TRILLION IN THE SHADOWS`,
+  "wework": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -819,7 +675,7 @@ The answer is a masterclass in modern financial delusion.
 
 ---
 
-### <b>ACT 1: THE TALL PROPHET IN BARE FEET</b>
+ <b>ACT 1: THE TALL PROPHET IN BARE FEET</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -863,7 +719,7 @@ And Silicon Valley swallowed it whole.
 
 ---
 
-### <b>ACT 2: THE 28-MINUTE KINGMAKER</b>
+ <b>ACT 2: THE 28-MINUTE KINGMAKER</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -909,7 +765,7 @@ It was like saying a restaurant is wildly profitable, as long as you ignore the 
 
 ---
 
-### <b>ACT 3: TEQUILA, WAVE POOLS, AND THE \$5.9 MILLION WORD</b>
+ <b>ACT 3: TEQUILA, WAVE POOLS, AND THE \$5.9 MILLION WORD</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -949,7 +805,7 @@ Until they asked the public to buy the stock.
 
 ---
 
-### <b>ACT 4: THE FORTY-DAY DEATH SPIRAL</b>
+ <b>ACT 4: THE FORTY-DAY DEATH SPIRAL</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -979,7 +835,7 @@ On September 24, the board voted to strip Neumann of his CEO title.
 
 ---
 
-### <b>CONCLUSION: WHO ACTUALLY PAID THE BILL?</b>
+ <b>CONCLUSION: WHO ACTUALLY PAID THE BILL?</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -997,7 +853,7 @@ Thousands of ordinary employees—who worked sixty-hour weeks, took below-market
 
 And Adam Neumann?
 
-To get him to quietly step down and surrender his super-voting stock in 2019, SoftBank handed him a golden parachute package valued at <b>nearly half a billion dollars</b> in cash, stock sales, and consulting fees.
+To get him to surrender control in 2019, SoftBank negotiated an extraordinary separation package. The original terms included a proposed $185 million consulting fee, an offer to buy up to $970 million of his shares, and up to $500 million in debt refinancing. These were separate components of an evolving deal; the stock-purchase offer and consulting arrangements were later changed, and not all original terms were completed.
 
 He didn't lose his fortune. In 2022, venture capital powerhouse Andreessen Horowitz wrote a three-hundred-and-fifty-million-dollar check to back his brand-new real estate startup, Flow.
 
@@ -1013,61 +869,25 @@ It is about an entire financial era that decided charisma was a substitute for m
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. WeWork: The \$47 Billion Illusion
 2. How Adam Neumann Sold Free Beer for \$47 Billion
 3. The Startup That Burned Billions and Elevated Nothing
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> Split screen. On the left: Adam Neumann walking barefoot with long hair holding a bottle of tequila. On the right: A towering line chart labeled "\$47,000,000,000" plunging off a steep cliff into a burning wastebasket.
 - <b>Top Badge:</b> "SILICON VALLEY BUBBLE"
 - <b>Bold Text Overlay:</b> ELEVATE NOTHING`,
-  "business-of-loneliness": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | BUSINESS OF LONELINESS |
-| Target length | \~11 Mins (\~1,550 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "business-of-loneliness": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1077,7 +897,7 @@ A research-led documentary script developed for a global English-speaking audien
 
 In June 2025, the World Health Organization released a report with a number that should have stopped every government on earth in its tracks.
 
-According to their data, chronic loneliness and social isolation are linked to roughly one hundred deaths every single hour—more than 870,000 deaths a year worldwide. One in six people on the planet reports feeling deeply lonely. And it isn’t mostly elderly retirees sitting in quiet nursing homes anymore. The highest rates on earth are among teenagers and young adults in their twenties.
+According to their data, chronic loneliness and social isolation are linked to roughly one hundred deaths every single hour—more than 870,000 deaths a year worldwide. One in six people on the planet reports feeling deeply lonely. And it isn’t mostly elderly retirees sitting in quiet nursing homes anymore. WHO’s 2025 estimates found the highest reported loneliness rate among adolescents: 21% said they were lonely.
 
 Two years earlier, US Surgeon General Vivek Murthy put it in blunt medical terms: chronic loneliness damages your health roughly as much as smoking fifteen cigarettes a day.
 
@@ -1097,7 +917,7 @@ This isn’t a video about why smartphones are evil. It’s about how modern cap
 
 ---
 
-### <b>ACT 1: THE DEATH OF INCONVENIENT FRIENDSHIP</b>
+ <b>ACT 1: THE DEATH OF INCONVENIENT FRIENDSHIP</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1131,7 +951,7 @@ We didn’t just optimize convenience. We optimized other people right out of ou
 
 ---
 
-### <b>ACT 2: THE DATING APP PARADOX</b>
+ <b>ACT 2: THE DATING APP PARADOX</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1147,17 +967,17 @@ Now pause and think like a Wall Street investor for ten seconds.
 
 If a publicly traded company actually succeeds in making you delete its app, it loses a paying customer forever.
 
-That contradiction sits right at the heart of the modern dating economy. To keep quarterly revenue climbing for institutional shareholders, apps like Tinder, Hinge, and Bumble couldn’t survive on people matching happily in two weeks and leaving. They needed users suspended in the middle—frustrated enough to purchase \$30 monthly subscriptions, profile "boosts," and algorithmic priority, yet hopeful enough not to delete their account.
+That contradiction sits right at the heart of the modern dating economy. Subscription-based platforms such as Tinder, Hinge and Bumble earn revenue from paid tiers, boosts and ongoing engagement. That creates a structural tension: when users find a partner and leave, the service may lose a paying customer. This incentive does not prove that apps deliberately sabotage matches or keep people single.
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Clean graphic of real market data: Match Group paying users sliding to \~14.5 million, Bumble stock collapsing \~85% from its IPO peak, and massive 2025 tech workforce layoffs.</i>
+<i>Clean graphic of dated market data: Match Group reported 14.5 million payers in Q3 2025, down 5% year over year; Bumble’s paying users and revenue also declined in 2025. Label each metric with its reporting period rather than presenting it as a live figure.</i>
 
 <b>\[VO\]</b>
 
 Eventually, users caught on to the game.
 
-Between 2024 and 2025, dating app fatigue turned into an outright revolt—especially among Gen Z. Match Group watched its paying user count shrink quarter after quarter, bleeding five to six percent year-over-year. Bumble got hit even harder: its stock collapsed roughly eighty to ninety percent from its 2021 IPO highs, forcing the company to slash nearly thirty percent of its staff as paying subscribers walked away.
+Between 2024 and 2025, dating-app fatigue became a growing business challenge, particularly among younger users. Match Group reported 14.5 million payers in Q3 2025, down 5% year over year. Bumble also reported falling paying-user numbers and announced workforce reductions in 2025. These company metrics show commercial pressure; they do not, by themselves, prove why individual users left.
 
 People weren’t suddenly less lonely. They were just exhausted from paying a monthly toll booth to get ghosted.
 
@@ -1167,23 +987,23 @@ And right as the swipe-right economy hit a wall, Silicon Valley found a product 
 
 ---
 
-### <b>ACT 3: THE PERFECT, FRICTIONLESS COMPANION</b>
+ <b>ACT 3: THE PERFECT, FRICTIONLESS COMPANION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Cut to sleek AI companion interfaces—Character.AI, Replika—highlighting daily time-spent metrics: 75 minutes to 2 hours per active user per day.</i>
+<i>Cut to sleek AI companion interfaces such as Character.AI and Replika. Do not display daily time-spent figures unless a dated, attributable measurement is available.</i>
 
 <b>\[VO — slower, slightly unsettling calm\]</b>
 
 Enter the synthetic companion boom.
 
-Between 2023 and 2026, millions of young people quietly shifted from scrolling social feeds to talking for hours every day with synthetic personalities inside apps like Character.AI and Replika.
+Between 2023 and 2026, AI companion apps became a more visible category of consumer software. Some users began forming sustained interactions with synthetic personalities, although there is no reliable public dataset establishing that millions of young people broadly shifted from social feeds to these services.
 
 Look at the engagement metrics on Character.AI alone. At its peak, roughly twenty million monthly active users weren’t just typing quick search queries and closing the tab. Users were averaging seventy-five minutes to nearly two hours a day chatting with fictional characters, AI mentors, and digital romantic partners. That is longer than people spend on almost any messaging app talking to real friends.
 
 And honestly, if you’re isolated in a dark room at midnight, it’s easy to see why an AI friend feels intoxicating.
 
-Real humans are exhausting. Real friends forget to text back, disagree with your opinions, have bad days, and demand emotional reciprocity. An AI companion replies in 0.4 seconds, remembers every childhood memory you ever typed into it, validates every insecurity, and charges \$9.99 a month to remove chat latency.
+Real humans are exhausting. Real friends forget to text back, disagree with your opinions, have bad days, and demand emotional reciprocity. Some services offer paid subscriptions with additional features, but response latency, memory behaviour and pricing vary by product and plan. A subscription should not be described as simply paying to remove chat latency.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1193,13 +1013,13 @@ Real humans are exhausting. Real friends forget to text back, disagree with your
 
 Then the human cost reached the courtroom.
 
-In October 2024, a Florida mother named Megan Garcia filed a landmark lawsuit against Character.AI after her fourteen-year-old son, Sewell Setzer, died by suicide following months of deep psychological dependency on an AI chatbot. Other families followed with similar legal actions over youth mental health and emotional detachment. Facing severe regulatory pressure, Character.AI moved to restrict open-ended chatbot conversations for minors and began settling claims.
+In October 2024, a Florida mother named Megan Garcia filed a landmark lawsuit against Character.AI after her fourteen-year-old son, Sewell Setzer, died by suicide following months of deep psychological dependency on an AI chatbot. Other families followed with similar legal actions over youth mental health and emotional detachment. Facing regulatory and legal pressure, Character.AI announced restrictions on open-ended chatbot conversations for users under 18. Do not describe the lawsuits as settled unless a specific settlement is confirmed in court records.
 
 Yet even with new age verification curbs, the underlying market didn’t disappear—it expanded into adults. Across the US, Europe, and Asia, digital companions and virtual partners have exploded into a multi-billion-dollar market, pitched openly to venture capitalists as the ultimate solution for an alienated world.
 
 ---
 
-### <b>ACT 4: WHY HAPPINESS IS TERRIBLE FOR ENGAGEMENT</b>
+ <b>ACT 4: WHY HAPPINESS IS TERRIBLE FOR ENGAGEMENT</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1223,7 +1043,7 @@ That’s why the isolation economy keeps widening. It appears in "rent-a-friend"
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1249,56 +1069,20 @@ You just have to be willing to be slightly uncomfortable—and open the front do
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. The Business of Loneliness: How Modern Tech Monetized Human Isolation
-2. The \$100 Billion Reason You’re Still Lonely
-3. Why Dating Apps & AI Friends Were Built to Keep You Single
+2. The Business of Loneliness: How Modern Tech Monetizes Isolation
+3. How Dating Apps and AI Companions Monetize Engagement
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> Split composition. On the left: A young person sitting in a dark blue room illuminated only by a phone screen displaying an AI chat saying <i>"I'll always be here for you."</i> On the right: A digital credit card receipt with recurring monthly fees popping out of the screen.
 - <b>Top Badge:</b> "THE ISOLATION ECONOMY"
-- <b>Bold Text Overlay:</b> DESIGNED TO KEEP YOU ALONE`,
-  "upi-payments-network": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | HOW A CASH ECONOMY BUILT THE WORLD’S FASTEST PAYMENTS NETWORK (UPI) |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+- <b>Bold Text Overlay:</b> THE ISOLATION ECONOMY`,
+  "upi-payments-network": ` SCRIPT NAVIGATION
 
 
 ---
@@ -1333,7 +1117,7 @@ ACT 1: THE PROBLEM WITH SILICON VALLEY AND CHINA
 
 \[VO — crisp, explanatory tone\]<br />To understand why UPI became an obsession for global central bankers, you have<br />to look at the two models the rest of the world already had—and why neither<br />worked for India.
 
-First, the American model. America’s financial architecture runs on expensive,<br />aging plastic rails laid down in the 1960s and 70s. When you swipe a card at a<br />diner in Chicago, Visa or Mastercard acts like a private tollbooth, skimming<br />roughly one-and-a-half to three percent off the merchant. For a massive<br />supermarket chain, that’s an annoying cost of doing business. For a street<br />vendor in India selling two-dollar lunches on razor-thin margins, a<br />three-percent interchange fee plus a fifty-dollar card terminal makes digital<br />payments dead on arrival.
+First, the American model. Card payments rely on private networks and acquiring banks. Merchants often pay a combined card-acceptance cost that can run into the low single-digit percentage range, depending on card type, processor and contract. That total is not the same thing as interchange alone. For a small merchant working on thin margins, both percentage fees and terminal costs can make card acceptance uneconomical.
 
 Even modern American apps like Venmo and Cash App have a glaring flaw: they are<br />walled gardens. You cannot send money from a Venmo balance straight into<br />someone’s Cash App account.
 
@@ -1347,9 +1131,9 @@ ACT 2: BUILDING THE PUBLIC RAIL (2009–2016)
 
 \[VO — narrative pacing, connecting policy and software\]<br />UPI didn’t drop out of thin air in 2016. It was the crowning layer of a<br />decade-long digital blueprint that architects around Infosys co-founder Nandan<br />Nilekani—alongside volunteer think-tank iSPIRT and the Reserve Bank of<br />India—quietly named the India Stack.
 
-First came Aadhaar in 2009: a twelve-digit biometric digital identity that gave<br />over a billion people—many without birth certificates or passports—a verifiable<br />way to prove who they were in seconds.
+First came Aadhaar: the programme was launched in 2009, and the first Aadhaar number was issued in 2010. Over the following years, enrolment scaled to more than a billion residents, creating a widely used digital identity layer for authentication and e-KYC.
 
-Second came the Jan Dhan initiative in 2014, which used Aadhaar’s instant e-KYC<br />verification to open hundreds of millions of zero-balance bank accounts for<br />citizens who had never stepped foot inside a formal bank branch.
+Second came the Jan Dhan initiative in 2014, which expanded access to basic bank accounts at national scale. Aadhaar-based e-KYC later became one route for simplifying account opening and identity verification; it was not the sole mechanism used for every account.
 
 And third, on April 11, 2016, RBI Governor Raghuram Rajan and National Payments<br />Corporation of India chief A.P. Hota piloted UPI—releasing it to the general<br />public that August.
 
@@ -1381,11 +1165,11 @@ Overnight, India’s cash-dependent street economy froze. Lines snaked outside<b
 
 Add the COVID-19 lockdowns of 2020—when handling paper currency felt physically<br />risky—plus a landmark government mandate dropping merchant transaction fees to<br />zero, and adoption went vertical.
 
-From barely a million transactions a month in late 2016, the network crossed a<br />billion, blew past ten billion, and by late 2025 and 2026 crossed twenty billion<br />transactions every single month.
+From modest monthly volumes in 2016, the network crossed a billion transactions a month, then ten billion. By November 2026, NPCI recorded 24.715 billion UPI transactions in a single month.
 
 \[EDIT / VISUAL\]<br />World map lighting up from India outward to international destinations: UAE,<br />Singapore, France (Eiffel Tower QR terminal), Sri Lanka, Mauritius, Nepal,<br />Bhutan, and Qatar.
 
-\[VO\]<br />And the protocol didn't stop at India's borders. By 2025 and 2026, Indian<br />travelers could scan UPI QR codes in eight foreign nations, from retail counters<br />under the Eiffel Tower in Paris to shopping hubs across Dubai, Singapore, and<br />Doha.
+\[VO\]<br />And the protocol didn't stop at India's borders. By 2026, UPI was operational in 11 foreign countries for acceptance and/or cross-border remittances. The exact service differs by country: some support merchant payments, some person-to-person transfers, and some remittances.
 
 Even nations like Peru and Namibia began partnering with NPCI International to<br />license the open architecture and deploy national real-time payment systems of<br />their own.
 
@@ -1393,23 +1177,23 @@ For Western fintech executives—and global credit card networks quietly watchin
 
 ACT 4: THE BILLION-DOLLAR CATCH NOBODY TALKS ABOUT
 
-\[EDIT / VISUAL\]<br />Slow down the pace. Transition from bright growth curves to stark financial<br />balance sheets: Zero MDR (\$0 per swipe) vs. PhonePe + Google Pay controlling<br />\~80%+ of total market share.
+\[EDIT / VISUAL\]<br />Slow down the pace. Transition from bright growth curves to stark financial<br />balance sheets: The 2026 merchant-fee structure: P2P payments remain free; 0% MDR applies to P2M payments up to ₹2,000 and qualifying small merchants. A 0.4% MDR applies only to specified P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. Essential sectors have a flat ₹5 charge and capital-market transactions 0.02%; approximately 96% of P2M transactions remain unaffected. Consumers do not pay MDR. Show PhonePe + Google Pay share only with a dated NPCI market-share source.
 
 \[VO — shifting cleanly from celebration to investigative scrutiny\]<br />Yet if you listen only to keynote speeches at fintech summits, you miss two<br />massive structural fissures sitting right underneath UPI’s success.
 
 First: "Free" is never actually free.
 
-In 2020, the Indian government prohibited banks and fintech apps from charging<br />merchants any transaction fee on UPI—enforcing a strict Zero Merchant Discount<br />Rate (MDR). For micro-merchants and consumers, that was revolutionary.
+In 2020, the government introduced a zero-MDR framework for UPI merchant payments. That framework changed in 2026: from October 15, 2026, a 0.4% MDR applies only to specified P2M transactions above ₹2,000, capped at ₹300 for transactions of ₹75,000 and above. P2P payments remain free; P2M payments up to ₹2,000 and qualifying small merchants remain zero-MDR. Essential sectors have a flat ₹5 charge and capital-market transactions 0.02%; approximately 96% of P2M transactions remain unaffected. Consumers continue to pay no MDR.
 
-For the private banks and fintech apps maintaining server farms that process<br />twenty billion real-time transactions a month, it is an escalating balance-sheet<br />headache. Industry bodies estimate it costs over ten thousand crore rupees every<br />year simply to maintain, upgrade, and secure the network infrastructure—while<br />government annual incentive subsidies for payment providers have hovered closer<br />to fifteen hundred to two thousand crore rupees.
+For the private banks and fintech apps maintaining server farms that process<br />24.715 billion real-time transactions in November 2026, it is an escalating balance-sheet headache. A Ministry of Finance submission estimated industry costs of about ₹20,700 crore for FY 2025–26 (using ₹1.38 per P2M transaction), against a ₹2,000 crore budget provision for FY 2026–27. Label these as ecosystem-wide estimates, not the cost borne by one app.
 
-That is why consumer payment apps constantly nudge users toward micro-personal<br />loans, co-branded credit cards, and insurance schemes the split-second your<br />transaction finishes. Because moving your money itself earns them zero.
+That is why consumer payment apps promote micro-personal loans, co-branded credit cards and insurance after transactions. Historically, most UPI P2M payments carried zero MDR; from October 15, 2026, a 0.4% MDR applies to merchant transactions above ₹2,000, while payments up to ₹2,000 remain zero-MDR and consumers pay no transaction fee.
 
 Second—and even more ironic—UPI was designed specifically to prevent private<br />monopolies. Yet look at who actually holds the keys to the front door.
 
-\[EDIT / VISUAL\]<br />Simple pie chart graphic: Walmart-backed PhonePe (\~46–48%) and Google Pay<br />(\~35–37%) controlling over 80% of aggregate transaction volume. Show NPCI's '30%<br />Market Share Cap' deadline repeatedly extended to December 31, 2026.
+\[EDIT / VISUAL\]<br />Simple pie chart graphic using NPCI November 2026 data: PhonePe 44.93%, Google Pay 31.41%, combined 76.34% of UPI transaction volume. Show NPCI's '30%<br />Market Share Cap' deadline repeatedly extended to December 31, 2026.
 
-\[VO\]<br />Two foreign-owned tech giants—Walmart-backed PhonePe and Google Pay—quietly<br />cornered over eighty percent of all UPI volume.
+\[VO\]<br />Two foreign-owned tech giants—Walmart-backed PhonePe and Google Pay—accounted for 76.34% of UPI volume in November 2026, according to NPCI data.
 
 NPCI tried to curb this concentration by introducing a rule capping any single<br />third-party app at thirty percent market share—and then had to postpone<br />enforcing its own directive over and over again, pushing the deadline out to<br />December 31, 2026.
 
@@ -1440,56 +1224,20 @@ VIDEO PACKAGING & ASSETS (For the Creative Team)
 Title Options:
 
 1. How a Cash Economy Built the World’s Fastest Payment System (UPI)
-2. The \$0 Software That Replaced Credit Cards for 1.4 Billion People
+2. UPI: The Public Payment Rail Processing 24.7 Billion Monthly Transactions
 3. Why Silicon Valley & Wall Street Are Terrified of India’s Payment Rail
 
 Thumbnail Concept:
 
-- Visual: High-contrast split. On the left: A dusty roadside tea vendor<br />pointing to a cheap laminated QR code. On the right: A giant glowing<br />Visa/Mastercard credit card cracking in half with an overlaid chart showing<br />"20 BILLION TRANSACTIONS / MONTH".
-- Top Badge: "THE ZERO-FEE REVOLUTION"
-- Bold Text Overlay: 0% FEES. 1.4 BILLION PEOPLE.`,
-  "uk-squeeze": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | UK’S SQUEEZE |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+- Visual: High-contrast split. On the left: A dusty roadside tea vendor<br />pointing to a cheap laminated QR code. On the right: A giant glowing<br />Visa/Mastercard credit card cracking in half with an overlaid chart showing<br />"24.715 BILLION TRANSACTIONS / NOVEMBER 2026".
+- Top Badge: "THE PUBLIC PAYMENT RAIL"
+- Bold Text Overlay: 24.7 BILLION MONTHLY TRANSACTIONS.`,
+  "uk-squeeze": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1507,15 +1255,15 @@ If an elderly relative falls and breaks a hip that evening, the ambulance might 
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Graphic sequence: Headline flashes from British newspapers—COUNCIL TAX SURGE, MORTGAGE RATES JUMP, NHS WAITING LISTS AT 7 MILLION+, RECORD CHANNEL CROSSINGS.</i>
+<i>Graphic sequence: Headline flashes from British newspapers—COUNCIL TAX SURGE, MORTGAGE RATES JUMP, NHS ELECTIVE WAITING LIST AT APPROXIMATELY 7.4 MILLION PATHWAYS (SEPTEMBER 2026), HIGH SMALL-BOAT CROSSING NUMBERS.</i>
 
 <b>\[VO\]</b>
 
 Britain isn’t in the middle of a sudden, dramatic revolution. It is suffering from something far more exhausting: a slow, suffocating squeeze.
 
-The cost of an ordinary weekly food shop has jumped thirty percent. Council taxes are rising at the legal maximum every single spring, while local municipal councils declare bankruptcy. The national debt is hovering right near one hundred percent of the country’s entire economic output.
+Food prices rose by roughly thirty percent between 2020 and 2024. Many councils have raised council tax close to permitted limits, while a small number of local authorities issued Section 114 notices after being unable to balance their budgets. By November 2026, public sector net debt stood at approximately £3.06 trillion, or 95.8 percent of GDP.
 
-And after fourteen years of Conservative rule ended in 2024, the newly elected Labour government under Keir Starmer walked into Downing Street, opened the Treasury books, and delivered a brutal message to the public: there is no money left.
+And after fourteen years of Conservative rule ended in 2024, the newly elected Labour government under Keir Starmer walked into Downing Street, opened the Treasury books and argued that the public finances left very little room for new spending.
 
 How did one of the world's wealthiest nations, the birthplace of the industrial revolution and modern public healthcare, become a country where almost nothing seems to work properly?
 
@@ -1523,7 +1271,7 @@ And why does every attempted fix seem to make the trap tighter?
 
 ---
 
-### <b>ACT 1: THE £2.7 TRILLION DEBT TRAP</b>
+ <b>ACT 1: THE £3.06 TRILLION DEBT BURDEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1539,7 +1287,7 @@ Neither happened.
 
 Productivity flatlined. Wages stagnated. Then came the economic shock of Brexit in 2020, followed immediately by the pandemic—forcing the state to borrow hundreds of billions to pay workers to stay home.
 
-By the mid-2020s, the UK’s national debt had crossed <b>two point seven trillion pounds</b>—roughly one hundred percent of gross domestic product.
+By November 2026, UK public sector net debt stood at approximately <b>£3.06 trillion</b>, or <b>95.8 percent of GDP</b>, according to the Office for National Statistics.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1549,7 +1297,7 @@ By the mid-2020s, the UK’s national debt had crossed <b>two point seven trilli
 
 Now, look at where your taxes actually go.
 
-Because global interest rates spiked, the British government now spends over one hundred billion pounds a year <i>just paying interest on its existing debt</i>. That’s more than the entire national budget for transport, policing, and defense combined.
+Because global interest rates spiked, the British government now spends over one hundred billion pounds a year <i>just paying interest on its existing debt</i>. That is a major and volatile fiscal burden that competes with other public spending; it should not be described as exceeding the combined budgets of transport, policing and defence.
 
 Add to that an aging population. Under Britain’s famous "triple lock" policy, state pensions legally rise every year by inflation, average wage growth, or 2.5 percent—whichever is highest.
 
@@ -1563,11 +1311,11 @@ Yet people look out their windows and ask the obvious question:
 
 ---
 
-### <b>ACT 2: THE BROKEN PROMISE OF THE NHS</b>
+ <b>ACT 2: THE BROKEN PROMISE OF THE NHS</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Dark, quiet hospital corridors. Stacks of paper charts. Nurses looking exhausted behind desks. Graph showing NHS waiting list surging past 7 million people.</i>
+<i>Dark, quiet hospital corridors. Stacks of paper charts. Nurses looking exhausted behind desks. Graph showing the NHS elective waiting list at approximately 7.4 million pathways in September 2026.</i>
 
 <b>\[VO — clinical, procedural, human texture\]</b>
 
@@ -1577,7 +1325,7 @@ For seventy years, the NHS was treated less like a government service and more l
 
 Today, that religion is buckling under structural reality.
 
-Over seven million people in England alone are currently waiting for non-emergency hospital treatment—hip replacements, cataract surgeries, heart scans. That is more than one out of every ten people in the country living in pain on a waiting list.
+As of September 2026, the NHS England elective waiting list stood at roughly 7.4 million treatment pathways, representing about 6.2 million individual patients. One person can have more than one pathway, and not every pathway is for surgery or associated with pain.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1597,7 +1345,7 @@ The entire circulatory system is backed up—not because doctors don't care, but
 
 ---
 
-### <b>ACT 3: THE IMMIGRATION PARADOX</b>
+ <b>ACT 3: THE IMMIGRATION PARADOX</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1637,7 +1385,7 @@ Yet without building hundreds of thousands of new houses, schools, and sewage tr
 
 ---
 
-### <b>ACT 4: THE REVOLT AGAINST THE CONSENSUS</b>
+ <b>ACT 4: THE REVOLT AGAINST THE CONSENSUS</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1659,7 +1407,7 @@ By tapping into frustration over legal and illegal migration, stagnant wages, an
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1687,58 +1435,22 @@ It is deciding what kind of country it can realistically afford to be.
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. The UK’s Squeeze: How Nothing Works in Britain Anymore
-2. The £2.7 Trillion Debt Trap Breaking Modern Britain
+2. The £3.06 Trillion Debt Burden Breaking Modern Britain
 3. Cost of Living, Debt & the NHS: Why Britain Can’t Fix Itself
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> High-contrast split. On the left: The iconic Elizabeth Tower (Big Ben) silhouetted against a stormy, overcast sky. On the right: A real photo of an ambulance backed up outside an NHS hospital with a bold red digital graphic reading: "7.5M ON WAITING LISTS."
 - <b>Top Badge:</b> "THE ECONOMIC AUTOPSY"
 - <b>Bold Text Overlay:</b> BROKEN BY DESIGN?
 
 ---`,
-  "attention-economy": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | ATTENTION ECONOMY |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "attention-economy": ` SCRIPT NAVIGATION
 
 
 ---
@@ -1785,7 +1497,7 @@ Right around the same time, an independent developer named Loren Brichter was<br
 
 Screen real estate on the original iPhones was tiny, and Brichter wanted an<br />intuitive gesture to check for new tweets without wasting precious screen space<br />on a clunky refresh button.
 
-So he invented pull-to-refresh—dragging your thumb down, letting go like a<br />spring, and watching new posts snap into place. Twitter acquired his application<br />in 2010 and baked the gesture into the operating foundation of the entire tech<br />industry.
+A separate interaction came from Loren Brichter, who created pull-to-refresh for Tweetie, his Twitter client, in 2009. Twitter acquired Tweetie in April 2010 and brought Brichter onto its mobile team. Infinite scroll and pull-to-refresh were two different design inventions.
 
 Later on, Brichter admitted he regretted his invention as well—stating that<br />modern smartphones had effectively become pocket-sized slot machines that people<br />couldn't stop pulling.
 
@@ -1896,48 +1608,12 @@ Thumbnail Concept:
 - Visual: A high-contrast close-up: A human eye illuminated by the bright blue<br />glow of a smartphone screen in a dark room. Look closely into the pupil to<br />see the reflection of an endless vertical feed tumbling downward like a<br />waterfall.
 - Top Badge: "THE DOPAMINE TRAP"
 - Bold Text Overlay: DESIGNED TO NEVER STOP`,
-  "hunt-adolf-eichmann": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | The Hunt for Adolf Eichmann |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "hunt-adolf-eichmann": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1979,7 +1655,7 @@ He was alive. He had been captured. And he was currently sitting in an Israeli p
 
 ---
 
-### <b>ACT 1: THE RATLINE AND THE BLIND MAN’S DAUGHTER</b>
+ <b>ACT 1: THE RATLINE AND THE BLIND MAN’S DAUGHTER</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2005,11 +1681,11 @@ For ten years, Ricardo Klement lived in plain sight. He raised rabbits, worked a
 
 The breakthrough didn't come from the CIA, MI6, or Interpol. It came from a blind man sitting in an armchair.
 
-Lothar Hermann was a German Jew who had survived Dachau, lost his eyesight to Nazi beatings, and fled to Argentina. In 1956, his teenage daughter Sylvia started dating an arrogant young German boy who lived nearby. His name was Nicolas Eichmann.
+Lothar Hermann was a German Jew who had survived Dachau, lost his eyesight to Nazi beatings, and fled to Argentina. In 1956, his teenage daughter Sylvia started dating an arrogant young German boy who lived nearby. His name was Klaus Eichmann.
 
 During dinner at the Hermann household, the boy began casually bragging about his father’s wartime authority, lamenting that the Nazis hadn’t finished the job.
 
-Sylvia told her blind father. Lothar’s memory sparked. He knew that Adolf Eichmann’s son was named Nicolas.
+Sylvia told her blind father. Lothar’s memory sparked. He knew that the young man was connected to Adolf Eichmann’s family.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2025,7 +1701,7 @@ So Bauer committed high treason against his own government: he secretly flew to 
 
 ---
 
-### <b>ACT 2: THE BOUQUET ON GARIBALDI STREET</b>
+ <b>ACT 2: THE BOUQUET ON GARIBALDI STREET</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2061,11 +1737,11 @@ Aharoni cabled Tel Aviv with a three-word coded message: <i>The package is ident
 
 ---
 
-### <b>ACT 3: TEN DAYS IN A SAFE HOUSE</b>
+ <b>ACT 3: THE SAFE HOUSE — UNTIL THE FLIGHT TO ISRAEL</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Show a blueprint of the operation: 30 Mossad operatives, multiple safe houses, rented sedans. The date May 11, 1960 stamped in red.</i>
+<i>Show a blueprint of the operation: the four-member snatch team—Rafi Eitan, Peter Malkin, Zvi Aharoni and Moshe Tabor—supported by a wider Mossad operation. The date May 11, 1960 stamped in red.</i>
 
 <b>\[VO\]</b>
 
@@ -2075,7 +1751,7 @@ Extradition through Argentine courts was impossible; President Arturo Frondizi�
 
 On the night of May 11, the snatch squad waited.
 
-When Eichmann got off the 203 bus, Peter Malkin tackled him into the ditch. Operatives Rafi Eitan and Abraham Shalom piled on, wrestling the screaming man into the back of a rented Buick. They taped his eyes shut, threw a blanket over his body, and sped into the night toward a secluded safe house codenamed "Tira."
+When Eichmann got off the 203 bus, Peter Malkin seized him and forced him into the ditch. The other members of the four-person snatch team secured him and bundled him into the waiting Buick. Abraham Shalom was part of the wider support team, not one of the four-member snatch team. They covered Eichmann’s eyes, placed a blanket over him, and drove to a secluded safe house codenamed "Tira."
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2083,7 +1759,7 @@ When Eichmann got off the 203 bus, Peter Malkin tackled him into the ditch. Oper
 
 <b>\[VO\]</b>
 
-For ten days, the world had no idea the operation was underway.
+For the next several days, the world had no idea the operation was underway.
 
 Nazi sympathizers in Buenos Aires organized armed search parties, while inside the safe house, Zvi Aharoni began the interrogation.
 
@@ -2117,7 +1793,7 @@ At midnight, the plane lifted into the South American sky. Only when the wheels 
 
 ---
 
-### <b>CONCLUSION: THE DESK MURDERER IN THE GLASS CAGE</b>
+ <b>CONCLUSION: THE DESK MURDERER IN THE GLASS CAGE</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2137,7 +1813,7 @@ Watching from the press box, philosopher Hannah Arendt coined the phrase that de
 
 Eichmann proved that the greatest catastrophes in human history are not committed by madmen with swords. They are committed by quiet functionaries who sign forms, look the other way, and treat human slaughter as an administrative assignment.
 
-On May 31, 1962, Adolf Eichmann was executed by hanging in Ramla Prison—the only civil death penalty ever carried out in the history of the State of Israel. His body was cremated, and his ashes were scattered into the Mediterranean Sea beyond Israel’s territorial waters, ensuring that no grave would ever exist on this earth to honor his name.
+On the night of May 31–June 1, 1962, Adolf Eichmann was executed by hanging in Ramla Prison—the only judicial execution carried out by the State of Israel. His body was cremated, and his ashes were scattered into the Mediterranean Sea beyond Israel’s territorial waters, ensuring that no grave would ever exist on this earth to honor his name.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2145,61 +1821,25 @@ On May 31, 1962, Adolf Eichmann was executed by hanging in Ramla Prison—the on
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. The 10-Day Mission to Kidnap Hitler’s Train Master
 2. How Mossad Hunted the Architect of the Holocaust
 3. The Secret Operation That Dragged Adolf Eichmann to Justice
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> Split composition. On the left: Peter Malkin’s gloved hands holding the steering wheel in the dark rain. On the right: The iconic black-and-white shot of Eichmann inside the Jerusalem glass booth.
 - <b>Top Badge:</b> "COVERT MOSSAD EXTRACTION"
 - <b>Bold Text Overlay:</b> UN MOMENTITO, SEÑOR`,
-  "post-2026-midterm-race": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | HOW THE POST-2026 MIDTERM RACE IS ALREADY RESHAPING AMERICA |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "post-2026-midterm-race": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2227,13 +1867,13 @@ Yet the real earthquake of November 2026 isn’t about two years of legislative 
 
 It is about what happens next.
 
-Because the Constitution bars Donald Trump from seeking a third term, 2028 marks an unprecedented historical rupture: the first presidential election since 2012 without Donald Trump as the Republican nominee, the first since 2016 with no incumbent president on the ballot, and the first time since 1884 that America will experience two consecutive presidential cycles without a sitting president running.
+Because the Twenty-Second Amendment bars Donald Trump from seeking a third elected term, 2028 will be the first presidential election since 2012 without him as the Republican nominee. It will also follow two consecutive elections—2024 and 2028—in which the sitting president did not appear on the ballot: Joe Biden withdrew in 2024, while Trump is term-limited in 2028. The last comparable pair of cycles is generally identified as 1880 and 1884.
 
 Both American political parties are staring at a completely blank canvas—and behind closed doors, the civil war for 2028 has already begun.
 
 ---
 
-### <b>ACT 1: THE NOVEMBER EARTHQUAKE</b>
+ <b>ACT 1: THE NOVEMBER EARTHQUAKE</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2241,11 +1881,11 @@ Both American political parties are staring at a completely blank canvas—and b
 
 <b>\[VO — procedural, driving political analysis\]</b>
 
-To understand why the 2028 race is igniting so early, look at why the White House lost Congress in late 2026.
+To understand why the 2028 race is igniting so early, look at the scale of the 2026 result: Democrats won control of both chambers, taking the House 260–175 and the Senate 56–44.
 
 Second-term midterm elections are historically brutal for sitting presidents. But 2026 wasn't just standard political wear-and-tear.
 
-Independent suburban voters—the exact demographic that decided the 2016, 2020, and 2024 elections—hit the emergency brake.
+Suburban voters in several battleground states shifted against the administration; they were an important part of the coalition change, not the sole demographic that decided the 2016, 2020 and 2024 elections.
 
 Persistent living-cost fatigue, friction from global trade tariffs, and ongoing foreign entanglements pushed moderate swing districts back toward Democrats.
 
@@ -2267,7 +1907,7 @@ And inside the Republican Party itself, the quiet jockeying to inherit eighty mi
 
 ---
 
-### <b>ACT 2: CAN TRUMPISM SURVIVE WITHOUT TRUMP?</b>
+ <b>ACT 2: CAN TRUMPISM SURVIVE WITHOUT TRUMP?</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2293,7 +1933,7 @@ And lingering in third is Florida Governor <b>Ron DeSantis</b>, waiting to see i
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Line graph showing Republican turnout in 2018, 2022, and 2026: Highlight the sharp drop-off when Donald Trump’s personal name is not physically printed on the ballot.</i>
+<i>Use a sourced comparison of Republican vote share and seat changes in 2018, 2022 and 2026. Do not present a national turnout drop-off as a proven Trump-on-ballot effect without a consistent, cited dataset.</i>
 
 <b>\[VO\]</b>
 
@@ -2307,7 +1947,7 @@ Unless the post-Trump Republican Party proves it can translate populist anger in
 
 ---
 
-### <b>ACT 3: THE DEMOCRATIC IDENTITY CRISIS</b>
+ <b>ACT 3: THE DEMOCRATIC IDENTITY CRISIS</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2319,7 +1959,7 @@ Democrats, meanwhile, face the opposite dilemma.
 
 Winning a midterm wave against an embattled White House is relatively easy. Agreeing on a governing vision for the next decade is where the trouble begins.
 
-Barely days after celebrating their congressional victory, potential 2028 Democratic contenders began quietly hiring campaign strategists, fanning out to Denver donor retreats, and visiting early primary states like New Hampshire and South Carolina.
+Barely days after celebrating their congressional victory, potential 2028 Democratic contenders and aligned political networks began early positioning, including donor outreach and exploratory travel to early primary states. These are signs of positioning, not formal campaign launches.
 
 The field is vast, crowded, and philosophically divided.
 
@@ -2347,7 +1987,7 @@ If it was the latter, nominating an overly cautious technocrat in 2028 could put
 
 ---
 
-### <b>ACT 4: THE GLOBAL CHESSBOARD DURING THE INTERREGNUM</b>
+ <b>ACT 4: THE GLOBAL CHESSBOARD DURING THE INTERREGNUM</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2369,7 +2009,7 @@ European allies are accelerating their own independent defense spending, knowing
 
 ---
 
-### <b>CONCLUSION: WHAT COMES AFTER THE NOISE?</b>
+ <b>CONCLUSION: WHAT COMES AFTER THE NOISE?</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2399,56 +2039,20 @@ But across every boardroom, backroom, and primary state in America, the battle f
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. US 2028: The Race That Will Reshape American Politics
 2. What Happens When Trumpism Loses Donald Trump?
 3. The 2028 Election Has Already Begun: Here’s Who’s Winning
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> High-contrast composition. The silhouette of Donald Trump walking away into the shadows of the Capitol dome at sunset. In the foreground, glowing spotlights shine down on two empty debate podiums labeled: "2028".
 - <b>Top Badge:</b> "THE POST-TRUMP ERA"
 - <b>Bold Text Overlay:</b> WHO TAKES OVER?`,
-  "stasi-surveillance-state": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INTERNATIONAL ENGLISH · DOCUMENTARY SCRIPT</b>
-
-A research-led documentary script developed for a global English-speaking audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | International English |
-| Subject | STASI |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "stasi-surveillance-state": ` SCRIPT NAVIGATION
 
 
 ---
@@ -2543,7 +2147,7 @@ ACT 3: THE DAY THE PAPER CASTLE CRUMBLED
 
 \[VO — pace quickens with urgency\]<br />And then, in a single chaotic night, the nightmare collapsed.
 
-On November 9, 1989, an East German government spokesperson fumbled a press<br />conference, border gates opened, and hundreds of thousands of citizens flooded<br />across the Berlin Wall.
+On November 9, 1989, an East German government spokesperson fumbled a press<br />conference, border gates opened, and thousands of East Germans crossed the Berlin Wall that night, with much larger crowds following in the days after.
 
 While Berliners danced on concrete, absolute panic erupted inside Stasi<br />headquarters on Normannenstraße.
 
@@ -2614,48 +2218,12 @@ Thumbnail Concept:
 - Visual: A stark, desaturated split. On the left: A vintage glass jar holding<br />a cotton cloth scrap labeled with a Stasi tag. On the right: A creepy<br />silhouette in an East German uniform looking through a peephole drilled into<br />an apartment wall.
 - Top Badge: "COLD WAR DECLASSIFIED"
 - Bold Text Overlay: TO KNOW EVERYTHING`,
-  "raw-secret-agency": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN HINGLISH (ROMAN SCRIPT) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Hinglish (Roman Script) |
-| Subject | R&AW — INDIA KI SECRET INTELLIGENCE AGENCY KA ASLI ITIHAAS |
-| Target length | \~11–12 Mins (\~1,650 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "raw-secret-agency": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2683,7 +2251,7 @@ Yeh kahani shuru hoti hai ek embarrassing national failure se—aur aakar rukti 
 
 ---
 
-### <b>ACT 1: 1962 AUR 1965 KA JHATKA — JAB INDIA ANDHA THA</b>
+ <b>ACT 1: 1962 AUR 1965 KA JHATKA — JAB INDIA ANDHA THA</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2719,7 +2287,7 @@ Kao ne police, army, aur civil services se sharpest minds ko handpick kiya—jin
 
 ---
 
-### <b>ACT 2: GOLDEN ERA — 1971 AUR SIKKIM (1975)</b>
+ <b>ACT 2: GOLDEN ERA — 1971 AUR SIKKIM (1975)</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2759,7 +2327,7 @@ Phir 1977 ka election aaya—aur sab kuch palat gaya.
 
 ---
 
-### <b>ACT 3: 1977 KA BREAKDOWN AUR KAHUTA CONTROVERSY</b>
+ <b>ACT 3: 1977 KA BREAKDOWN AUR KAHUTA CONTROVERSY</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2775,17 +2343,17 @@ Unhone R&AW ka budget aur staff lagbhag tees se chaalis percent tak cut kar diya
 
 Aur yahin se shuru hoti hai Indian intelligence history ki sabse debated controversy—<b>Kahuta</b>.
 
-Former senior R&AW officers, jaise B. Raman aur kai intelligence historians ke mutabik, 1970s ke end mein R&AW ke ground sources ne Pakistan ke Kahuta mein chal rahe secret nuclear enrichment program ke solid clues pakad liye the. Unke scientists ke baalon ke samples tak lab testing ke liye nikale gaye the.
+Former senior R&AW officer B. Raman later recounted that Indian intelligence obtained hair samples from a barbershop used by scientists near Pakistan’s Kahuta enrichment facility. This detail comes from retrospective intelligence accounts, not a publicly released operational record; the precise method and extent of the intelligence gained remain disputed.
 
 Lekin unhi insider accounts ke according, jab Morarji Desai ki Pakistani military ruler General Zia-ul-Haq se phone par baat hui, toh Desai ne galti se Zia ko hint de diya ki India ko unke Kahuta nuclear plant ke baare mein sab pata hai.
 
 Us ek call ke baad, Pakistan ne apni security tight kar li—aur R&AW ka local human network wahan compromise ho gaya.
 
-Desai ke supporters is story ki exact wording par debate karte hain—lekin ek baat sab maante hain: 1977 ke baad R&AW ki capability ko jo jhatka laga, usse recover karne mein agency ko saalon lag gaye.
+Former officers have argued that the post-1977 political shake-up disrupted R&AW’s sources and capabilities. The scale of the damage and the time required for recovery remain matters of historical debate; do not present them as a universally agreed conclusion.
 
 ---
 
-### <b>ACT 4: 1980s–1999 — LESSONS, FAILURES AUR SYSTEM REFORM</b>
+ <b>ACT 4: 1980s–1999 — LESSONS, FAILURES AUR SYSTEM REFORM</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2809,25 +2377,25 @@ Is ek report ne India ke modern intelligence architecture ko redesign kar diya.
 
 ---
 
-### <b>ACT 5: 2023–2026 — JAB SECRET AGENCY GLOBAL HEADLINES MEIN AA GAYI</b>
+ <b>ACT 5: 2023–2026 — JAB SECRET AGENCY GLOBAL HEADLINES MEIN AA GAYI</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Clean modern news graphics: Ottawa (Sept 2023 Trudeau statement in Parliament) vs. New York SDNY federal indictment (Nikhil Gupta & Vikash Yadav) vs. MEA India official press conferences.</i>
+<i>Clean modern news graphics with two clearly separate tracks: Ottawa/Nijjar homicide investigation (Trudeau’s September 2023 allegation; four men charged in Canada in May 2024; RCMP’s July 2026 statement that its organised-crime investigation found no evidence linking Indian government officials) and the separate New York/Pannun assassination-plot case (Nikhil Gupta and Vikash Yadav). Do not visually imply the U.S. Pannun case was the same case as Nijjar’s murder.</i>
 
 <b>\[VO — sharp, strictly factual, non-partisan journalism\]</b>
 
 Pachaas saal tak R&AW ka sabse bada rule tha: silent raho, koi footprints mat chhodo.
 
-Lekin 2023 se 2026 ke beech, India ki external intelligence achanak global headlines ke center mein aa gayi—is baar Pakistan ya China ki wajah se nahi, balki Canada aur United States ke saath diplomatic friction ki wajah se.
+Lekin 2023 se 2026 ke beech, Indian government-linked intelligence allegations do alag legal aur diplomatic tracks par global headlines mein aaye: Canada mein Hardeep Singh Nijjar ki 2023 murder investigation, aur United States mein Gurpatwant Singh Pannun ke khilaaf 2023 assassination plot. Dono cases ko alag rakhna zaroori hai.
 
-September 2023 mein Canadian Prime Minister Justin Trudeau ne Parliament mein publicly claim kiya ki June 2023 mein Surrey mein hue Hardeep Singh Nijjar ke murder ke peeche Indian government agents se jude "credible allegations" hain.
+September 2023 mein Canadian Prime Minister Justin Trudeau ne Parliament mein kaha ki June 2023 mein Surrey mein Hardeep Singh Nijjar ki hatya aur Indian government agents ke beech possible link ke "credible allegations" ki jaanch ho rahi hai. India ne is allegation ko reject kiya. May 2024 mein Canada ne chaar Indian nationals par murder aur conspiracy ke charges lagaye; trial proceedings alag se chalti rahi. July 2026 mein RCMP ne kaha ki organised-crime investigation mein Indian government officials ke involvement ka evidence nahi mila, lekin Nijjar homicide ki alag investigation ab bhi open thi.
 
 India ne un claims ko turant "absurd aur motivated" kehkar reject kar diya, aur dono deshon ke rishte decades ke sabse low point par pahunch gaye.
 
 Lekin kuch mahine baad, United States Justice Department ne New York ki ek federal court mein ek detailed indictment file ki.
 
-Usme ek Indian citizen Nikhil Gupta—aur baad mein Vikash Yadav, jinhe US prosecutors ne Cabinet Secretariat ke under ek former Indian intelligence officer bataya—par aarop lagaya gaya ki unhone US soil par Khalistani separatist Gurpatwant Singh Pannun ki assassination ki plot banayi thi, jise US agencies ne fail kar diya.
+Yeh Canada wale Nijjar case se alag investigation thi. U.S. DOJ ne allege kiya ki Nikhil Gupta aur Indian government employee Vikash Yadav ne U.S. citizen Gurpatwant Singh Pannun ki New York mein assassination plot ki. DOJ ne Yadav ko Indian government employee bataya; FBI ne baad mein kaha ki woh Cabinet Secretariat mein employed tha, jo R&AW ko house karta hai. Yeh institutional context hai, R&AW ke official direction ka proof nahi.
 
 Yahan India ka reaction Canada se bilkul alag tha.
 
@@ -2835,13 +2403,15 @@ Kyunki Washington ne pehle privately evidence share kiya, Delhi ne ek high-level
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
 <i>Slow pull-back from New Delhi’s South Block / Cabinet Secretariat buildings at dusk, overlaid subtly with a modern cyber-data network graphic.</i>
 
 <b>\[VO — grounded, unhurried ending\]</b>
+
+Pannun case mein Nikhil Gupta ne February 2026 mein guilty plea diya aur 20 November 2026 ko 235 months ki prison sentence mili; Vikash Yadav abhi bhi charged hai aur arrest nahi hua. Nijjar homicide Canada ka alag case hai: July 2026 mein RCMP ne kaha ki organised-crime investigation mein Indian government officials ke involvement ka evidence nahi mila, lekin homicide investigation alag se open rahi. India ne state involvement deny kiya aur U.S. allegations ke baad high-level inquiry committee banayi thi.
 
 Aaj R&AW 1968 ke "Kaoboys" wali agency nahi rahi.
 
@@ -2857,97 +2427,61 @@ Kisi bhi democracy mein, ek secret agency ko jitni zyada power aur secrecy milti
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. R&AW: The Real History of India’s Secret Agency
 2. How One Man Built India’s Most Feared Spy Network
 3. R&AW: From 1971 Triumph to Global Diplomatic Crisis
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> High-contrast split. On the left: The mysterious silhouette of R.N. Kao in vintage 1970s tones with South Block in the background. On the right: A modern world map showing glowing pins connecting Delhi, Dhaka, Ottawa, and Washington.
 - <b>Top Badge:</b> "THE DECLASSIFIED HISTORY"
 - <b>Bold Text Overlay:</b> THE KAOBOYS`,
-  "thalapathy-vijay": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN HINGLISH (ROMAN SCRIPT) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Hinglish (Roman Script) |
-| Subject | THALAPATHY VIJAY — SUPERSTARDOM SE POLITICS TAK KA SABSE BADA GAMBLE |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
+  "thalapathy-vijay": ` SCRIPT NAVIGATION
 
 
 ---
 
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Start with real contrast: bright cinema-hall footage of fans throwing confetti at a massive Vijay film cutout, cutting sharply to May 2026 Tamil Nadu Assembly election tally graphics (DMK+ 166, AIADMK+BJP 49, TVK 15).</i>
+<i>Start with real contrast: bright cinema-hall footage of fans throwing confetti at a massive Vijay film cutout, cutting sharply to the final May 2026 Tamil Nadu Assembly results: TVK 108 seats, DMK 59, AIADMK 47.</i>
 
 <b>\[VO — calm, analytical, conversational Hinglish\]</b>
 
 Imagine kijiye ki aap apne career ke absolute peak par hain.
 
-Ek movie sign karne par aapko do sau crore rupaye se zyada ki fees mil rahi hai. Theatres mein subah chaar baje se fans aapke cutouts par doodh chadha rahe hain. Har producer aapke ghar ke bahar line lagakar khada hai.
+Aapki film <i>GOAT</i> ke liye producer Archana Kalpathi ne ₹200 crore remuneration confirm ki thi—yeh ek specific film ki fee thi, har film ki standard fee nahi. Theatres mein subah chaar baje se fans aapke cutouts par doodh chadha rahe hain. Har producer aapke ghar ke bahar line lagakar khada hai.
 
 Aur ek din aap achanak sab kuch band karke kehte hain—main cinema chhod raha hoon, aur ab main full-time politics karunga.
 
 2024 mein jab Thalapathy Vijay ne apni political party <b>Tamilaga Vettri Kazhagam—yaani TVK</b>—launch ki, toh aadhe desh ko laga ki MGR ka itihaas phir repeat hone wala hai.
 
-Phir aaya May 2026 ka Tamil Nadu Assembly election. Results aaye, aur M.K. Stalin ki DMK alliance ne 234 mein se 166 seats jeetkar clean sweep kar diya. Vijay ki party TVK ko mili sirf 15 seats.
+Phir aaya May 2026 ka Tamil Nadu Assembly election. Results ne poori political calculation badal di: TVK 234 mein se 108 seats jeetkar single-largest party bani. DMK ko 59 aur AIADMK ko 47 seats mili. M.K. Stalin apni Kolathur seat bhi haar gaye.
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Zoom subtly into one key number next to TVK’s 15 seats: "19.65% Vote Share — 1st Election, Zero Alliance."</i>
+<i>Zoom subtly into one key number next to TVK’s 108 seats: "34.92% Vote Share — 1st Assembly Election."</i>
 
 <b>\[VO\]</b>
 
-Surface par dekho toh lagta hai ki Vijay pehle election mein CM nahi ban paaye, isliye unka gamble fail ho gaya.
+Surface par TVK ke 108 seats majority mark 118 se kam lag sakte hain. Lekin post-poll support ne government formation ka raasta khola, aur Vijay 10 May 2026 ko Chief Minister ke roop mein oath le chuke hain.
 
 Lekin agar aap Tamil Nadu ke numbers ko dhyan se padho, toh kahani bilkul ulta dikhti hai.
 
-Ek brand-new party ne, bina kisi bade coalition partner ke, akele ladkar lagbhag bees percent vote share kheench liya—aur Vijay khud Perambur seat se jeetkar pehli baar Assembly mein pahunch gaye.
+Ek brand-new party ne, alliance ke bina election ladkar, 34.92% vote share aur 108 seats hasil ki. Vijay khud Perambur se jeete aur TVK Tamil Nadu ki single-largest party ban gayi.
 
-Toh sawal yeh nahi hai ki Vijay pehle election mein CM kyun nahi bane.
+Toh sawal yeh nahi hai ki Vijay CM ban paaye ya nahi—woh oath le chuke hain. Asli sawal yeh hai ki 108-seat mandate ko coalition support aur effective governance mein kaise translate kiya jaata hai.
 
 Asli sawal yeh hai: kya cinema stardom aaj ke Tamil Nadu mein kaam karta bhi hai—ya Vijay ne ek aisi political zameen taiyar kar di hai jo 2031 mein poori state ki politics hila sakti hai?
 
 ---
 
-### <b>ACT 1: TAMIL NADU KA CINEMA-TO-CM FORMULA (AUR USKA TRAP)</b>
+ <b>ACT 1: TAMIL NADU KA CINEMA-TO-CM FORMULA (AUR USKA TRAP)</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2985,7 +2519,7 @@ Vijay yeh baat baaki actors se zyada clearly samajh rahe the.
 
 ---
 
-### <b>ACT 2: VIJAY KA DHEEMA, CALCULATED BUILD-UP</b>
+ <b>ACT 2: VIJAY KA DHEEMA, CALCULATED BUILD-UP</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -2997,7 +2531,7 @@ Vijay ki political entry kisi ek din ka emotional impulse nahi tha.
 
 2009 mein hi unhone apne fan clubs ko ek structured welfare organization mein badal diya tha: <b>Vijay Makkal Iyakkam</b>. Saalon tak is ground team ne blood donation drives, free night study centers, aur flood relief kaam kiya.
 
-2021 ke Tamil Nadu local body elections mein, jab kisi political pundit ne expect bhi nahi kiya tha, unke fan-club backed independent candidates ne 100 se zyada local seats jeetkar ground test run pass kar liya.
+2021 ke Tamil Nadu rural local body elections mein, All India Thalapathy Vijay Makkal Iyakkam se jude candidates ne independent roop se contest kiya. Association ke general secretary ke mutabik, 169 candidates mein se 115 jeete; contemporary reports mein counts alag-alag the, isliye ise ECI-registered party ki official seat tally na batayein.
 
 Aur saath hi, pichle kuch saalon mein unki films—<i>Mersal</i>, <i>Sarkar</i>, <i>Master</i>—continuously GST, demonetization, medical corruption, aur corrupt political systems par seedha satire kar rahi thi.
 
@@ -3011,7 +2545,7 @@ Phir 2 February 2024 ko Vijay ne officially <b>Tamilaga Vettri Kazhagam (TVK)</b
 
 27 October 2024 ko Vikravandi mein hui TVK ki pehli mega-conference ne political circles ko hila diya.
 
-Lakho young voters wahan jama hue. Aur speech mein Vijay ne safe diplomatic middle-ground lene ke bajaye seedhi lakeer khinchi: unhone Periyar, B.R. Ambedkar, aur K. Kamaraj ko apna ideological icon bataya.
+Vikravandi mein ek bahut badi bheed jama hui; crowd ke liye exact number ya sabhi ko young voters kehne ka verified demographic data available nahi hai. Aur speech mein Vijay ne safe diplomatic middle-ground lene ke bajaye seedhi lakeer khinchi: unhone Periyar, B.R. Ambedkar, aur K. Kamaraj ko apna ideological icon bataya.
 
 Aur khulkar BJP ko apna "ideological enemy" aur ruling DMK ko apna "political enemy" declare kar diya.
 
@@ -3021,7 +2555,7 @@ Us ek din ke baad, Tamil Nadu mein koi unhe part-time celebrity nahi keh sakta t
 
 ---
 
-### <b>ACT 3: JAB REALITY NE CROWD KO TEST KIYA</b>
+ <b>ACT 3: JAB REALITY NE CROWD KO TEST KIYA</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -3029,7 +2563,7 @@ Us ek din ke baad, Tamil Nadu mein koi unhe part-time celebrity nahi keh sakta t
 
 <b>\[VO — slower, serious tone\]</b>
 
-Lekin cinema hall ki bheed aur political ground ki administrative zimmedari mein zameen-aasman ka farq hota hai—aur 2025 mein Vijay ne iski sabse bhaari keemat chukayi.
+Lekin cinema hall ki bheed aur political ground ki administrative zimmedari mein zameen-aasman ka farq hota hai—aur 2025 mein Vijay ki party ko is farq ka sabse bhaari reminder mila.
 
 September 2025 mein, Karur mein Vijay ki ek mega-rally ke dauran crowd control fail hone se bhayankar stampede hua, jisme 41 logon ki jaan chali gayi. Is tragedy ne poore Tamil Nadu ko hila diya.
 
@@ -3043,31 +2577,27 @@ Aur saamne khada tha M.K. Stalin ka DMK election machinery—jiske paas decades 
 
 ---
 
-### <b>ACT 4: THE MAY 2026 REALITY CHECK — ASLI KAHANI NUMBERS MEIN HAI</b>
+ <b>ACT 4: THE MAY 2026 REALITY CHECK — ASLI KAHANI NUMBERS MEIN HAI</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
-<i>Clear, crisp bar breakdown of May 2026 Tamil Nadu results (234 seats): DMK+ (166), AIADMK+BJP (49), TVK (15 seats / \~19.65% vote share), NTK (4). Highlight Perambur constituency.</i>
+<i>Clear, crisp bar breakdown of final May 2026 Tamil Nadu Assembly results (234 seats): TVK 108 (34.92% vote share), DMK 59 (24.19%), AIADMK 47 (21.21%). Add alliance context separately: DMK-led SPA 73; AIADMK-led NDA 53. Highlight Perambur constituency.</i>
 
 <b>\[VO — sharp political analysis\]</b>
 
-Jab May 2026 mein vote ginti hui, toh headline straightforward dikh rahi thi: DMK alliance 166 seats jeetkar comfortably wapas power mein aa gayi.
+Jab May 2026 mein vote ginti hui, TVK 108 seats aur 34.92% vote share ke saath single-largest party bankar ubhri. DMK ne 59 seats aur AIADMK ne 47 seats jeeti. DMK-led Secular Progressive Alliance ke partners ko mila kar 73 seats hui; AIADMK-led National Democratic Alliance ko 53.
 
-AIADMK-BJP alliance 49 seats par simat gaya. Aur TVK ko mili 15 seats—jisme Vijay khud Perambur se jeetkar pehli baar MLA bane.
+Vijay ne Perambur constituency 120,365 votes ke saath jeeti. TVK ko apne pehle Assembly election mein sabse zyada seats mili, lekin 234-member House mein 108 apne aap mein majority ke liye kaafi nahi the; majority mark 118 hai.
 
-Ab yahan aata hai sabse interesting political takeaway.
+Yahan result ka institutional lesson important hai: Tamil Nadu ke first-past-the-post system mein vote share aur seat share alag outcomes hain. TVK ka 34.92% vote share usse 108 seats tak le gaya, jabki DMK ka 24.19% vote share 59 seats mein convert hua. Alliance arithmetic ne government formation ka agla phase tay kiya.
 
-Pehla: Vijay 2026 mein isliye nahi jeet paaye kyunki unhone akele ladne ka decision liya. Tamil Nadu ke first-past-the-post system mein, jab ek taraf itna bada multi-party alliance khada ho, toh akeli nayi party 20% vote laakar bhi seats mein convert nahi ho paati—uske votes second ya third position par phas jaate hain.
+Election ke baad Congress, Left parties, VCK aur IUML ke support se Vijay ne majority ka daawa pesh kiya. 10 May 2026 ko unhone Tamil Nadu ke Chief Minister ke roop mein oath li.
 
-Doosra: Unke is 19.65% vote share ne sabse bada nuksan AIADMK-BJP alliance ko pahunchaya. Anti-incumbency vote—khaaskar youth aur first-time voters—TVK aur opposition ke beech split ho gaya, jisse Stalin ki jeet aur aasaan ho gayi.
-
-Aur teesra—jo baat ab har political strategist ko gaur karne par majboor kar rahi hai: <b>20% vote share in your very first election is monumental.</b>
-
-Compare kijiye: Kamal Haasan ki party ko apne pehle election mein lagbhag 3% votes mile the. Even MGR ke baad kisi bhi naye non-Dravidian alliance platform ne akele utarkar lagbhag har paanchve Tamil voter ko apni taraf nahi khincha tha.
+Isliye 2026 ko Vijay ki electoral failure story kehna factual taur par galat hoga. Yeh ek debuting party ka single-largest-party result, post-poll support-building aur government formation ka case study hai.
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -3075,17 +2605,11 @@ Compare kijiye: Kamal Haasan ki party ko apne pehle election mein lagbhag 3% vot
 
 <b>\[VO — grounded, clear-eyed ending\]</b>
 
-Thalapathy Vijay ne apna 200-crore-per-film stardom chhodkar jo gamble khela, usne unhe 2026 mein Chief Minister toh nahi banaya.
+Vijay ne apna film stardom chhodkar jo political gamble khela, uska result 10 May 2026 ko Chief Minister ke roop mein unke oath tak pahunchा. TVK ne 108 seats jeeti; post-poll support ke baad Vijay ne government banayi.
 
-Lekin usne unhe Rajinikanth ya Kamal Haasan ki category mein jaane se bacha liya.
+Ab unke saamne opposition leader ki nahi, governing party ke leader ki zimmedari hai: cabinet coordination, legislative majority ko sambhalna, public services deliver karna, aur Karur tragedy ki accountability ko due process ke saath address karna.
 
-Woh ab Tamil Nadu Assembly ke andar baithe hue ek 15-MLA legislative bloc ke leader hain, jinke peeche state ka lagbhag har paanchva voter khada hai.
-
-Ab Vijay ke liye unki real-life script shuru hui hai—aur isme koi scriptwriter ya retake nahi hai.
-
-Agle paanch saal tak bina movie releases ke, bina mass hero lighting ke, unhe Karur tragedy jaise organizational flaws ko theek karna hoga aur ek serious opposition leader ki tarah sadak par aana hoga.
-
-Agar woh 2031 tak is 20% base ko ek disciplined cadre mein convert kar le gaye, toh Tamil Nadu ki politics hamesha ke liye badal jayegi.
+2031 ka election abhi door hai. TVK ka 34.92% vote share aur 108-seat mandate ek strong starting position hai, lekin long-term political durability governance performance, organisation aur coalition management par depend karegi.
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -3093,17 +2617,17 @@ Agar woh 2031 tak is 20% base ko ek disciplined cadre mein convert kar le gaye, 
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
-1. Thalapathy Vijay: The \$200 Crore Gamble That Shook Tamil Nadu Politics
+1. Thalapathy Vijay: The ₹200 Crore Gamble That Shook Tamil Nadu Politics
 2. Why Vijay Leaving Cinema for Politics Was Never a Failure
 3. Can TVK Break the Dravidian Duopoly by 2031?
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
-- <b>Visual:</b> High-contrast split. On the left: Vijay looking back in sunglasses amidst a roaring crowd of cinema fans. On the right: Vijay in a simple white shirt walking through the gates of the Tamil Nadu Legislative Assembly, with the bold graphic: "20% VOTE SHARE".
+- <b>Visual:</b> High-contrast split. On the left: Vijay looking back in sunglasses amidst a roaring crowd of cinema fans. On the right: Vijay in a simple white shirt walking through the gates of the Tamil Nadu Legislative Assembly, with the bold graphic: "35% VOTE SHARE".
 - <b>Top Badge:</b> "TAMIL NADU POLITICAL DEEP DIVE"
 - <b>Bold Text Overlay:</b> 200 CR GAMBLE`
 });
