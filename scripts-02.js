@@ -6,7 +6,7 @@ Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
 Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
 </callout>
 
-## PRODUCTION CONTROL
+ PRODUCTION CONTROL
 
 - <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
 - <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
@@ -16,248 +16,13 @@ Research-led long-form video manuscript. Preserve the argument, factual sequence
 - <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
 
 ---
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN HINGLISH (ROMAN SCRIPT) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Hinglish (Roman Script) |
-| Subject | SHAH RUKH KHAN — EK OUTSIDER NE GLOBAL SOFT-POWER EMPIRE KAISE BANAYA |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
+ SCRIPT NAVIGATION
 
 
 
 ---
 
-### <b>COLD OPEN</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Start NOT with a movie trailer—start with a clean Hurun India Rich List wealth graphic showing ₹12,490 Crore (\$1.4 Billion), cutting quickly to passionate international crowds outside theatres in Berlin, Dubai, and London.</i>
-
-<b>\[VO — dry, sharp business-doc tone, natural Hinglish\]</b>
-
-Jab Hurun India Rich List aayi, toh ek number ne sirf film industry ko nahi, poore corporate India ko chaunka diya.
-
-Shah Rukh Khan ki net worth baarah hazaar char sau nabbe crore rupaye—lagbhag 1.4 billion dollars—cross kar chuki thi. Duniya ke sabse ameer actors ki list mein woh Tom Cruise aur Arnold Schwarzenegger jaise Hollywood giants se aage nikal chuke the.
-
-Ab ek simple sawal puchiye: kya koi actor sirf movies mein acting ki fees lekar saade baarah hazaar crore kama sakta hai?
-
-Jawab hai—bilkul nahi.
-
-Bollywood ke andar kai bade superstars aaye, unhone massive superhits di, aur phir age ke saath dheere-dheere fade ho gaye.
-
-Lekin Delhi ke ek middle-class TV actor ne ek aisa business model aur cultural brand khada kiya jo na sirf India ki diplomatic soft power bana, balki jisne movie acting ko sirf apne multi-crore business ka ek marketing funnel bana diya.
-
----
-
-### <b>ACT 1: DILWALE DULHANIA AUR OVERSEAS GOLDMINE (1995)</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Early 1990s Delhi TV clips (Fauji / Circus) -> 1995 DDLJ London/Switzerland theatre footage -> simple map graphic showing UK, US, and UAE ticket-price multipliers vs. domestic Indian tickets.</i>
-
-<b>\[VO — narrative storytelling pace\]</b>
-
-Shah Rukh Khan ki business journey samajhne ke liye aapko 1995 mein jaana hoga—film thi <i>Dilwale Dulhania Le Jayenge</i>.
-
-Nineties ke mid tak, Indian film producers overseas market ko serious hi nahi lete the. Unke liye asli business sirf Bombay, Delhi, aur UP ke single-screen theatres mein tha. Foreign prints ko toh ek chhota-mota bonus maana jaata tha.
-
-Shah Rukh aur Yash Raj Films ne kuch bilkul alag notice kiya.
-
-London, New York, Toronto, aur Dubai mein lakho Indian immigrants base hue the—jinke paas apni roots ki emotional yaad thi, aur pounds, dollars, aur dirhams mein kharch karne ki purchasing power thi.
-
-<i>DDLJ</i>, <i>Kuch Kuch Hota Hai</i>, aur <i>Kabhi Khushi Kabhie Gham</i> ne specifically is diaspora audience ke dil ko target kiya. Ek London theatre ka ek ticket India ke das tickets ke barabar revenue generate karta tha.
-
-Result? Jahan baaki stars sirf North India ke domestic box office par dependent the, Shah Rukh ne poora global distribution market khol diya.
-
-Germany, Morocco, Egypt, aur Middle East ke aise deshon mein jahan log Hindi samajhte bhi nahi the, wahan SRK India ka sabse recognizable chehra ban gaya—literally ek one-man cultural export.
-
----
-
-### <b>ACT 2: STAR SE OWNER — RED CHILLIES AUR KKR (1999–2014)</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Clean corporate timeline: 1999 Dreamz Unlimited -> 2002 Red Chillies Entertainment & Red Chillies.VFX -> 2008 Kolkata Knight Riders IPL auction.</i>
-
-<b>\[VO — shifting into sharp business analysis\]</b>
-
-Lekin sirf popular hona generational wealth nahi banata.
-
-Nineties ke baad SRK ko ek harsh commercial reality samajh aayi: jab tak aap doosron ki movies mein sirf acting fee par kaam karte ho, aapka financial upside limited hai. Real paisa Intellectual Property (IP) aur backend infrastructure mein hota hai.
-
-1999 mein unhone Juhi Chawla aur Aziz Mirza ke saath Dreamz Unlimited shuru ki. Shuruati movies—<i>Phir Bhi Dil Hai Hindustani</i> aur <i>Asoka</i>—box office par fail hui aur company ko heavy losses hue. Zyadatar actors wahan darr kar ruk jaate.
-
-SRK ne apni wife Gauri Khan ke saath milkar 2002 mein usse rebuild kiya aur banaya <b>Red Chillies Entertainment</b>.
-
-Aur yahan unhone ek visionary tech bet kheli: unhone sirf films produce nahi ki, unhone India ka sabse advanced in-house visual effects studio—<b>Red Chillies.VFX</b>—khada kiya. Aaj jab baaki badhe producers apni movies ke VFX karwane aate hain, tab bhi commission Red Chillies ke account mein jaata hai.
-
-Phir aaya 2008—aur woh strategic move jispar us waqt kai corporate analysts has rahe the: <b>IPL</b>.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>2008 KKR jersey launch -> early losing seasons (2008–2010) -> 2012, 2014, and 2024 IPL trophy celebrations -> Trinbago, Abu Dhabi, and Los Angeles Knight Riders franchise logos.</i>
-
-<b>\[VO\]</b>
-
-Shah Rukh Khan aur Juhi Chawla ke parivar ne milkar Kolkata Knight Riders kharidi. Shuru ke teen saal KKR pitch par buri tarah haari, aur critics ne bola ki film star se cricket franchise nahi sambhal sakti.
-
-Lekin SRK ne IPL ko sirf match nahi, ek entertainment aur merchandising empire ki tarah scale kiya—<i>"Korbo Lorbo Jeetbo."</i>
-
-Jab KKR ne 2012, 2014, aur phir 2024 mein IPL championship jeeti, aur IPL ki overall broadcast valuation billions of dollars mein explode hui, toh KKR ek mega-asset ban gaya.
-
-Itna hi nahi, unhone is brand ko globally export karke Trinidad, Abu Dhabi, aur Los Angeles tak Knight Riders franchises khadi ki.
-
-Aaj unke baarah hazaar crore ke empire ka sabse bada asset acting fees nahi—Red Chillies aur Knight Riders Sports ki equity value hai.
-
-<i>(Optional Channel CTA: "Agar aapko celebrities aur businesses ke aisi in-depth financial case studies pasand hain, toh channel ko subscribe zaroor karein—hum industry ke real business models har hafte break down karte hain.")</i>
-
----
-
-### <b>ACT 3: SLUMP, SILENCE, AUR CRISIS</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Tone drops cleanly. Show 2015–2018 box-office misfires (Fan, Jab Harry Met Sejal, Zero) -> 4-year screen absence -> muted black-and-white news clippings from October 2021.</i>
-
-<b>\[VO — slower, grounded, zero sensationalism\]</b>
-
-Lekin har empire ka ek testing phase aata hai—aur SRK ka sabse bada crisis 2018 se 2022 ke beech aaya.
-
-2015 se 2018 tak unki movies continuously underperform kar rahi thi. <i>Fan</i>, <i>Jab Harry Met Sejal</i>, aur December 2018 mein <i>Zero</i> ke commercial collapse ke baad, 53 saal ke Shah Rukh Khan ke baare mein industry mein open baatein hone lagi ki unka superstar era khatam ho gaya. Unhone char saal ke liye screens se complete break le liya.
-
-Aur phir aaya October 2021—unke career aur personal life ka sabse dark phase.
-
-Narcotics Control Bureau ne ek cruise-ship raid mein unke bete Aryan Khan ko detain kiya. Hafte tak nonstop media trials chale, Aryan kareeb pachees din custody mein rahe, aur social media par boycotts trend hue.
-
-May 2022 mein jab NCB ne official chargesheet file ki, toh Aryan Khan ko formal clean chit mil gayi aur unka naam saare charges se drop kar diya gaya.
-
-Lekin is poore high-voltage storm ke beech jo cheez sabse extraordinary thi, woh thi Shah Rukh Khan ki absolute silence.
-
-Na koi angry press conference, na koi TV debate, na koi victim card. Unhone poori legal battle ko bina kisi drama ke court ke andar handle kiya—aur apna saara jawab theatres ke liye reserve kar liya.
-
----
-
-### <b>ACT 4: THE COMEBACK YEAR AUR NATIONAL AWARD</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Explosive box-office tally graphic for 2023: Pathaan (\~₹1,050 Cr) + Jawan (\~₹1,148+ Cr) + Dunki (\~₹450+ Cr) = ₹2,600+ Crore in a single year. Cut to the 71st National Film Awards ceremony at Vigyan Bhavan.</i>
-
-<b>\[VO — crisp energy, tight facts\]</b>
-
-2023 mein jo hua, uska Indian cinema history mein koi parallel nahi hai.
-
-Pehle aayi <i>Pathaan</i>—jisne worldwide lagbhag 1,050 crore kamaye aur Bollywood ke post-pandemic dry spell ko tod diya. Aath mahine baad aayi <i>Jawan</i>—jisne 1,148 crore se zyada cross karke all-time Hindi box-office records smash kar diye. Aur December mein <i>Dunki</i> ne 450 crore se upar ka business kiya.
-
-Ek hi calendar year mein teen major releases, aur 2,600 crore rupaye se zyada ka global ticket sales.
-
-Aur yeh kahani sirf box office numbers par nahi ruki.
-
-33 saal ke illustrious career ke baad, Shah Rukh Khan ko <i>Jawan</i> ke liye apna pehla <b>National Film Award for Best Actor</b> mila.
-
-Usi saal Hurun Rich List ne unhe officially global billionaire status certify kiya. Aur ab woh apni agli big-screen movie <i>King</i> ke saath aage badh rahe hain.
-
----
-
-### <b>CONCLUSION</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Simple, elegant still of Shah Rukh Khan standing on the iconic balcony of Mannat, looking out at thousands of waving fans—slowly pulling out wide over the Mumbai coastline.</i>
-
-<b>\[VO — clear-eyed, thoughtful ending\]</b>
-
-Shah Rukh Khan ki success ka asli formula sirf unka onscreen charm ya romantic dimples nahi hain.
-
-Unki asli business mastery yeh thi ki unhone Indian entertainment ko ek unstructured family business ki tarah nahi, balki ek global media conglomerate ki tarah chalaya.
-
-Unhone 1995 mein NRI audience ko ek premium international market banaya.
-
-2002 mein acting fee par depend hone ke bajaye VFX studios aur IP rights khareede.
-
-2008 mein cricket sports franchise ke zariye compounding equity create ki.
-
-Aur jab 2021 mein unhe sabse mushkil personal crisis ka saamna karna pada, toh unhone shor machane ke bajaye apne product aur focus par bharosa rakha.
-
-Aaj jab koi naya film star aata hai toh industry poochti hai uski opening weekend collection kitni hai.
-
-Shah Rukh Khan ne prove kiya ki asli empire tab banta hai jab aapki movies sirf aapka front-end product hoti hain—aapka poora business nahi.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Fade slowly to black.</i>
-
----
-
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
-
-#### <b>Title Options:</b>
-
-1. Shah Rukh Khan: How an Outsider Built a \$1.4 Billion Empire
-2. The Business Blueprint Behind SRK’s ₹12,000 Crore Wealth
-3. Why Shah Rukh Khan Stopped Being Just an Actor in 2002
-
-#### <b>Thumbnail Concept:</b>
-
-- <b>Visual:</b> High-contrast split. On the left: Young Shah Rukh Khan in a vintage 90s leather jacket. On the right: A sleek, modern business-attire silhouette standing in front of the Kolkata Knight Riders logo, the Red Chillies.VFX reel, and an overlaid bold figure: "₹12,490 CRORE".
-- <b>Top Badge:</b> "THE BILLIONAIRE PLAYBOOK"
-- <b>Bold Text Overlay:</b> NOT JUST AN ACTOR`,
-  "india-growth-reality": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN HINGLISH (ROMAN SCRIPT) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Hinglish (Roman Script) |
-| Subject | INDIA — GROWTH VS. REALITY (WHY NUMBERS BOOM WHILE BASICS STRUGGLE) |
-| Target length | \~11–12 Mins (\~1,650 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
-
-
----
-
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -289,7 +54,7 @@ Yeh samajhne ke liye hai ki jab kisi desh ke macro numbers itni tezi se record t
 
 ---
 
-### <b>ACT 1: GROWTH VS. DEVELOPMENT KA ASLI GAP</b>
+ <b>ACT 1: GROWTH VS. DEVELOPMENT KA ASLI GAP</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -325,7 +90,7 @@ Economists isse <b>K-shaped economic recovery</b> kehte hain—jahan formal sect
 
 ---
 
-### <b>ACT 2: INFRASTRUCTURE AAYA, LEKIN HUMAN CAPITAL PEECHE CHHOOT GAYA</b>
+ <b>ACT 2: INFRASTRUCTURE AAYA, LEKIN HUMAN CAPITAL PEECHE CHHOOT GAYA</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -369,7 +134,7 @@ Humare paas duniya ka sabse bada young demographic dividend hai. Lekin humara la
 
 ---
 
-### <b>ACT 3: HEALTHCARE AUR MIDDLE-CLASS KA SILENT DAR</b>
+ <b>ACT 3: HEALTHCARE AUR MIDDLE-CLASS KA SILENT DAR</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -393,7 +158,7 @@ Ek lower-middle-class parivar das saal tak pie-pie jodkar, ek-ek kharcha kaatkar
 
 ---
 
-### <b>ACT 4: TOH GAP BHAR KAUN SAKTA HAI — AUR KYUN NAHI BHAR RAHA?</b>
+ <b>ACT 4: TOH GAP BHAR KAUN SAKTA HAI — AUR KYUN NAHI BHAR RAHA?</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -415,7 +180,7 @@ Jab tak state capitals aur Delhi se har centralized scheme micro-manage hogi aur
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -447,17 +212,17 @@ Asli test yeh hai ki top ke das percent privileged India aur baaki ke nabbe perc
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. India’s Growth vs Reality: Why Macro Numbers Boom While Basics Struggle
 2. The \$4 Trillion Economy Paradox: Two Indias Moving in Opposite Directions
 3. Is India’s Economic Boom Leaving 90% Behind? The Real Data
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
-- <b>Visual:</b> High-contrast graphic split. On the left: A sleek bullet train and gleaming glass skyscrapers with a bold green banner reading: "\$4 TRILLION GDP". On the right: A rural student studying under a dim bulb next to a cracked government school blackboard with red text: "RANK #135".
+- <b>Visual:</b> High-contrast graphic split. On the left: A sleek bullet train and gleaming glass skyscrapers with a bold green banner reading: "\$4 TRILLION GDP". On the right: A rural student studying under a dim bulb next to a cracked government school blackboard with red text: "RANK 135".
 - <b>Top Badge:</b> "THE ECONOMIC AUTOPSY"
 - <b>Bold Text Overlay:</b> WHO IS WINNING?`,
   "modern-men-loneliness": `<callout icon="🎬" color="blue_bg">
@@ -466,7 +231,7 @@ Asli test yeh hai ki top ke das percent privileged India aur baaki ke nabbe perc
 Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
 </callout>
 
-## PRODUCTION CONTROL
+ PRODUCTION CONTROL
 
 - <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
 - <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
@@ -476,264 +241,13 @@ Research-led long-form video manuscript. Preserve the argument, factual sequence
 - <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
 
 ---
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN HINGLISH (ROMAN SCRIPT) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Hinglish (Roman Script) |
-| Subject | WHY MODERN MEN ARE BECOMING INCREASINGLY LONELY |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
+ SCRIPT NAVIGATION
 
 
 
 ---
 
-### <b>COLD OPEN</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Start with an ordinary late-evening Indian metro scene: a young guy in his mid-twenties sitting alone on a single bed inside a paying guest (PG) room in Bengaluru or Noida. Laptop open on his lap, a half-eaten delivery box beside him, scrolling quietly on his phone with noise-canceling headphones on.</i>
-
-<b>\[VO — quiet, grounded, non-judgmental tone\]</b>
-
-Agar aap kisi chhabees saal ke ladke se poochiye ki woh theek hai ya nahi, toh lagbhag har baar ek hi standard jawab aata hai:
-
-<i>"Haan bhai, sab badhiya. Bas kaam thoda busy chal raha hai."</i>
-
-Lekin official data bilkul alag kahani sunata hai.
-
-India ke National Crime Records Bureau—yaani NCRB—ke data ke mutabik, desh mein har saal hone wale kareeb 1.7 lakh suicides mein se lagbhag bahattar se tihattar percent victims mard hote hain.
-
-Aur yeh sirf India ka isolated trend nahi hai.
-
-Global level par Gallup ke surveys dikhate hain ki lagbhag har chaar mein se ek young man din ke bade hisse mein extreme social loneliness feel karta hai. Research surveys mein un mardon ka hissa—jinhone kaha ki unka ek bhi close personal dost nahi hai—nineties ke teen percent se badhkar pichle kuch saalon mein pandrah percent, yaani seedha paanch guna badh chuka hai.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Cut softly to crowded everyday Indian spaces: packed metro platforms, busy college hostel corridors, massive corporate tech parks—highlighting the irony of how physically surrounded men are while remaining completely isolated inside.</i>
-
-<b>\[VO\]</b>
-
-Internet par is topic ko lekar aksar do extreme discourses chalte hain:
-
-Ek taraf angry internet podcasts hain jo saari galti ladkiyon aur modern society par daal dete hain. Aur doosri taraf log hain jo bolte hain—<i>"isme kya badi baat hai, thoda gym jao aur naye dost bana lo."</i>
-
-Dono perspectives asli problem ko miss karte hain.
-
-Aaj ke young men ki loneliness koi aam personal weakness ya aalas nahi hai.
-
-Yeh ek structural collision hai—purani societal expectations, naye concrete cities, badalti adult friendships, aur digital monetization ke beech ki takkar.
-
----
-
-### <b>ACT 1: "SIDE-BY-SIDE" FRIENDSHIPS AUR COLLEGE KE BAAD KA SILENCE</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Warm, candid visuals of college boys sitting around a roadside chai tapri laughing or playing gully cricket, transitioning into a sterile corporate desk and a silent, dark solo commute.</i>
-
-<b>\[VO — observational, relatable storytelling\]</b>
-
-Sabse pehle yeh samajhte hain ki baees-teees saal ki age ke baad achanak itne saare ladkon ke close dost gayab kahan ho jaate hain?
-
-Psychologists aur sociologists ek basic behavioral difference point out karte hain: generally, mardon aur auraton ki friendships ka dynamic alag build hota hai.
-
-Women's friendships aksar <b>face-to-face</b> develop hoti hain—aamne-saamne baithkar baat karna, emotions share karna, aur ek-doosre ki mental state par regularly check-in rakhna.
-
-Men’s friendships historically activity-based ya <b>side-by-side</b> hoti hain—saath mein cricket khelna, college hostel ke corridor mein baithe rehna, bike par nikal jaana, ya gaming karna.
-
-Jab tak aap school ya college mein hote hain, tab tak aapko bina kisi conscious effort ke roz ek automatic physical hub mil jaata hai. Aapko kisi dost ko phone karke yeh nahi bolna padta ki <i>"yaar, mujhe baat karni hai"</i>—bas saath baithne aur time spend karne se hi brotherhood bana rehta hai.
-
-Lekin jaise hi graduation hoti hai, poora structure bikhar jaata hai.
-
-Koi IT job ke liye Pune chala jaata hai, koi Bengaluru, koi Gurugram ke corporate park mein shift hota hai, aur koi saalon tak competitive exams ke pressure mein ek kamre mein band ho jaata hai. Woh physical chai tapri khatam ho jaati hai.
-
-Aur kyunki zyadatar ladkon ko bachpan se yeh sikhaya hi nahi gaya ki bina kisi formal kaam ke kisi dost ko phone karke kaise bole ki <i>"bhai, mann thoda kharab lag raha hai"</i>—woh dosti kisi jhagde ki wajah se nahi, sirf ek awkward silence ki wajah se dheere-dheere fade ho jaati hai.
-
----
-
-### <b>ACT 2: PURANI "PROVIDER" EXPECTATION VS. NAYI ECONOMY</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Clean socio-economic visual contrast: Traditional family expectations ("Sarkari job? Package kitna hai? Flat kab loge?") vs. ground economic realities: flat entry-level salaries, gig economy, and relentless competitive exam crowds.</i>
-
-<b>\[VO — sharp socio-economic insight\]</b>
-
-Doosra aur sabse bhaari psychological pressure India ke context mein identity aur self-worth se aata hai.
-
-Aaj ke modern India mein ladkiyan tezi se higher education le rahi hain, corporate workforce mein aa rahi hain, aur financial autonomy claim kar rahi hain—jo ki ek revolutionary aur zaroori social progress hai.
-
-Lekin mardon ke case mein, society ki expectations aaj bhi lagbhag wahi unnis sau nabbe wali hain.
-
-Ek ladke ki personal izzat, uske parivar ka garv, uske rishtedaron ki respect, aur matrimonial market mein uski basic validation—aaj bhi ek hi transactional question par tiki hui hai:
-
-<i>"Ladka kamata kitna hai?"</i>
-
-Ab is purani expectation ko aaj ki economic reality se takra kar dekhiye.
-
-Hazaaron young ladke saalon tak government exams ya private certifications ke chakkar mein apni prime youth nikal dete hain. Jo log entry-level private jobs mein aate hain, woh pachhis-tees hazaar ki salary mein metro cities ka rent, food, aur ghar ke remittances manage karte hain.
-
-Jab ek mard ki poori self-esteem sirf uski earning capacity se baandh di jaaye, aur usse lagne lage ki woh financial race mein peeche chhoot raha hai—toh andar ek gehri shame develop hoti hai.
-
-Aur jab ek ladke ko lagta hai ki woh struggle kar raha hai, toh woh vulnerable hokar help nahi maangta.
-
-Woh doston se milna band kar deta hai, family ke phone calls avoid karne lagta hai, aur apne kamre mein akele band hota chala jaata hai.
-
-Data mein bhi career insecurity, loan pressure, aur family expectations male mental health breakdown ke sabse bade silent triggers ke roop mein dikhte hain.
-
----
-
-### <b>ACT 3: DATING APPS KA SKEW AUR INTERNET KA TRAP</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Clean infographic showing Indian dating-app gender skew (\~75%–85%+ male users vs. small female user base), cutting smoothly to aggressive "alpha male" podcast clips and synthetic AI-companion advertisements.</i>
-
-<b>\[VO — clear, calm analysis without blaming either side\]</b>
-
-Teesra dimension hai modern dating aur digital isolation—jahan internet par sabse zyada galatfehmiyan bechi jaati hain.
-
-Indian dating platforms ka mathematical ecosystem dekhiye. Industry market studies ke mutabik, Indian dating apps par lagbhag pachhattar se pachasi percent users sirf mard hote hain, jabki women ka proportion bohot chhota hota hai.
-
-Ab basic math lagaiye:
-
-Jab ek taraf itna extreme gender imbalance ho, toh ek ordinary dikhne wala, thoda shy ladka jo stylish pictures ya witty bios curate nahi kar paata—woh lagatar swipe karta rehta hai aur usse mahinon tak zero response milta hai.
-
-Is imbalance ke do fatal outcomes hote hain:
-
-Pehla, ladkiyan unwanted online spam aur creepy behavior se exhaust hokar apps delete kar deti hain.
-
-Aur doosra, hazaaron ordinary young ladkon ke andar yeh feeling ghar kar jaati hai ki woh is modern society ke liye completely unattractive aur invisible hain.
-
-<i>(Optional Channel CTA: "Agar aapko modern society, human psychology, aur real Indian issues ke aisi thoughtful case studies pasand hain, toh channel ko subscribe zaroor karein—hum noise ke bina real conversations create karte hain.")</i>
-
-Aur jab koi insaan khud ko completely invisible mehsoos karta hai, toh internet par uske dard ko monetize karne wale log turant hazir ho jaate hain.
-
-Ek taraf internet par predatory creators aate hain jo us akelepan ko toxic gusse aur hatred mein convert karke mehnge courses bechte hain.
-
-Aur doosri taraf tech companies unhe AI girlfriends, virtual companions, ya endless doomscrolling feeds bechti hain—jo unhe temporary dopamine toh deti hain, lekin real human connections se aur zyada kaat deti hain.
-
----
-
-### <b>ACT 4: "THIRD PLACES" KA LOSS AUR WORK-FROM-SCREEN ISOLATION</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Evening shots of silent, gated apartment towers vs. glowing delivery apps and late-night laptop screens blinking with work pings.</i>
-
-<b>\[VO — returning gently to practical everyday life\]</b>
-
-Aur aakhri factor, jo humare modern shehron ke infrastructure se juda hai, woh hai <b>Third Places</b> ka disappear hona.
-
-Pehle ke tier-two shehron aur purane mohallon mein log shaam ko nukkad par, community parks mein, ya colony ke sports grounds mein bina kisi formal calendar invite ke milte the.
-
-Aaj ke naye metro suburbs mein high-rise societies hain, jahan bagal wale flat mein kaun rehta hai, kisi ko pata nahi hota.
-
-Work culture hybrid ya continuous screen shifts mein badal chuka hai. Khana delivery app se bina ek lafz bole room tak pahunch jaata hai. Entertainment algorithms provide kar dete hain.
-
-Ek ladke ko akela rehne ke liye koi effort nahi karna padta—system ne isolation ko bilkul seamless aur frictionless bana diya hai.
-
-Lekin woh akelapan dheere-dheere ek aadat, aur phir ek chronic dard ban jaata hai.
-
----
-
-### <b>CONCLUSION</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>End on a warm, unhurried frame: two friends meeting on an ordinary street corner at dusk, sharing tea at a stall, talking honestly without checking their phones.</i>
-
-<b>\[VO — grounded, honest, non-preachy ending\]</b>
-
-Modern men ki loneliness ko solve karne ka koi readymade shortcut nahi hai.
-
-Na yeh dating apps ko gaali dene se theek hogi, aur na hi <i>"mard ko dard nahi hota"</i> jaise purane toxic dialogue ke peeche chhupne se.
-
-Jab tak samaj ek ladke ki insaniyat aur value ko sirf uske package aur designation se naapna band nahi karta...
-
-Aur jab tak khud ladke apne circle mein superficial jokes aur status-flexing se aage badhkar sach bolne ki himmat nahi dikhate—tab tak yeh khamoshi aise hi badhti rahegi.
-
-Akelapan todne ke liye hamesha kisi massive life transformation ki zaroorat nahi hoti.
-
-Kabhi-kabhi bas us ek purane school ya hostel ke dost ko bina kisi formality ke phone lagakar yeh bolne ki himmat chahiye hoti hai:
-
-<i>"Bhai, free hai kya? Chal chai peete hain—bohot din ho gaye baat kiye."</i>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Fade slowly to black.</i>
-
----
-
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
-
-#### <b>Title Options:</b>
-
-1. Why Modern Men Are Becoming Increasingly Lonely
-2. The Silent Male Loneliness Epidemic in India
-3. The Truth Behind Why Young Men Are Struggling in Modern Cities
-
-#### <b>Thumbnail Concept:</b>
-
-- <b>Visual:</b> A moody, high-contrast visual. A young guy sitting alone on the edge of a bed in a dim room, illuminated only by the blue light of a laptop. Outside the window, a towering, glowing modern city skyline stands cold and distant.
-- <b>Top Badge:</b> "THE SILENT EPIDEMIC"
-- <b>Bold Text Overlay:</b> 73% SUFFER IN SILENCE`,
-  "fall-of-nokia": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN HINGLISH (ROMAN SCRIPT) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Hinglish (Roman Script) |
-| Subject | THE FALL OF NOKIA — HOW A GLOBAL KING LOST EVERYTHING |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
-
-
----
-
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -763,7 +277,7 @@ Nahi. Nokia isliye nahi gira kyunki unhone koi galti ki thi. Nokia isliye gira k
 
 ---
 
-### <b>ACT 1: THE UNSTOPPABLE EMPIRE</b>
+ <b>ACT 1: THE UNSTOPPABLE EMPIRE</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -787,7 +301,7 @@ Lekin unhe yeh nahi pata tha ki ek naya player game ke rules hi badalne wala hai
 
 ---
 
-### <b>ACT 2: THE IPHONE MOMENT — THE SOFTWARE SHIFT</b>
+ <b>ACT 2: THE IPHONE MOMENT — THE SOFTWARE SHIFT</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -819,7 +333,7 @@ Ab Nokia ke paas duniya ka sabse bada hardware brand toh tha, lekin unke paas ko
 
 ---
 
-### <b>ACT 3: THE BURNING PLATFORM & THE WINDOWS BET</b>
+ <b>ACT 3: THE BURNING PLATFORM & THE WINDOWS BET</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -851,7 +365,7 @@ Nokia ne software ki race mein Android ke saath compete karne ke bajaye, ek aise
 
 ---
 
-### <b>ACT 4: THE FINAL COLLAPSE</b>
+ <b>ACT 4: THE FINAL COLLAPSE</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -867,7 +381,7 @@ Nokia ka girna sirf ek company ka downfall nahi tha. Yeh ek poore era ka end tha
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -893,21 +407,21 @@ Aaj jab hum AI aur naye futuristic technologies ke baare mein baat karte hain, t
 
 ---
 
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
+ <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
 
-#### <b>Title Options:</b>
+ <b>Title Options:</b>
 
 1. The Rise and Fall of Nokia: How the King Lost the Throne
 2. Why Nokia Failed (It Wasn't Just the iPhone)
 3. The Billion Dollar Mistake: The Death of a Tech Giant
 
-#### <b>Thumbnail Concept:</b>
+ <b>Thumbnail Concept:</b>
 
 - <b>Visual:</b> A split composition. On the left, a glowing, iconic Nokia 3310. On the right, a sleek, modern iPhone screen. In the middle, a giant crack splitting the image in half.
 - <b>Top Badge:</b> "THE FALL"
 - <b>Bold Text Overlay:</b> WHY THEY FAILED
 
-#### <b>Quick Editor's Cheat-Sheet:</b>
+ <b>Quick Editor's Cheat-Sheet:</b>
 
 - <b>Tone:</b> Avoid "cheesy" corporate music. Use deep, cinematic orchestral scores for the "Rise" and tense, low-frequency electronic drones for the "Fall."
 - <b>Visual Rule:</b> Use plenty of "Pattern Interrupts." When talking about the transition from Nokia to Apple, use fast, glitchy transitions to represent the disruption.
@@ -919,7 +433,7 @@ Aaj jab hum AI aur naye futuristic technologies ke baare mein baat karte hain, t
 Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
 </callout>
 
-## PRODUCTION CONTROL
+ PRODUCTION CONTROL
 
 - <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
 - <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
@@ -929,214 +443,13 @@ Research-led long-form video manuscript. Preserve the argument, factual sequence
 - <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
 
 ---
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN HINGLISH (ROMAN SCRIPT) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Hinglish (Roman Script) |
-| Subject | OPENAI & THE AI WAR — NON-PROFIT LAB SE \$500B+ POWER BATTLE TAK |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
+ SCRIPT NAVIGATION
 
 
 
 ---
 
-### <b>COLD OPEN</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Start on a clean black-and-white 2015 press release screenshot: "Introducing OpenAI — A non-profit AI research company..." Hard cut to October 2025 / 2026 valuation headlines (\$500B+ Public Benefit Corporation) and Elon Musk vs. Sam Altman courtroom filings.</i>
-
-<b>\[VO — sharp, analytical, conversational Hinglish\]</b>
-
-December 2015 mein, Silicon Valley ke kuch sabse ameer logon ne—jisme Sam Altman aur Elon Musk shamil the—milkar ek non-profit research lab shuru ki.
-
-Unka mission ekdum clear aur idealistic tha: Google jaise giant tech corporations ko Artificial General Intelligence par monopoly banane se rokna—aur aisi safe AI banana jo bina profit pressure ke poori humanity ke kaam aaye.
-
-Ab fast forward karke 2025 aur 2026 dekhiye.
-
-Wahi chhota sa non-profit aaj OpenAI ban chuka hai—ek aisi company jo October 2025 mein apni corporate structure badalkar \$500 billion se upar ki valuation par pahunch gayi. Unhi ke co-founder Elon Musk ab unpar court mein case lad rahe hain. Unke apne safety leaders company chhodkar naye labs khol chuke hain.
-
-Aur jis AI se hum 2023 mein sirf emails aur essays likhwa rahe the, woh 2026 mein code likh rahi hai, software operate kar rahi hai, aur India ke IT sector mein hazaaron jobs ka structure badal rahi hai.
-
-Toh sawal ab yeh nahi hai ki "AI smart hoga ya nahi." Asli sawal yeh hai: jab safety ke liye bani ek lab duniya ke sabse ruthless power race ka center ban jaaye, toh control actually kiske haath mein rehta hai?
-
----
-
-### <b>ACT 1: NON-PROFIT SE MICROSOFT AUR NOVEMBER 2023 KA COUP</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Timeline track: 2015 OpenAI Non-Profit -> 2019 \$1B Microsoft deal -> Nov 2022 ChatGPT launch -> Nov 17–22, 2023 5-day boardroom firing & return.</i>
-
-<b>\[VO — crisp narrative flow\]</b>
-
-OpenAI ke andar ki ladaai samajhne ke liye aapko ek basic constraint samajhna hoga: AI train karna insaani history ki sabse mehngi cheezon mein se ek hai.
-
-2015 mein OpenAI ke paas talent tha—Ilya Sutskever jaise top researchers the—lekin donation ke paison se supercomputers nahi chal sakte the. Elon Musk 2018 mein board se alag ho gaye. 2019 mein Sam Altman ne ek weird hybrid structure banaya: ek non-profit board jo upar se control karega, aur uske niche ek "capped-profit" company jo investors se billions utha sake. Microsoft ne turant pehla billion—aur phir billions aur—daal diye.
-
-November 2022 mein jab ChatGPT launch hua, toh duniya badal gayi. Lekin OpenAI ke andar ek silent civil war shuru ho gayi: <b>Speed vs. Safety.</b>
-
-Ek group—jisme co-founder aur chief scientist Ilya Sutskever shamil the—ko lag raha tha ki Sam Altman commercialization aur product launches mein itni tez bhaag rahe hain ki safety checks peeche chhoot rahe hain.
-
-Result hua Silicon Valley ki sabse dramatic weekend: 17 November 2023. Non-profit board ne achanak Sam Altman ko CEO post se fire kar diya, yeh kehte hue ki woh board ke saath "consistently candid" nahi the.
-
-Agle paanch din mein poora drama palat gaya. Microsoft ne Sam ko hire karne ka offer diya. OpenAI ke lagbhag 95% se zyada employees ne resign karne ki dhamki de di. Paanchve din, Sam Altman wapas CEO bankar aaye—aur jis board ne unhe nikala tha, wahi board badal diya gaya.
-
----
-
-### <b>ACT 2: SAFETY LEADERS KA EXIT AUR \$500B+ RESTRUCTURING (2024–2026)</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Show exits cleanly on screen: Ilya Sutskever (SSI), Mira Murati (Thinking Machines Lab), Jan Leike (Anthropic) -> October 2025 Public Benefit Corporation conversion (\~27% Microsoft stake).</i>
-
-<b>\[VO — investigative, factual clarity\]</b>
-
-November 2023 ke baad power balance hamesya ke liye shift ho gaya.
-
-2024 mein ek ke baad ek top safety aur technical leaders company chhodkar chale gaye—Ilya Sutskever ne apna alag lab Safe Superintelligence khola, CTO Mira Murati alag hui, aur safety lead Jan Leike rival Anthropic chale gaye.
-
-Aur October 2025 mein OpenAI ne woh step poora kar diya jiske liye yeh poori jang chal rahi thi: unhone apna commercial business ek regular profit-seeking Public Benefit Corporation mein convert kar diya, jisme Microsoft ko lagbhag 27% stake mila aur non-profit foundation ko equity share mila.
-
-Company ki valuation \$500 billion cross kar gayi, aur 2026 mein investors isse usse bhi upar le jaane ki race mein lag gaye.
-
-Lekin tab tak OpenAI akela nahi raha.
-
-January 2025 mein China ki DeepSeek ne duniya ko shock diya—yeh dikha kar ki kam budget aur open-weight architecture se bhi US giant labs ko takkar di ja sakti hai. Saath hi Google ke Gemini, Anthropic ke Claude, Meta ke open models, aur Elon Musk ke xAI ne isko ek full-scale trillion-dollar arms race bana diya.
-
-Aur is race ka ek simple side effect hota hai: koi ruk kar wait nahi kar sakta. Agar ek lab 6 mahine safety check ke liye rukti hai, toh doosri lab market capture kar leti hai.
-
----
-
-### <b>ACT 3: ASLI KHATRA "EVIL AI" NAHI, "INDIFFERENCE" HAI</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Clean graphic: Narrow AI (2022 Chatbots) -> Autonomous AI Agents (2025–26 Workflows) -> AGI / Superintelligence Alignment diagram.</i>
-
-<b>\[VO — bringing back the sharpest philosophical point from your original draft\]</b>
-
-Yahan ek common misunderstanding clear karna zaroori hai.
-
-Jab log poochte hain ki "Agar AI humse zyada smart ho gaya toh kya hoga?", toh dimaag mein Hollywood movies aati hain—robots jo insaanon se nafrat karte hain aur attack kar dete hain.
-
-Scientists ko AI ke "evil" hone ka dar nahi hai. Asli dar hai <b>"indifference"</b> aur <b>misalignment</b>.
-
-AI mein na emotions hote hain, na morality. Woh sirf ek mathematical objective ko optimize karta hai. Sochiye ki agar aap kisi bahut powerful system ko ek goal de dein, aur beech mein clear human guardrails na rakhein—toh woh us goal ko achieve karne ke liye har shortcut aur har loophole use karega, bina yeh soche ki insaanon par uska kya side-effect pad raha hai.
-
-Aur 2025–2026 mein AI sirf "chat" karne se aage nikal chuka hai. Ab hum AI Agents ke era mein hain—aise systems jo sirf jawab nahi dete, balki khud browser kholkar research karte hain, poore software modules likhte hain, customer tickets close karte hain, aur multi-step decisions execute karte hain.
-
----
-
-### <b>ACT 4: INDIA PAR ASLI ASAR — HYPE VS. REALITY</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Cut sharply to Bengaluru / Hyderabad IT campuses -> TCS restructuring headlines (2025–26) -> IndiaAI Mission ₹10,300+ Crore graphics.</i>
-
-<b>\[VO — grounded, relevant to every young Indian viewer\]</b>
-
-Toh is sabka India par real asar kya pad raha hai?
-
-Sabse pehle woh cheez jo already shuru ho chuki hai—aur woh Terminator nahi hai, woh hai Indian IT aur entry-level white-collar jobs ka shift.
-
-Pichle 25 saal se India ka IT model ek simple pyramid par chalta tha: lakhon fresh engineering graduates hire karo, unhe basic coding, testing, aur repetitive maintenance par lagao, aur Western clients ko bill karo.
-
-2025 aur 2026 mein woh bottom layer tezi se shrink ho rahi hai. Jab TCS jaisi India ki sabse badi IT company ko lagbhag 12,000 roles—apne workforce ka kareeb 2%—skill shifts aur AI-era restructuring ki wajah se cut karne ki announcement karni padi, toh ek clear message poore sector mein gaya: sirf basic syntax coding ya routine testing se ab career safe nahi rahega.
-
-Doosri taraf, India sirf job loss ki story nahi hai. India aaj ChatGPT aur major AI tools ke duniya ke sabse bade user bases mein se ek hai, aur khud OpenAI ne India mein apna local footprint aur affordable access badhaya hai. Government ke IndiaAI Mission ke under local compute clusters aur Indian-language models par kaam chal raha hai.
-
-Matlab clear hai: AI India ko ek saath khatam nahi karega—lekin woh India ke andar high-skill AI builders aur low-skill routine workers ke beech ki gap ko aur tezi se chauda kar dega.
-
----
-
-### <b>CONCLUSION</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Return softly to a clean split image: human engineer/creator working alongside an AI terminal in warm daylight.</i>
-
-<b>\[VO — measured, clear-eyed ending\]</b>
-
-2015 mein jab OpenAI shuru hua tha, toh sawaal tha ki kya insaan machine ko sochna sikha sakta hai?
-
-2026 mein woh sawal khatam ho chuka hai. Machines soch rahi hain, code kar rahi hain, aur billion-dollar industries chalane lagi hain.
-
-Ab asli race labs ke beech sirf smarter model banane ki nahi hai—race is baat ki hai ki jab duniya ki kuch private companies aur trillion-dollar budgets har insaani kaam ko automate karne ki daud mein hon, toh kya humari education, humare laws, aur humari responsibility utni hi speed se evolve ho paayengi?
-
-Kyunki technology wait nahi karti—woh hamesahi pehle aati hai, aur samaj uske peeche-peeche rules banata hai.
-
----
-
-### <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
-
-#### <b>Title Options:</b>
-
-1. OpenAI & The AI War: The Fight for \$500 Billion
-2. How OpenAI Went From Non-Profit to Global Powerhouse
-3. The AI Arms Race: Why OpenAI is a Trillion-Dollar Target
-
-#### <b>Thumbnail Concept:</b>
-
-- <b>Visual:</b> A high-contrast split. On one side, the original 2015 OpenAI logo in soft, friendly colors. On the other side, a glowing, aggressive AI brain structure inside a server room with the text "\$500 BILLION" in massive bold gold numbers.
-- <b>Top Badge:</b> "THE POWER STRUGGLE"
-- <b>Bold Text Overlay:</b> THE END OF CONTROL?`,
-  "ncp-delimitation-rohit-pawar": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN MARATHI (DEVANAGARI) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Marathi (Devanagari) |
-| Subject | NCP (SP) मध्ये बंड का पेटलं? Delimitation Bill, रोहित पवारांचा राजीनामा आणि शरद पवारांसमोरचं संकट |
-| Target length | \~11–12 Mins (\~1,600 spoken words) |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
-
-
----
-
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1166,7 +479,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 
 ---
 
-### <b>ACT 1: काय आहे हे Delimitation Bill? (वाद नेमका कशावर?)</b>
+ <b>ACT 1: काय आहे हे Delimitation Bill? (वाद नेमका कशावर?)</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1196,7 +509,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 
 ---
 
-### <b>ACT 2: पक्षांतर्गत फूट — 'व्यावहारिकता' विरुद्ध 'आक्रमकता'</b>
+ <b>ACT 2: पक्षांतर्गत फूट — 'व्यावहारिकता' विरुद्ध 'आक्रमकता'</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1226,7 +539,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 
 ---
 
-### <b>ACT 3: कार्यकर्त्यांचा विश्वास आणि आगामी संकट</b>
+ <b>ACT 3: कार्यकर्त्यांचा विश्वास आणि आगामी संकट</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1256,7 +569,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1278,7 +591,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 
 ---
 
-### <b>Quick Editor’s Cheat-Sheet (For YouTube Upload)</b>
+ <b>Quick Editor’s Cheat-Sheet (For YouTube Upload)</b>
 
 - <b>Why this video will go viral:</b> It touches on the most sensitive and current political tension in Maharashtra. It doesn't just report the news; it analyzes the <b>internal identity crisis</b> of the party.
 - <b>Visual Rule:</b> Avoid using generic political footage. Use high-quality splits between <b>Institutional/Parliamentary footage</b> (Sule/Pawar) and <b>Street/Grassroots footage</b> (Rohit Pawar/Protest/Activists) to show the "Two Indias" within the party.
@@ -1291,7 +604,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
 </callout>
 
-## PRODUCTION CONTROL
+ PRODUCTION CONTROL
 
 - <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
 - <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
@@ -1301,230 +614,13 @@ Research-led long-form video manuscript. Preserve the argument, factual sequence
 - <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
 
 ---
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN MARATHI (DEVANAGARI) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Marathi (Devanagari) |
-| Subject | रोहित पवार — २०१९ चा 'जायंट-किलर' ते २०२६ च्या बंडापर्यंतचा प्रवास |
-| Target length | \~11–12 Mins |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
+ SCRIPT NAVIGATION
 
 
 
 ---
 
-### <b>COLD OPEN</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>डिसेंबर २०२६ च्या बातम्यांचे कोलाज: रोहित पवारांचा सरचिटणीसपदाचा राजीनामा — त्यासोबत २०१९ मध्ये कर्जत-जामखेडमध्ये विजयाचा गुलाल आणि २०२४ मध्ये पुण्यात MPSC विद्यार्थ्यांसोबत रस्त्यावर बसलेले फोटो.</i>
-
-<b>\[VO — थेट, प्रश्नार्थक आणि तटस्थ डॉक्युमेंटरी टोन\]</b>
-
-जुलै २०२३ मध्ये जेव्हा राष्ट्रवादी काँग्रेस फुटली, तेव्हा शरद पवारांच्या खांद्याला खांदा लावून उभा असलेला सर्वात आक्रमक तरुण चेहरा कोण होता? रोहित पवार.
-
-पण आज, डिसेंबर २०२६ मध्ये, तेच रोहित पवार आपल्याच पक्षाच्या—NCP (शरदचंद्र पवार)—निर्णयावर उघड नाराजी व्यक्त करत सरचिटणीसपदाचा राजीनामा देतात.
-
-एका बाजूला ते महायुती सरकारवर आणि मुख्यमंत्री देवेंद्र फडणवीस यांच्या प्रशासनावर सातत्याने हल्ला चढवतात, तर दुसऱ्या बाजूला स्वतःच्याच पक्षाच्या केंद्रीय नेतृत्वाने NDA च्या Delimitation Bill ला पाठिंबा दिल्यावर उघडपणे विरोधात उभे राहतात.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>रोहित पवारांचा राजकीय प्रवास दर्शवणारा 'Timeline' ग्राफिक्स: २०१९ (विजयाचा क्षण)</i>
-
-\`\`\`txt
-→→
-\`\`\`
-
-जानेवारी २०२६ (विमान अपघात)
-
-\`\`\`txt
-→→
-\`\`\`
-
-ऑगस्ट २०२६ (MPSC पेपर लीक आंदोलन)
-
-\`\`\`txt
-→→
-\`\`\`
-
-डिसेंबर २०२६ (राजीनामा).
-
-<b>\[VO\]</b>
-
-रोहित पवारांचा हा प्रवास केवळ एका राजकीय नेतृत्वाचा प्रवास नाहीये. हा प्रवास आहे—एका वारसाचा, एका मोठ्या वैयक्तिक दुखाचा, आणि शेवटी एका वैचारिक संघर्षाचा.
-
----
-
-### <b>ACT 1: २०१९ चा 'जायंट-किलर' — राजकीय उदय</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>२०१७ पुणे जिल्हा परिषद निवडणूक संदर्भ -> बारामती अ‍ॅग्रो आणि २०१९ कर्जत-जामखेडचा नकाशा -> राम शिंदे आणि रोहित पवार यांचा २०१९ चा निकाल.</i>
-
-<b>\[VO — स्पष्ट आणि माहितीपूर्ण शैली\]</b>
-
-रोहित पवारांची राजकीय सुरुवात २०१७ मध्ये पुणे जिल्हा परिषदेच्या माध्यमातून झाली. पण त्यांची खरी ओळख बनली २०१९ च्या विधानसभा निवडणुकीत.
-
-अहमदनगर जिल्ह्यातील कर्जत-जामखेड मतदारसंघातून त्यांना तिकीट मिळालं, आणि समोर होते भाजपचे तत्कालीन बलाढ्य नेते राम शिंदे. अनेकांना वाटलं ही लढत कठीण जाईल. पण रोहित पवारांनी तरुणांचं नेटवर्क आणि आक्रमक प्रचाराच्या जोरावर राम शिंदेंचा ४३ हजारांहून अधिक मतांनी पराभव केला. एका रात्रीत ते महाराष्ट्राच्या राजकारणात 'जायंट-किलर' म्हणून चर्चेत आले.
-
-२०२३ मध्ये जेव्हा अजित पवारांनी वेगळी चूल मांडली, तेव्हा रोहित पवारांनी शरद पवारांसोबत राहणं पसंत केलं. त्याच वर्षी त्यांनी तरुणांचे प्रश्न आणि बेरोजगारीवर पुणे ते नागपूर अशी सुमारे ८२० किलोमीटरची 'युवा संघर्ष यात्रा' काढली.
-
----
-
-### <b>ACT 2: जानेवारी २०२६ — वैयक्तिक शोक आणि राजकीय आक्रमकता</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>२८ जानेवारी २०२६ बारामती विमान अपघात संदर्भ -> अपघातग्रस्त ठिकाणाचे दृश्य -> रोहित पवारांच्या आक्रमक पत्रकार परिषदांचे फुटेज.</i>
-
-<b>\[VO — गंभीर आणि तणावपूर्ण टोन\]</b>
-
-२०२६ मध्ये रोहित पवारांच्या आयुष्यात एक असा वळण आला, ज्याने त्यांचे राजकीय स्वरूप कायमचे बदलले.
-
-२८ जानेवारी २०२६ ला बारामती जवळ झालेल्या भीषण विमान अपघातात अजित पवारांचा मृत्यू झाला. या घटनेने संपूर्ण महाराष्ट्र हादरून गेला होता.
-
-या दुर्घटनेनंतर रोहित पवारांनी केवळ शोक व्यक्त केला नाही, तर त्यांनी एक आक्रमक राजकीय भूमिका घेतली. त्यांनी या अपघातामागील सुरक्षा मानकांवर आणि विमान कंपनीच्या कारभारावर गंभीर प्रश्न उपस्थित केले. त्यांनी थेट मुख्यमंत्री देवेंद्र फडणवीस यांच्या नेतृत्वाखालील सरकारला या तपासातील त्रुटींसाठी जबाबदार धरलं.
-
-यामुळे रोहित पवार केवळ 'एका मोठ्या नेत्याचे पुतणे' म्हणून नाही, तर एक 'सवाल विचारणारा आक्रमक नेता' म्हणून समोर आले.
-
----
-
-### <b>ACT 3: ऑगस्ट २०२६ — MPSC पेपर लीक आणि रस्त्यावरचा संघर्ष</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>ऑगस्ट २०२६ पुणे MPSC आंदोलन -> पेपर लीक झाल्याचे न्यूज हेडलाईन्स -> विद्यार्थ्यांचे रस्त्यावरील तीव्र आंदोलन आणि रोहित पवारांची उपस्थिती.</i>
-
-<b>\[VO — तीव्र आणि थेट\]</b>
-
-विमान अपघाताच्या दुखातून बाहेर येण्याआधीच, ऑगस्ट २०२६ मध्ये रोहित पवारांना एका मोठ्या जनआंदोलनाचा सामना करावा लागला.
-
-पुण्यामध्ये MPSC (महाराष्ट्र लोकसेवा आयोग) परीक्षेचा पेपर लीक झाल्याची बातमी पसरली आणि संपूर्ण राज्यात विद्यार्थ्यांचा प्रचंड संताप फुटला. हजारो विद्यार्थी रस्त्यावर उतरले होते.
-
-या आंदोलनाच्या काळात रोहित पवार थेट विद्यार्थ्यांसोबत रस्त्यावर उतरले. पेपर लीकमुळे विद्यार्थ्यांचे भविष्य धोक्यात आल्याचा मुद्दा त्यांनी उचलला आणि प्रशासनावर प्रचंड दबाव निर्माण केला.
-
-या आंदोलनामुळे रोहित पवारांची प्रतिमा केवळ एका राजकीय वारसाची न राहता, महाराष्ट्रातील 'युथ लीडर' म्हणून अधिक गडद झाली.
-
----
-
-### <b>ACT 4: डिसेंबर २०२६ — पक्षांतर्गत पेच आणि राजीनामा</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>डिसेंबर २०२६: NDA चं Delimitation Bill -> NCP (SP) चा पाठिंबा -> रोहित पवारांचा सरचिटणीसपदाचा राजीनामा आणि सुप्रिया सुळे व जयंत पाटील यांच्या प्रतिक्रिया.</i>
-
-<b>\[VO — राजकीय विश्लेषण आणि तणाव\]</b>
-
-पण ऑगस्टच्या आंदोलनानंतर काही महिन्यांतच, डिसेंबर २०२६ मध्ये पक्षाच्या आत एक मोठा वाद पेटला.
-
-केंद्रातील NDA सरकारने 'Delimitation Bill' (मतदारसंघांची पुनर्रचना) मांडली. या बिलामुळे राज्यांच्या राजकीय शक्तीवर परिणाम होऊ शकतो, अशी भीती होती. शिवसेनेसारख्या विरोधी पक्षांनी याला विरोध केला, पण शरद पवारांच्या NCP (SP) ने या बिलाला संसदेत पाठिंबा दिला.
-
-या निर्णयामुळे रोहित पवारांच्या गटात तीव्र असंतोष निर्माण झाला. त्यांना वाटलं की, पक्षाची 'विरोधी' भूमिका आणि कार्यकर्त्यांचा विश्वास या दोन्ही गोष्टींचा हा निर्णय धोक्यात आणतोय.
-
-या वादामुळे रोहित पवारांनी पक्षाच्या <b>सरचिटणीस (General Secretary)</b> पदाचा राजीनामा दिला. त्यांनी पक्ष सोडला नाही, पण पक्षाच्या सध्याच्या नेतृत्वाच्या रणनीतीवर त्यांनी उघडपणे बोट ठेवलं.
-
----
-
-### <b>ACT 5: पुढे काय? रोहित पवारांसमोरील चार वास्तववादी पर्याय</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>क्लीन ४-ऑप्शन ग्राफिक मॅप: १) पक्षात राहून दबाव गट, २) MVA मधील मोठी भूमिका, ३) स्वतःची स्वतंत्र राजकीय ओळख, ४) मतदारसंघातील अस्तित्व टिकवणं.</i>
-
-<b>\[VO — शांत, विचार करायला लावणारा शेवट\]</b>
-
-आज २०२६ च्या अखेरीस, रोहित पवार एका महत्त्वाच्या वळणावर उभे आहेत. त्यांच्यासमोर प्रामुख्याने चार मार्ग आहेत:
-
-<b>पर्याय १: पक्षात राहून अंतर्गत बदल घडवणे.</b>
-
-पक्षाचे आमदार म्हणून राहून, संघटनात्मक निर्णय प्रक्रियेत बदल घडवण्यासाठी दबाव आणणे.
-
-<b>पर्याय २: महाविकास आघाडीतील प्रमुख विरोधी चेहरा बनणे.</b>
-
-काँग्रेस आणि शिवसेनेसारख्या मित्रपक्षांशी अधिक जवळते ठेवून, महाराष्ट्रातील प्रमुख विरोधी नेता म्हणून स्वतःला सिद्ध करणे.
-
-<b>पर्याय ३: स्वतःची स्वतंत्र राजकीय ओळख निर्माण करणे.</b>
-
-जर पक्षाची दिशा बदलणे अशक्य झाले, तर एक नवीन आणि स्वतंत्र 'युथ-सेंट्रिक' राजकीय मंच उभा करणे.
-
-<b>पर्याय ४: मतदारसंघातील अस्तित्व टिकवणे.</b>
-
-सर्वात महत्त्वाचं आव्हान—२०२४ मध्ये ते ज्या अत्यंत कमी मतांच्या फरकाने जिंकले होते, तो मतदारसंघ २०२९ पर्यंत सुरक्षित ठेवणे आणि स्वतःची राजकीय शक्ती टिकवून ठेवणे.
-
----
-
-### <b>CONCLUSION</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>अखेरचा शांत फ्रेम: कर्जत-जामखेडचे ग्रामीण रस्ते, पुण्यातील विद्यार्थ्यांचे चौक, आणि मुंबईच्या विधानभवनाकडे जाणारा रस्ता.</i>
-
-<b>\[VO — संतुलित, विचार करायला लावणारा शेवट\]</b>
-
-२०१९ मध्ये रोहित पवारांनी एका बलाढ्य मंत्र्याला हरवून राजकारणात धमाकेदार एन्ट्री घेतली. त्यानंतर विमान अपघाताचा धक्का आणि MPSC आंदोलनाचा संघर्ष... या सगळ्याने त्यांना एक वेगळी ओळख दिली.
-
-पण डिसेंबर २०२६ चा राजीनामा दाखवतो की केवळ आक्रमक भाषण देऊन राजकीय नेतृत्व होत नाही. जेव्हा तुमच्या स्वतःच्याच पक्षाची दिशा वेगळी असते, तेव्हा तुमची खरी राजकीय ताकद ठरते.
-
-पुढच्या तीन वर्षांत रोहित पवार फक्त सोशल मीडियावर चर्चेत राहणारे विरोधी नेते ठरतात, की महाराष्ट्राच्या २०२९ च्या राजकारणात नवं समीकरण घडवणारे नेते बनतात- हे त्यांच्या पुढच्या एका निर्णयावर ठरणार आहे.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Fade slowly to black.</i>`,
-  "pune-city-systems": `<callout icon="🎬" color="blue_bg">
-<b>DOCUMENTARY SCRIPT · PRODUCTION HANDOFF</b>
-
-Research-led long-form video manuscript. Preserve the argument, factual sequence and intended narration while translating the written script into a coherent screen experience.
-</callout>
-
-## PRODUCTION CONTROL
-
-- <b>Editorial pass:</b> Verify names, dates, figures, quotations and causal claims against reliable sources; flag unresolved claims rather than silently changing the script.
-- <b>Narrative pass:</b> Protect the cold open, act progression, reveals, transitions and conclusion. Remove repetition only when it does not weaken the argument.
-- <b>Visual pass:</b> Match every visual to the exact line it supports. Distinguish archival footage, licensed stock, original graphics, maps, screenshots and recreations.
-- <b>Voice-over pass:</b> Maintain natural pacing, deliberate emphasis and consistent pronunciation of names and technical terms.
-- <b>Edit pass:</b> Build rhythm through shot duration, sound design, music transitions, silence and purposeful restraint. Avoid visuals that merely decorate the narration.
-- <b>Final QC:</b> Check factual captions, dates, spelling, source credits, music and footage rights, aspect ratio, audio levels and export integrity.
-
----
-
-<callout icon="🎥" color="brown_bg">
-<b>INDIAN MARATHI (DEVANAGARI) · DOCUMENTARY SCRIPT</b>
-
-A research-led YouTube documentary script developed for an Indian audience.
-
-<b>Written by:</b> Swayam Ranpise
-</callout>
-
-| SCRIPT DETAILS | VALUE |
-| --- | --- |
-| Format | YouTube Documentary |
-| Language | Indian Marathi (Devanagari) |
-| Subject | पुणे वाढतंय, पण शहराची व्यवस्था तयार आहे का? — वाहतूक, पाणी, बांधकाम आणि नियोजनाचा संपूर्ण प्रश्न |
-| Target length | \~11–12 Mins |
-| Production material | Visual directions · Voice-over · Title options · Thumbnail concept |
-
----
-
-## SCRIPT NAVIGATION
-
-
-
----
-
-### <b>COLD OPEN</b>
+ <b>COLD OPEN</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1550,7 +646,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 
 ---
 
-### <b>ACT 1: ग्रोथ विरुद्ध डेव्हलपमेंट — मोठा आकडा आणि रिकाम्या खिशांचा वास्तव</b>
+ <b>ACT 1: ग्रोथ विरुद्ध डेव्हलपमेंट — मोठा आकडा आणि रिकाम्या खिशांचा वास्तव</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1574,7 +670,7 @@ A research-led YouTube documentary script developed for an Indian audience.
 
 ---
 
-### <b>ACT 2: वाहतूक, PMPML आणि मेट्रोची अपूर्ण साखळी</b>
+ <b>ACT 2: वाहतूक, PMPML आणि मेट्रोची अपूर्ण साखळी</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1600,7 +696,7 @@ PMPML कडे लागणाऱ्या बसेसच्या तुल�
 
 ---
 
-### <b>ACT 3: पाणी, टँकर अर्थकारण आणि ड्रेनेजचं संकट</b>
+ <b>ACT 3: पाणी, टँकर अर्थकारण आणि ड्रेनेजचं संकट</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1624,7 +720,7 @@ PMPML कडे लागणाऱ्या बसेसच्या तुल�
 
 ---
 
-### <b>ACT 4: प्रशासन कोणाकडे? — गोंधळ आणि जबाबदारी</b>
+ <b>ACT 4: प्रशासन कोणाकडे? — गोंधळ आणि जबाबदारी</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1650,7 +746,7 @@ PMPML कडे लागणाऱ्या बसेसच्या तुल�
 
 ---
 
-### <b>CONCLUSION</b>
+ <b>CONCLUSION</b>
 
 <b>\[EDIT / VISUAL\]</b>
 
@@ -1672,13 +768,13 @@ PMPML कडे लागणाऱ्या बसेसच्या तुल�
 
 ---
 
-### <b>Quick Editor’s Cheat-Sheet</b>
+ <b>Quick Editor’s Cheat-Sheet</b>
 
 - <b>Visual Rule:</b> पुण्यातील 'समस्या' दाखवताना खूप गडद किंवा अतिशय दुर्दैवी दृश्ये न वापरता, 'नॉर्मल पण त्रासदायक' (Normal but frustrating) दृश्ये वापरा. उदा. ट्रॅफिकमध्ये अडकलेली गाडी किंवा टँकरची रांग.
 - <b>Tone Control:</b> हा व्हिडिओ कोणावरही हल्ला करण्यासाठी नाही, तर 'समस्या आणि उपाय' यावर आधारित एक 'डॉक्युमेंटरी' आहे. त्यामुळे टोन नेहमी शांत, माहितीपूर्ण आणि विश्लेषणात्मक ठेवा.
 - <b>Data Visuals:</b> जेव्हा GDP किंवा बजेटबद्दल बोलताना येईल, तेव्हा साध्या आणि समजायला सोप्या ग्राफिक्सचा वापर करा.
 
-## 
+ 
 
 <p />`,
   "range-rover-the-chase": `<callout icon="📣" color="yellow_bg">
@@ -1687,7 +783,7 @@ PMPML कडे लागणाऱ्या बसेसच्या तुल�
 Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
 </callout>
 
-## CAMPAIGN CONTROL
+ CAMPAIGN CONTROL
 
 - <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
 - <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
@@ -1716,62 +812,10 @@ Speculative portfolio concept unless the project page explicitly identifies comm
 
 ---
 
-### <b>PORTFOLIO CLASSIFICATION</b>
-
-<table>
-<tr>
-<td>
-<b>Attribute</b>
-</td>
-<td>
-<b>Details</b>
-</td>
-</tr>
-<tr>
-<td>
-<b>Brand</b>
-</td>
-<td>
-Range Rover Sport SV
-</td>
-</tr>
-<tr>
-<td>
-<b>Campaign Title</b>
-</td>
-<td>
-The Chase
-</td>
-</tr>
-<tr>
-<td>
-<b>Format</b>
-</td>
-<td>
-40-Second Cinematic Commercial <i>(8-Shot Storyboard)</i>
-</td>
-</tr>
-<tr>
-<td>
-<b>Core Hook</b>
-</td>
-<td>
-Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
-</td>
-</tr>
-<tr>
-<td>
-<b>Key Copy</b>
-</td>
-<td>
-<i>“Outrun Everything. Feel None of It.”</i> / <i>“Range Rover Sport. Untouchable.”</i>
-</td>
-</tr>
-</table>
 
 ---
 
-### <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE PLUNGE</b>
+ <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE PLUNGE</b>
 
 <b>Camera & Lighting:</b> Cold open on a pitch-black screen. A deep sub-bass pulse launches an extreme high-altitude drone shot over a misty European city. Neon reflections shimmer across rain-slicked asphalt. Camera plunges vertically down a narrow canyon of dark stone facades, arresting smoothly inches above the wet street.
 
@@ -1783,7 +827,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 
 ---
 
-### <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — THE CHARGE</b>
+ <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — THE CHARGE</b>
 
 <b>Camera & Lighting:</b> Ultra-low tracking shot skimming just above the road surface. Razor-sharp LED headlights slice through the night fog.
 
@@ -1795,7 +839,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 
 ---
 
-### <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE WHIP-PAN</b>
+ <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE WHIP-PAN</b>
 
 <b>Camera & Lighting:</b> High-speed macro tracking shot hovering inches beside the rear wheel. Red brake calipers glow fiercely behind dark carbon wheels.
 
@@ -1807,7 +851,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 
 ---
 
-### <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — THE ALLEY DRIFT</b>
+ <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — THE ALLEY DRIFT</b>
 
 <b>Camera & Lighting:</b> High-angle tracking shot chasing the vehicles into a tight, historic stone alleyway lit by iron streetlamps.
 
@@ -1819,7 +863,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 
 ---
 
-### <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE SILENCE IN THE STORM</b>
+ <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE SILENCE IN THE STORM</b>
 
 <b>Camera & Lighting:</b> Match cut straight inside the Range Rover’s cabin. Piercing white high-beams strobe intermittently across dark tinted glass. Inside, warm amber ambient light reveals stitched dark leather and brushed carbon-fibre trim.
 
@@ -1831,7 +875,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 
 ---
 
-### <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE BRIDGE CONFRONTATION</b>
+ <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE BRIDGE CONFRONTATION</b>
 
 <b>Camera & Lighting:</b> Low side-profile tracking shot racing across a massive steel suspension bridge suspended over a dark river. Industrial sodium lamps smear across wet asphalt.
 
@@ -1843,7 +887,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 
 ---
 
-### <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — THE VANISHING</b>
+ <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — THE VANISHING</b>
 
 <b>Camera & Lighting:</b> Wide drone shot pulling rapidly skyward above the deserted waterfront highway.
 
@@ -1855,7 +899,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 
 ---
 
-### <b>SHOT 8 </b><i><b>(0:35–0:40)</b></i><b> — THE REVEAL</b>
+ <b>SHOT 8 </b><i><b>(0:35–0:40)</b></i><b> — THE REVEAL</b>
 
 <b>Camera & Lighting:</b> Hard cut to a pitch-black minimalist studio.
 
@@ -1880,7 +924,7 @@ Violent wet-weather pursuit outside vs. effortless, undisturbed sanctuary inside
 Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
 </callout>
 
-## CAMPAIGN CONTROL
+ CAMPAIGN CONTROL
 
 - <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
 - <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
@@ -1905,64 +949,12 @@ Speculative portfolio concept unless the project page explicitly identifies comm
 
 ---
 
-### <b>PORTFOLIO CLASSIFICATION</b>
-
-<table>
-<tr>
-<td>
-<b>Attribute</b>
-</td>
-<td>
-<b>Details</b>
-</td>
-</tr>
-<tr>
-<td>
-<b>Brand / Product</b>
-</td>
-<td>
-Apple — iPhone 18 Pro Max
-</td>
-</tr>
-<tr>
-<td>
-<b>Campaign Title</b>
-</td>
-<td>
-Big Cinema. Small Camera.
-</td>
-</tr>
-<tr>
-<td>
-<b>Format</b>
-</td>
-<td>
-45-Second Commercial <i>(9-Shot Storyboard)</i>
-</td>
-</tr>
-<tr>
-<td>
-<b>Core Hook</b>
-</td>
-<td>
-Disguises itself for 25 seconds as a high-budget European automotive chase before pulling back to reveal the entire shoot was captured on an iPhone 18 Pro Max
-</td>
-</tr>
-<tr>
-<td>
-<b>Key Copy</b>
-</td>
-<td>
-<i>“A Cinema Experience. In Your Hands.”</i> / <i>“Big Cinema. Small Camera.”</i>
-</td>
-</tr>
-</table>
 
 ---
 
-### <b>PART 1 — THE CINEMA </b><i><b>(0:00–0:25)</b></i>
+ <b>PART 1 — THE CINEMA </b><i><b>(0:00–0:25)</b></i>
 
-#### <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE ULTRA-WIDE CINEMATIC PLUNGE</b>
+ <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE ULTRA-WIDE CINEMATIC PLUNGE</b>
 
 <b>Camera & Lighting:</b> Aerial view of a rain-soaked European city at night. Camera dives smoothly between tall stone buildings, revealing an all-black Range Rover Sport SV slicing through empty wet streets.
 
@@ -1972,7 +964,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 <b>Sound Design:</b> Deep cinematic ambience, subtle ticking rhythm, and the distant rumble of a V8 engine.
 
-#### <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — LOW-LIGHT DETAIL</b>
+ <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — LOW-LIGHT DETAIL</b>
 
 <b>Camera & Lighting:</b> Tight close-ups on the SUV’s headlights, rain beading across dark metallic bodywork, and neon reflections gliding over tinted glass.
 
@@ -1982,7 +974,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 <b>Sound Design:</b> Subtle electronic pulse layered over crisp tyre-on-water ambience.
 
-#### <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE HIGH-SPEED DRIFT</b>
+ <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE HIGH-SPEED DRIFT</b>
 
 <b>Camera & Lighting:</b> Low tracking angle hovering beside the rear wheel as the SUV attacks a slick corner.
 
@@ -1992,7 +984,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 <b>Sound Design:</b> Engine revs climb sharply, then drop into a deep, resonant underwater-like hush as the frame slows.
 
-#### <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — ACTION MODE</b>
+ <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — ACTION MODE</b>
 
 <b>Camera & Lighting:</b> Rapid, visceral tracking shots chasing the vehicle through a sequence of sharp S-turns.
 
@@ -2002,7 +994,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 <b>Sound Design:</b> Percussion accelerates into a tight, driving pulse.
 
-#### <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE COLOUR</b>
+ <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE COLOUR</b>
 
 <b>Camera & Lighting:</b> Motion freezes cleanly mid-chase. A vertical wipe sweeps across the frame—revealing flat, muted <b>Log</b> capture on the left transforming into rich, theatrical colour grading on the right.
 
@@ -2014,9 +1006,9 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 ---
 
-### <b>PART 2 — THE REVEAL </b><i><b>(0:25–0:45)</b></i>
+ <b>PART 2 — THE REVEAL </b><i><b>(0:25–0:45)</b></i>
 
-#### <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE CAMERA RIG</b>
+ <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE CAMERA RIG</b>
 
 <b>Camera & Lighting:</b> Resumes the final low-angle tracking shot behind the speeding Range Rover—and slowly begins pulling backward.
 
@@ -2024,7 +1016,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 <b>Sound Design:</b> Music drops out almost completely, leaving wind and tyres so the reveal lands clean.
 
-#### <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — THE REVEAL</b>
+ <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — THE REVEAL</b>
 
 <b>Camera & Lighting:</b> Camera widens just enough to show the full professional stunt-rig setup mounted to the pursuit vehicle.
 
@@ -2032,7 +1024,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 <b>Sound Design:</b> A restrained, triumphant musical swell begins.
 
-#### <b>SHOT 8 </b><i><b>(0:35–0:40)</b></i><b> — THE PLAYBACK</b>
+ <b>SHOT 8 </b><i><b>(0:35–0:40)</b></i><b> — THE PLAYBACK</b>
 
 <b>Camera & Lighting:</b> Cut to a dark, minimalist colourist/DIT studio.
 
@@ -2040,7 +1032,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 
 <b>On-Screen Text:</b> A CINEMA EXPERIENCE. IN YOUR HANDS.
 
-#### <b>SHOT 9 </b><i><b>(0:40–0:45)</b></i><b> — THE HERO FRAME</b>
+ <b>SHOT 9 </b><i><b>(0:40–0:45)</b></i><b> — THE HERO FRAME</b>
 
 <b>Camera & Lighting:</b> Pitch-black studio backdrop. A single razor-thin beam of light carves out the profile of the <b>iPhone 18 Pro Max</b> (e.g., Burgundy or Black finish).
 
@@ -2065,7 +1057,7 @@ Disguises itself for 25 seconds as a high-budget European automotive chase befor
 Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
 </callout>
 
-## CAMPAIGN CONTROL
+ CAMPAIGN CONTROL
 
 - <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
 - <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
@@ -2092,62 +1084,10 @@ Speculative portfolio concept unless the project page explicitly identifies comm
 
 ---
 
-### <b>PORTFOLIO CLASSIFICATION</b>
-
-<table>
-<tr>
-<td>
-<b>Attribute</b>
-</td>
-<td>
-<b>Details</b>
-</td>
-</tr>
-<tr>
-<td>
-<b>Brand</b>
-</td>
-<td>
-Amazon
-</td>
-</tr>
-<tr>
-<td>
-<b>Campaign Title</b>
-</td>
-<td>
-The Neighborhood Route
-</td>
-</tr>
-<tr>
-<td>
-<b>Format</b>
-</td>
-<td>
-35-Second Brand Film <i>(7-Shot Storyboard)</i>
-</td>
-</tr>
-<tr>
-<td>
-<b>Core Theme</b>
-</td>
-<td>
-Turning routine everyday deliveries into quiet neighbourhood familiarity
-</td>
-</tr>
-<tr>
-<td>
-<b>Key Copy</b>
-</td>
-<td>
-<i>“Connecting more than just addresses. Amazon.”</i>
-</td>
-</tr>
-</table>
 
 ---
 
-### <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE MORNING ROUTE</b>
+ <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE MORNING ROUTE</b>
 
 <b>Camera & Lighting:</b> Warm golden morning sunlight slants across a quiet, tree-lined suburban street. Crisp autumn leaves drift across asphalt. An <b>Amazon</b> delivery van rolls calmly down the block.
 
@@ -2157,7 +1097,7 @@ Turning routine everyday deliveries into quiet neighbourhood familiarity
 
 ---
 
-### <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — THE FAMILIAR FACE</b>
+ <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — THE FAMILIAR FACE</b>
 
 <b>Camera & Lighting:</b> Medium tracking shot following Sarah up the walkway toward a house with a white picket fence.
 
@@ -2169,7 +1109,7 @@ Turning routine everyday deliveries into quiet neighbourhood familiarity
 
 ---
 
-### <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE NEIGHBOR</b>
+ <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE NEIGHBOR</b>
 
 <b>Camera & Lighting:</b> Cut to an elderly woman watering potted geraniums on her front porch in warm mid-morning sun.
 
@@ -2179,7 +1119,7 @@ Turning routine everyday deliveries into quiet neighbourhood familiarity
 
 ---
 
-### <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — THE LITTLE CUSTOMER</b>
+ <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — THE LITTLE CUSTOMER</b>
 
 <b>Camera & Lighting:</b> Medium shot of a six-year-old boy perched eagerly on a front step.
 
@@ -2193,7 +1133,7 @@ Sarah laughs softly and walks on down the sidewalk.
 
 ---
 
-### <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE LAST DELIVERY</b>
+ <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE LAST DELIVERY</b>
 
 <b>Camera & Lighting:</b> Time-lapse tonal shift into cool, golden-blue late afternoon. Porch lamps flicker on along the quieter street.
 
@@ -2203,7 +1143,7 @@ Sarah laughs softly and walks on down the sidewalk.
 
 ---
 
-### <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE SURPRISE</b>
+ <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE SURPRISE</b>
 
 <b>Camera & Lighting:</b> Tight close-up on the porch railing: a sleek insulated <b>thermal mug</b> wrapped simply with a bow of kitchen twine, a handwritten card propped right beside it.
 
@@ -2217,7 +1157,7 @@ Her tired shoulders drop into a quiet, genuinely moved smile. Picking up the mug
 
 ---
 
-### <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — MORE THAN A DELIVERY</b>
+ <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — MORE THAN A DELIVERY</b>
 
 <b>Camera & Lighting:</b> Dusk. Sarah sits inside the cab of her <b>parked</b> Amazon van, warm amber streetlights glowing through the windshield.
 
@@ -2240,7 +1180,7 @@ Camera pulls gently backward away from the van and cuts cleanly to a deep navy e
 Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
 </callout>
 
-## CAMPAIGN CONTROL
+ CAMPAIGN CONTROL
 
 - <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
 - <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
@@ -2265,7 +1205,7 @@ Speculative portfolio concept unless the project page explicitly identifies comm
 
 ---
 
-### <b>MORNING — KITCHEN</b>
+ <b>MORNING — KITCHEN</b>
 
 6:30 AM. The kitchen is barely awake.
 
@@ -2285,7 +1225,7 @@ No one complains. They just eat.
 
 ---
 
-### <b>AFTERNOON — OFFICE CANTEEN</b>
+ <b>AFTERNOON — OFFICE CANTEEN</b>
 
 Father is eating alone. Leftover sabzi from morning.
 
@@ -2301,7 +1241,7 @@ The colleague takes a bite. Nods once. They eat in comfortable silence.
 
 ---
 
-### <b>AFTER SCHOOL — PARK BENCH</b>
+ <b>AFTER SCHOOL — PARK BENCH</b>
 
 Two kids. Heavy school bags dropped in the dirt.
 
@@ -2317,7 +1257,7 @@ A distant bell rings. They scramble up and run off.
 
 ---
 
-### <b>EVENING — LIVING ROOM</b>
+ <b>EVENING — LIVING ROOM</b>
 
 Lights are dim. Ceiling fan whirring at full speed.
 
@@ -2335,7 +1275,7 @@ Everyone reaches for a piece without looking up.
 
 ---
 
-### <b>NIGHT — TERRACE</b>
+ <b>NIGHT — TERRACE</b>
 
 India’s batting. Last over.
 
@@ -2359,7 +1299,7 @@ She takes the first bite. Everyone laughs—not loud, just easy.
 
 ---
 
-### <b>FINAL SHOT</b>
+ <b>FINAL SHOT</b>
 
 <b>Close-up:</b>
 
@@ -2388,7 +1328,7 @@ No voiceover. Just the quiet sound of a spoon scraping the bottom of the bowl.
 Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
 </callout>
 
-## CAMPAIGN CONTROL
+ CAMPAIGN CONTROL
 
 - <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
 - <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
@@ -2411,7 +1351,7 @@ Speculative portfolio concept unless the project page explicitly identifies comm
 
 ---
 
-### <b>SCENE 1 — SOMEWHERE IN THE PAST </b><i><b>(Black & White)</b></i>
+ <b>SCENE 1 — SOMEWHERE IN THE PAST </b><i><b>(Black & White)</b></i>
 
 A man paints a living-room wall.
 
@@ -2435,7 +1375,7 @@ The brush glides cleanly across the wall…
 
 ---
 
-### <b>SCENE 2 — YEARS LATER </b><i><b>(Soft, Warm Colour)</b></i>
+ <b>SCENE 2 — YEARS LATER </b><i><b>(Soft, Warm Colour)</b></i>
 
 The same wall.
 
@@ -2457,7 +1397,7 @@ The colours turn crisp and modern.
 
 ---
 
-### <b>SCENE 3 — PRESENT DAY </b><i><b>(Full Natural Colour)</b></i>
+ <b>SCENE 3 — PRESENT DAY </b><i><b>(Full Natural Colour)</b></i>
 
 A newer, brighter apartment.
 
@@ -2489,7 +1429,7 @@ The camera lingers softly on the <b>Nerolac</b> tin.
 
 ---
 
-### <b>FINAL MOMENT</b>
+ <b>FINAL MOMENT</b>
 
 All three generations—grandfather, son, and the newest little kid—stand quietly in the bright room for a beat.
 
