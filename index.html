@@ -93,7 +93,7 @@ button.tl{aspect-ratio:1;perspective:600px;margin:0!important;padding:0!importan
 #contact button{min-width:180px}.contact-direct{font:400 .95rem/1.7 Outfit,sans-serif!important;max-width:520px;margin:24px 0 0 auto!important;opacity:.8}
 .contact-direct a{color:var(--y);text-underline-offset:4px}#contact-status{min-height:1.5em;font:400 .86rem/1.5 Outfit,sans-serif!important;color:var(--y);text-shadow:none}
 #footer-email{color:inherit}
-.bd{max-width:72ch;padding-top:13vh;padding-bottom:18vh;font-family:Georgia,'Noto Sans Devanagari',serif;line-height:1.82;letter-spacing:.002em;color:#e8e5dc}
+#book .bd{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#book .bd::after{content:'© SWAYAM RANPISE · PORTFOLIO PREVIEW';display:block;position:relative;margin:64px 0 0;padding:14px 0;border-top:1px solid #ffffff26;color:#ffffff70;font:.68rem/1.5 Outfit,sans-serif;letter-spacing:.18em;text-align:center;pointer-events:none}.bd{max-width:72ch;padding-top:13vh;padding-bottom:18vh;font-family:Georgia,'Noto Sans Devanagari',serif;line-height:1.82;letter-spacing:.002em;color:#e8e5dc}
 .bd .lb{font:500 .72rem/1.5 Outfit,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.62;margin-bottom:22px}
 .bd h1{font:600 clamp(2.1rem,5vw,3.8rem)/1.08 Georgia,'Noto Sans Devanagari',serif;letter-spacing:-.035em;margin:0 0 16px;color:#f1eee5}
 .bd .mt{font:400 .8rem/1.6 Outfit,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--c);opacity:.78;margin-bottom:34px}
@@ -148,13 +148,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="sc c" id="top"><div><h1 id="nm" aria-label="SWAYAM RANPISE"></h1><p class="tag">Writer &nbsp;/&nbsp; Director &nbsp;/&nbsp; Dreamer</p><p class="tag m" style="color:var(--y)">Scroll to fly ↓</p><p class="tag m" style="font-size:.7rem;opacity:.7;margin-top:8px">Watch the clock. Look down for the top.</p></div></section>
 <section class="sc"><div class="in rv"><h2>I write the stories<br>that wake up <em>after dark.</em></h2></div></section>
 <div id="fl"></div>
-<section class="sc c" id="reel"><div class="in2 rv"><p class="m" style="color:var(--y)">THE REEL</p><h2>Drag. Fling.<br><em>Let it settle.</em></h2><p>Selected work on an endless, weighted slider. Drag, swipe, use the arrow keys, or scroll sideways.</p>
-<div class="rl" id="rl" tabindex="0" role="region" aria-label="Selected work slider. Use left and right arrow keys."><div class="rt" id="rt"></div></div>
-<div class="ro m"><span>SPEED <b id="rs">0.000</b></span><span>CURRENT <b id="rc">0.000</b></span><span>TARGET <b id="rg">0.000</b></span><span>PROGRESS <b id="rp">0.000</b></span><span class="ev" id="re">[SLIDER] INITIALISED</span></div>
-<div class="rc"><button id="rpv">← Prev</button><button id="rsn" aria-pressed="true">SNAP: ON</button><button id="rnx">Next →</button></div></div></section>
-<section class="sc c" id="forge"><div class="in rv"><p class="m" style="color:var(--y)">THE WRITERS' ROOM</p><h2>Press once.<br>Meet your next <em>film.</em></h2><div class="page m" id="pg">FADE IN:</div><div class="row" style="justify-content:center"><button id="gen">Generate an idea</button><button id="cp">Copy</button></div></div></section>
-<section class="sc c" id="wall"><div class="in rv"><p class="m" style="color:var(--y)">THE TOTEM WALL</p><h2>Twelve symbols.<br>One <em>obsession.</em></h2><p>Guess the film, then tap to check your memory.</p><div class="wl" id="wl"></div><p class="cnt m" id="wc">0 / 12 DECODED</p></div></section>
-<section class="sc c" id="nums"><div class="in2 rv"><p class="m" style="color:var(--y)">BY THE NUMBERS</p><h2>The archive,<br><em>counted.</em></h2><div class="st" id="st"></div></div></section>
 <section class="sc c service-section" id="services"><div class="service-wrap rv">
 <p class="m service-kicker">WORK WITH ME</p>
 <h2>Two ways to<br><em>make something.</em></h2>
@@ -187,6 +180,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 <p class="service-footnote">Have a different brief or ongoing requirement? Get in touch and we can scope the right engagement.</p>
 </div></section>
+<section class="sc c" id="forge"><div class="in rv"><p class="m" style="color:var(--y)">THE WRITERS' ROOM</p><h2>Press once.<br>Meet your next <em>film.</em></h2><div class="page m" id="pg">FADE IN:</div><div class="row" style="justify-content:center"><button id="gen">Generate an idea</button><button id="cp">Copy</button></div></div></section>
+<section class="sc c" id="wall"><div class="in rv"><p class="m" style="color:var(--y)">THE TOTEM WALL</p><h2>Twelve symbols.<br>One <em>obsession.</em></h2><p>Guess the film, then tap to check your memory.</p><div class="wl" id="wl"></div><p class="cnt m" id="wc">0 / 12 DECODED</p></div></section>
+<section class="sc c" id="nums"><div class="in2 rv"><p class="m" style="color:var(--y)">BY THE NUMBERS</p><h2>The archive,<br><em>counted.</em></h2><div class="st" id="st"></div></div></section>
+<section class="sc c" id="reel"><div class="in2 rv"><p class="m" style="color:var(--y)">THE REEL</p><h2>Drag. Fling.<br><em>Let it settle.</em></h2><p>Selected work on an endless, weighted slider. Drag, swipe, use the arrow keys, or scroll sideways.</p>
+<div class="rl" id="rl" tabindex="0" role="region" aria-label="Selected work slider. Use left and right arrow keys."><div class="rt" id="rt"></div></div>
+<div class="ro m"><span>SPEED <b id="rs">0.000</b></span><span>CURRENT <b id="rc">0.000</b></span><span>TARGET <b id="rg">0.000</b></span><span>PROGRESS <b id="rp">0.000</b></span><span class="ev" id="re">[SLIDER] INITIALISED</span></div>
+<div class="rc"><button id="rpv">← Prev</button><button id="rsn" aria-pressed="true">SNAP: ON</button><button id="rnx">Next →</button></div></div></section>
 <section class="sc r" id="contact"><div class="in rv"><p class="m" style="color:var(--y)">GET IN TOUCH</p><h2>Have a project?<br><em>Let’s talk.</em></h2><form id="cf"><label class="sr-only" for="contact-name">Your name</label><input id="contact-name" name="n" autocomplete="name" placeholder="Your name" required><label class="sr-only" for="contact-email">Your email</label><input id="contact-email" name="e" type="email" autocomplete="email" placeholder="Email address" required><label class="sr-only" for="contact-message">Your message</label><textarea id="contact-message" name="m" rows="4" placeholder="Tell me about the project." required></textarea><button type="submit">Prepare email</button><p id="contact-status" role="status" aria-live="polite"></p></form><p class="contact-direct">Prefer email? <a id="contact-email-link" href="mailto:swayamranpise.in31@gmail.com">swayamranpise.in31@gmail.com</a> · <a href="https://www.linkedin.com/in/swayam-ranpise-31872b219" target="_blank" rel="noopener">LinkedIn</a></p></div></section>
 </main>
 <footer id="ft"><div class="fg"><div><h3 class="b">SWAYAM RANPISE</h3><p>Independent writer · Commercial scripts · Editorial work.</p><a id="footer-email" href="mailto:swayamranpise.in31@gmail.com">Email</a></div><div><h4>The Archive</h4><div id="fa"></div></div><div><h4>Explore</h4><a href="#reel">The Reel</a><a href="#forge">Writers' Room</a><a href="#wall">Totem Wall</a><a href="#contact">Contact</a></div></div><div class="fb"><span>© 2026 Swayam Ranpise. Speculative concepts are portfolio work, not commissioned work.</span><a href="#top" style="display:inline">Back to top ↑</a></div></footer>
@@ -723,6 +723,14 @@ const md=s=>{
   return out.join('');
 };
 let fs=19;
+function protectManuscriptSurface(e){
+  const page=e.target&&e.target.closest&&e.target.closest('#book .bd');
+  if(!page)return;
+  if(['copy','cut','contextmenu','dragstart','selectstart'].includes(e.type)){e.preventDefault();return}
+  if(e.type==='keydown'&&(e.metaKey||e.ctrlKey)&&['c','x','a','s','u','p'].includes(String(e.key).toLowerCase()))e.preventDefault();
+}
+['copy','cut','contextmenu','dragstart','selectstart','keydown'].forEach(type=>document.addEventListener(type,protectManuscriptSurface,true));
+
 function book(x){const B=$('book'),tx=SCRIPTS[x.id];setTheme(B,x.di);B.className='ov open t'+x.di;B.style.setProperty('--fs',fs+'px');
 B.innerHTML=`<div class="bk0"><b id="bkp"></b></div><div class="bt"><button id="bkb">← Back</button><button id="font-down" aria-label="Smaller text">A−</button><button id="font-up" aria-label="Larger text">A+</button></div><article class="bd"><p class="lb m">${esc(D[x.di].title)} · ${esc(x.col)}</p><h1>${esc(x.t)}</h1><p class="mt">BY SWAYAM RANPISE${tx?' · '+Math.max(1,Math.round(tx.split(/\s+/).length/220))+' MIN READ':''}${x.spec?' · SPECULATIVE CONCEPT':''}</p>${x.spec?'<p class="spn">Speculative portfolio concept. This campaign was written for portfolio purposes and was not commissioned by the brand.</p>':''}${tx?md(tx):`<div class="tbd">The manuscript file for this entry is not available in the reader yet.${x.url?`<br><br><a href="${x.url}" target="_blank" rel="noopener" style="color:var(--c)">Open the original manuscript ↗</a>`:''}</div>`}</article>`;
 $('bkb').onclick=()=>location.hash='script-'+x.id;$('font-down').onclick=()=>{fs=Math.max(15,fs-1);B.style.setProperty('--fs',fs+'px')};$('font-up').onclick=()=>{fs=Math.min(30,fs+1);B.style.setProperty('--fs',fs+'px')};
