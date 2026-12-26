@@ -2,7 +2,7 @@
 Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
   "zomato-apno-ka-saath": `<b>ZOMATO — “APNO KA SAATH”</b>
 
-<italic>60-second speculative masterbrand film · Independent, unaffiliated concept</italic>
+<i>60-second speculative masterbrand film · Independent, unaffiliated concept</i>
 
 <b>INT. FAMILY HOME — 2011 — AFTERNOON</b>
 
@@ -343,7 +343,7 @@ Standalone editorial manuscript. Preserve the author's thesis, voice and structu
 शहराच्या ताटातली पोळी आणि शेतातल्या माणसाचा हिशेब वेगळा ठेवता येत नाही. अन्न स्वस्त हवं असेल, तर ते पिकवणारा माणूस टिकेल अशी व्यवस्था करावी लागेल.`,
   "the-mirror": `<b>THE MIRROR</b>
 
-<italic>Feature film · Psychological crime thriller · Portfolio concept</italic>
+<i>Feature film · Psychological crime thriller · Portfolio concept</i>
 
 <b>Logline</b>
 
@@ -394,7 +394,7 @@ Sound should do much of the work: a ceiling fan that keeps catching, a lift stop
 The Mirror is a crime story about the point at which a person who wants justice begins to resemble the thing he is trying to stop. The title refers to Arjun, but it also belongs to the city. The killer may be hidden. The conditions that produced him are not.`,
   "the-final-act": `<b>THE FINAL ACT</b>
 
-<italic>Feature film / limited series · Crime and psychological thriller · Portfolio concept</italic>
+<i>Feature film / limited series · Crime and psychological thriller · Portfolio concept</i>
 
 <b>Logline</b>
 
@@ -459,7 +459,7 @@ The stage sequences can be visually rich, but the backstage world should feel cr
 A trick works because an audience agrees to look where the performer directs it. What happens when the people backstage have spent years doing the same thing with the truth?`,
   "residue": `<b>RESIDUE</b>
 
-<italic>Psychological horror · Short film · Approximately 18 minutes</italic>
+<i>Psychological horror · Short film · Approximately 18 minutes</i>
 
 <b>Logline</b>
 
@@ -512,7 +512,7 @@ There is no score telling the audience when to be afraid. The sound comes from t
 The final sound repeats the opening sound, but this time Arjun does not get out of bed. He lies still, eyes open, listening. Cut before we know whether he is afraid of waking up—or afraid that he never did.`,
   "the-other-road": `<b>THE OTHER ROAD</b>
 
-<italic>Social / psychological drama · Short film · 16–18 minutes</italic>
+<i>Social / psychological drama · Short film · 16–18 minutes</i>
 
 <b>Logline</b>
 
