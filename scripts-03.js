@@ -1,185 +1,66 @@
 /* Notion manuscript batch 3; project keys match index.html. */
 Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
-  "zomato-apno-ka-saath": `<callout icon="📣" color="yellow_bg">
-<b>BRAND CAMPAIGN · CREATIVE & PRODUCTION HANDOFF</b>
+  "zomato-apno-ka-saath": `<b>ZOMATO — “APNO KA SAATH”</b>
 
-Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
-</callout>
+<italic>60-second speculative masterbrand film · Independent, unaffiliated concept</italic>
 
- CAMPAIGN CONTROL
+<b>INT. FAMILY HOME — 2011 — AFTERNOON</b>
 
-- <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
-- <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
-- <b>Brand integration:</b> Ensure the product or brand is essential to the story—not an interchangeable logo reveal.
-- <b>Script & storyboard:</b> Check sequence, dialogue, visual continuity, pacing, supers, voice-over and call to action.
-- <b>Production direction:</b> Specify performance, camera language, locations, art direction, lighting, sound and transitions where relevant.
-- <b>Edit & delivery:</b> Check music and footage rights, brand assets, legal copy, spelling, aspect ratios, platform cut-downs and final export.
+A father comes through the door carrying a bakery box. His eight-year-old son runs towards him before he has even put his keys down.
 
----
+<b>SON</b>
 
-<quote>
-<b>Brand:</b> Zomato <i>(Speculative Masterbrand Film)</i>
+“Chocolate truffle?”
 
-<b>Duration:</b> 60 Seconds \| 9 Shots <i>(Director’s Cut)</i>
+<b>FATHER</b>
 
-<b>Genre:</b> Emotional / Family Storytelling
+“Every year. Same cake.”
 
-<b>Tone:</b> Intimate, grounded, unhurried
+The boy checks the box as if the promise needs proof.
 
-<b>Music:</b> Nostalgic acoustic guitar weaving into an aching cello, resolving on one warm piano chord
+<b>MATCH CUT — 2016</b>
 
-<b>Status:</b> Independent Speculative Campaign Concept
-</quote>
+The boy is thirteen now. He pretends to be embarrassed by the balloons his father has brought. His father puts one on his head. The boy removes it, laughing.
 
----
+<b>MATCH CUT — 2021</b>
 
+The living room is quieter. A framed photograph of the father sits beside a small lamp. The son, now eighteen, is at the dining table. His birthday cake is untouched.
 
----
+His mother places a plate beside him.
 
- <b>SHOT 1 </b><i><b>(0:00–0:08)</b></i><b> — 2011 \| AGE 8</b>
+<b>MOTHER</b>
 
-<b>Camera & Lighting:</b> Warm, natural afternoon light. Late-afternoon sunbeams cut across a lived-in Indian apartment living room.
+“Thoda sa kha le.”
 
-<b>Action:</b> Father (30s) steps through the front door holding a white bakery box tied with a red ribbon and a bunch of colourful balloons. His eight-year-old son sprints across the room and leaps into his arms. Father laughs, swings him around once, and sets him gently down.
+<b>SON</b>
 
-<b>Sound / Music:</b> Front door latch, excited bare footsteps, balloons rustling. Tender acoustic guitar plucks begin.
+“Abhi nahi, Ma.”
 
-<quote>
-<b>SON</b> <i>(beaming)</i>: “Papa! Iss baar bhi chocolate truffle cake laaye?”
+She does not insist. Later, alone in the kitchen, she opens Zomato and orders the same chocolate truffle cake from the neighbourhood bakery. In the delivery note she types: “Please pack it the way you used to.”
 
-<b>FATHER</b> <i>(grinning, tapping his nose)</i>: “Bilkul, iss baar bhi… aur har baar chocolate truffle cake launga.”
-</quote>
+<b>INT. HOME — EVENING</b>
 
----
+The delivery arrives. The mother brings the box to the table. The son looks at the bakery's familiar ribbon.
 
- <b>SHOT 2 </b><i><b>(0:08–0:15)</b></i><b> — 2016 \| AGE 13</b>
+For a moment, neither speaks.
 
-<b>Camera & Lighting:</b> Match cut to 2016. Warm dining-table glow; thirteen candles flickering on a birthday cake.
+He opens it. The cake is not a replacement for the person who used to bring it. It is simply something they can still share.
 
-<b>Action:</b> The thirteen-year-old boy blows out the candles. Father—now showing subtle silver at his temples—playfully smears a smudge of chocolate icing onto his son’s cheek. Mother claps affectionately in the background.
+His mother cuts two small slices. He takes one.
 
-<b>Sound / Music:</b> Breath blowing out candles, soft family laughter. The acoustic guitar grows warmer.
+<b>SON</b>
 
-<quote>
-<b>SON</b> <i>(smiling, slightly embarrassed)</i>: “Papa, ab main bada ho gaya hoon… balloons laana zaroori tha kya?”
+“Next year… we’ll order the bigger one.”
 
-<b>FATHER</b> <i>(wrapping an arm around his shoulders)</i>: “Tu chahe kitna bhi bada ho jaaye… mere liye wahi chhota bachha rahega.”
-</quote>
+She nods.
 
----
+<b>END FRAME</b>
 
- <b>SHOT 3 </b><i><b>(0:15–0:22)</b></i><b> — 2021 \| AGE 18</b>
+Some rituals find a way to stay.
 
-<b>Camera & Lighting:</b> Sudden tonal shift. Cool, desaturated evening light inside a quiet, shadowed living room.
+Zomato.
 
-<b>Action:</b> The eighteen-year-old son sits motionless on the sofa, staring at the floor.
-
-On the wall hangs a framed portrait of his father, garlanded with fresh marigolds. A small diya flickers underneath. Beside it rests an old photograph from 2011—father and eight-year-old son clutching balloons.
-
-<b>Sound / Music:</b> Guitar drops out into a single sustained cello note. Only the faint hum of the ceiling fan fills the room.
-
-<b>Dialogue:</b> None. <i>Let the silence carry the absence.</i>
-
----
-
- <b>SHOT 4 </b><i><b>(0:22–0:28)</b></i>
-
-<b>Camera & Lighting:</b> Medium shot. Mother enters quietly; soft dusk light catches her tired, gentle eyes.
-
-<b>Action:</b> She sits beside her son and rests her hand over his. He doesn’t look up.
-
-<b>Sound / Music:</b> Soft rustle of her cotton saree. A low piano chord enters beneath the cello.
-
-<quote>
-<b>MOTHER</b> <i>(gently)</i>: “Beta, subah se kuch nahi khaya… chal thoda sa khana kha le.”
-
-<b>SON</b> <i>(voice cracking, looking away)</i>: “Mummy, please… aaj kuch khane ka bilkul mann nahi hai.”
-</quote>
-
----
-
- <b>SHOT 5 </b><i><b>(0:28–0:35)</b></i>
-
-<b>Camera & Lighting:</b> Medium close-up in the kitchen doorway. A phone screen softly illuminates the mother’s face.
-
-<b>Action:</b> She takes a quiet, resolved breath, opens the <b>Zomato</b> app, and selects their neighbourhood bakery. She adds a chocolate truffle cake and a celebration bundle with balloons and candles.
-
-<b>On-Screen UI:</b> Illustrative Zomato checkout screen—bakery celebration add-on + delivery instruction note: <i>“Please wish him Happy Birthday.”</i>
-
-She taps <b>Place Order</b>.
-
-<b>Sound / Music:</b> Subtle order-confirmation chime. Strings begin rising quietly with emotional purpose.
-
-<b>Dialogue:</b> None.
-
----
-
- <b>SHOT 6 </b><i><b>(0:35–0:41)</b></i>
-
-<b>Camera & Lighting:</b> Medium shot at the apartment entrance. Warm amber hallway light contrasts against the dim living room behind him.
-
-<b>Action:</b> The doorbell rings.
-
-The son drags himself up, opens the heavy wooden door—and freezes.
-
-A <b>Zomato</b> delivery partner in a red T-shirt stands outside holding a white bakery box tied with a red ribbon and a bunch of colourful balloons.
-
-<b>Sound / Music:</b> Familiar two-tone apartment doorbell. Ribbons rustle softly.
-
-> <b>DELIVERY PARTNER</b> <i>(polite, gentle smile)</i>: “Happy Birthday, bhaiya! Aapka order.”
-
----
-
- <b>SHOT 7 </b><i><b>(0:41–0:49)</b></i>
-
-<b>Camera & Lighting:</b> Medium two-shot inside the doorway. Warm tungsten light wraps softly around mother and son.
-
-<b>Action:</b> The son stares at the cake box, eyes glistening. Mother steps beside him and places a steady hand on his shoulder. He turns slowly toward her.
-
-<b>Sound / Music:</b> Acoustic guitar and cello swell into a restrained emotional lift.
-
-<quote>
-<b>SON</b> <i>(voice breaking)</i>: “Mummy… yeh sab?”
-
-<b>MOTHER</b> <i>(eyes moist, soft smile)</i>: “Papa ka promise tha… har saal cake aur balloons aayenge.”
-</quote>
-
-The son breaks down and buries his face in her shoulder. She pulls him tight, resting her chin against his hair. <i>Hold the embrace for two full beats without overplaying it.</i>
-
----
-
- <b>SHOT 8 </b><i><b>(0:49–0:54)</b></i>
-
-<b>Camera & Lighting:</b> Medium close-up of the delivery partner in the corridor. Soft hallway light frames his profile.
-
-<b>Action:</b> He glances briefly toward the doorway. A faint, understanding smile crosses his face. He doesn’t intrude or linger for thanks—he simply steps back as the door eases shut and turns toward the staircase.
-
-<b>Sound / Music:</b> Muffled sobs fade gently behind the closing door. Music settles into a calm, steady pulse.
-
-<b>Dialogue:</b> None. <i>Keep the reaction understated; the emotional centre stays with the family.</i>
-
----
-
- <b>SHOT 9 </b><i><b>(0:54–1:00)</b></i>
-
-<b>Camera & Lighting:</b> Wide tracking shot from behind the delivery partner walking down the quiet corridor.
-
-<b>Action:</b> Camera follows behind him—the white <b>ZOMATO</b> lettering on his red uniform stays crisp against the warm hallway glow. Frame dissolves cleanly into a minimal red-and-white Zomato end card.
-
-<b>Sound / Music:</b> Soft footsteps down the corridor. Music resolves onto one warm, resonant piano chord.
-
-> <b>VOICEOVER</b> <i>(warm, unhurried Hindi)</i>: “Apno ka saath kabhi nahi chhoot-ta… bas samay ke saath badal jaata hai.”
-
-<b>END FRAME:</b> ZOMATO LOGO.
-
----
-
- <b>CREATIVE SYNOPSIS & TAGLINE OPTIONS</b>
-
-Built around a father-and-son birthday ritual, <i>“Apno Ka Saath”</i> explores the quiet void left after a father’s passing—and a mother’s determination to keep his promise alive. Moving beyond transactional food-delivery tropes, the campaign shows how a familiar everyday service can step gently into deeply personal human moments without ever forcing itself into the spotlight.
-
-- <b>Preferred Tagline:</b> <i>“Apno ka saath kabhi nahi chhoot-ta… bas samay ke saath badal jaata hai.”</i>
-- <b>Alternate Tagline:</b> <i>“Rishta wahi rehta hai. Bas use nibhane wale badal jaate hain.”</i>`,
+<caption>Speculative concept. Bakery availability, packaging and delivery-note features should be confirmed before production.</caption>`,
   "end-a-war": `Every capital on earth knows how to price an artillery shell, count interceptor missiles and map a drone corridor. Ask how a war might end and the language becomes strangely vague. We hear about resolve, leverage and red lines. The actual terms of a settlement are usually left for another day.
 
 That imbalance is not just a failure of imagination. Modern states have built elaborate institutions for preparing to fight and far weaker ones for preparing to stop.
@@ -238,29 +119,29 @@ Pattinson's advantage is that he knows what it is like to be trapped inside an i
 The Bond role may turn out to be his biggest transformation yet, or it may pull him back into a familiar kind of stardom. No one can know before the film exists. What makes the choice compelling is the contradiction: an actor who spent years escaping a global franchise is now being asked to carry another one.
 
 The interesting question is not whether Pattinson can look like James Bond. It is whether the people making the film will let him bring the parts of his career that made him an unexpected choice in the first place.`,
-  "windowless-hallway": ` EDITORIAL CONTROL
+  "windowless-hallway": `I bring up the sink because television anchors only ever show my city as grey dust and red arrows on an interactive map. Three months ago, I was thirty-four, running a one-bay motorbike shop out of a rented lockup and buying my six-year-old boy cheap vinyl footballs that went soft by Wednesday. My fingernails stayed black with axle grease.
 
-DOCUMENTARY SCRIPT · PRODUCTION HANDOFF
+War hits differently depending on what sits in your bank account. Families with relatives abroad and enough savings packed their suitcases early. A line of sedans stretched past the cement factory before dark. People like me stayed. Moving costs money we do not have. If I padlock the shutter and walk away from two hydraulic jacks and a box of spark plugs, nobody feeds the three of us next month.
 
-I bring up the sink because television anchors only ever show my city as grey dust and red arrows on an interactive map. Three months ago I was thirty-four years old, running a one-bay motorbike shop out of a rented lockup and buying my six-year-old boy cheap vinyl footballs that went soft by Wednesday. My fingernails stayed black with axle grease.
+Within two weeks, you learn the architecture of a cheap flat by touch. In our two-room place, the only spot without exterior glass is between the bathroom doorframe and the gas stove, barely wide enough for three people sitting with their knees against their chests. A sharp crack nearby means the glass is already coming in; you do not bother ducking for those. What sends us scrambling is the heavy, low boom from two districts over, the kind that makes the mismatched teacups chatter against the metal rack. My wife grabs the torn supermarket bag with our birth certificates and our son's blue asthma inhaler. I scoop the boy up under one arm.
 
-War hits differently depending on what sits in your checking account. Families with foreign relatives and savings packed their suitcases in the first forty-eight hours-the line of sedans toward the border stretched past the cement factory before dark. People like me stayed put. Moving costs money we don't have, and if I padlock my shutter and walk away from two hydraulic jacks and a box of spark plugs, nobody feeds the three of us next month.
+He feels lighter every Tuesday. Nothing clinical—just a six-year-old shooting up half an inch while dinner shrinks by two spoonfuls. Cooking oil moved to the top cupboard beside the cough syrup last month. We measure it with a teaspoon now instead of pouring from the bottle. Yesterday my wife boiled plain rice with salt and a small fistful of red lentils, served two bowls and told our son she was not hungry because she had been tasting the pot as she cooked. Watching her swallow warm tap water over the sink, I kept my eyes on my plate. If you call out a lie like that at the table, you take away the only dignity left in the room.
 
-Within two weeks, you learn the architecture of a cheap flat by touch. In our two-room place, the only spot with no exterior glass sits between the bathroom doorframe and the gas stove-barely wide enough for three knees-up bodies on cold tile. A sharp crack nearby means the glass is already coming in; you don't bother ducking for those. What sends us scrambling is the heavy, low boom from two districts over, the kind that makes the mismatched teacups chatter against the metal rack. My wife grabs the torn supermarket bag holding our birth certificates and our son's blue asthma inhaler. I scoop the boy up under one arm.
+Television makes people under siege look saintly, always whispering brave encouragements in basements. Mostly we are exhausted and mean to each other over nothing. On Thursday, my wife kicked over the water bucket in the dark. I shouted at her so harshly our son froze against the wall. Five minutes later I sat beside her and scrubbed the dirty grout with an old rag. Neither of us knew how to apologise for being frightened.
 
-He feels lighter every Tuesday. Nothing clinical-just a six-year-old shooting up half an inch while dinner shrinks by two spoonfuls. Cooking oil moved onto the top cupboard beside the cough syrup last month, measured out with a teaspoon instead of poured from the bottle. Yesterday my wife boiled plain rice with salt and a small fistful of red lentils, dished out two bowls, and told our son she wasn't hungry because she had been tasting the pot as she cooked. Watching her throat work when she drank warm tap water over the sink, I kept my eyes glued to my plate. If you call out a lie like that at the table, you take away the only dignity left in the room.
+The hardest part of fatherhood here has nothing to do with shrapnel. At six, my boy still assumes I can stop anything bigger than a stray dog. When the power cuts and the stairwell goes black, he feels around until all five small fingers close around my thumb. If my pulse jumps, he goes quiet and stares at where my face ought to be.
 
-Television makes people under siege look saintly, always whispering brave encouragements in basements. Mostly we are exhausted and mean to each other over nothing. On Thursday, when my wife accidentally kicked over the water bucket in the dark, I shouted at her so harshly our son froze against the wall. Five minutes later I sat next to her scrubbing dirty grout with an old rag because neither of us knew how to apologize for being terrified. 
+So I keep my voice flat and stupid. When plaster dust sifts onto our hair after a strike several streets away, I tell him the clouds have a cold and have just sneezed. Or that the drunken giants upstairs dropped an old wardrobe. Once in a while he laughs—a thin, bright giggle bouncing off the bathroom tiles while the living-room window vibrates behind its strip of masking tape. The sound turns my stomach every time. I am lying to him with a straight face because I cannot keep a single piece of hot steel off this roof.
 
-The hardest part of fatherhood here has nothing to do with shrapnel. At six years old, my boy still assumes I can stop anything bigger than a stray dog. When the grid cuts at eight every night and the stairwell goes pitch-black, he feels around in the dark until all five of his small fingers lock onto my thumb. If my pulse jumps through my skin, he goes dead quiet and stares at where my face ought to be.
+Last week the rubber sole peeled off his left sneaker. I scraped out the dirt, spread black workshop adhesive along the seam and clamped it under a car battery overnight. In the morning I sold him on his brand-new racing boots.
 
-So I keep my voice flat and stupid. When plaster dust sifts onto our hair from a strike four streets south, I tell him the clouds have head colds and just sneezed, or that drunken giants upstairs dropped an old wardrobe. Once in a while he actually laughs-a thin, bright giggle bouncing off dark bathroom tiles while the living-room windowpane vibrates behind masking tape.That sound turns my stomach every time. I am lying to him with a straight face because I cannot keep a single piece of hot steel off this roof. Last week the rubber sole peeled clean off his left sneaker; I scraped the dirt out, smeared black workshop rubber cement along the seam, clamped it under a car battery overnight, and sold him on his brand-new “racing boots.”
+People watching from quiet kitchens seem puzzled that ordinary men here do not either pack a handcart and leave or choose a loud political side. Sitting on hallway tiles at two in the morning while a child coughs up plaster grit, your brain stops holding big words like sovereignty or surrender. You count AA batteries. You calculate whether two kilos of flour will last until Monday. You wonder whether the cheap brown packing tape across the bedroom glass will hold if the next shockwave lands closer.
 
-Outsiders watching from quiet kitchens always seem puzzled why ordinary men here don't either pack a handcart and walk out or pick a loud political side. Sitting on hallway tiles at two in the morning while a child coughs up plaster grit, your brain stops holding big words like sovereignty or surrender. You count AA batteries. You calculate whether two kilos of flour will stretch past Monday, and wonder whether the cheap brown packing tape X-ed across the bedroom glass will hold if the next shockwave lands closer.
+Last Tuesday night, the ceiling bulb blinked and stayed lit for twenty minutes. My boy cheered as if we had qualified for the World Cup. He spun around the narrow rug because he could see both of us without a flashlight. By ten, the street was black again. Nobody writing a history book will ever give those twenty minutes of yellow electricity a footnote.
 
-Last Tuesday night around 9:14, the ceiling bulb blinked violently and stayed lit for twenty minutes. My boy cheered as if we had qualified for the World Cup, spinning around the narrow rug just because he could see both of us clearly without a flashlight. By ten to ten the street went black again, and nobody in any history department will ever write a footnote about those twenty minutes of yellow electricity.
+The sirens went quiet an hour before dawn. None of us bothered taking off our coats before lying down. My wife pulled two damp wool blankets over the tiles. Our son fell asleep with his cheek against my greasy work sleeve, still wearing his glued-up sneakers in case a whistle blew before sunrise.
 
-The sirens went quiet an hour before dawn, though none of us bothered taking off our coats before lying down. My wife pulled two damp wool blankets over the tiles. Our son fell asleep with his cheek jammed against my greasy work sleeve, still wearing his glued-up sneakers in case a whistle blows before sunrise. In an hour I will walk four blocks and lift my garage shutter just high enough to duck underneath, hoping somebody on this street still needs a punctured inner tube patched before noon.`,
+In an hour I will walk four blocks and lift my garage shutter just high enough to duck underneath. Someone on this street may still need a punctured inner tube patched before noon.`,
   "washington-gravity-well": `The 2026 midterms did something American politics had been threatening to do for years: they changed the balance of power in Washington without changing the occupant of the White House.
 
 Democrats won control of both chambers of Congress. By the time the new Congress convenes in January, they are expected to hold a 56–44 Senate majority and a substantial majority in the House. Hakeem Jeffries is positioned to become Speaker. Donald Trump remains president, but the second half of his term will be fought under divided government.
@@ -360,206 +241,106 @@ Standalone editorial manuscript. Preserve the author's thesis, voice and structu
 घड्याळात साडेबारा वाजलेत. लॅपटॉप बंद करून मी उठतो. मुख्य दरवाजाची कडी नीट लावली आहे ना, याचा अंदाज घेतो. आतल्या खोलीत मुलगा आणि मुलगी गाढ झोपलेत त्यांच्यावरची चादर नीट करतो. किमान या चार भिंतींच्या आत तरी ती आज रात्री सुरक्षित आहेत.
 
 उद्या सकाळी सहाचा गजर वाजेल. पोरं पुन्हा त्याच खड्डे पडलेल्या, बेभरवशाच्या रस्त्यांवरून कॉलेज आणि शाळेला निघतील. मी पुन्हा इस्त्रीचा शर्ट अंगावर चढवून, चेहऱ्यावरचा थकवा पुसून कामावर निघेन. बाहेरची गुंडगिरी थांबणार नाही आणि सत्तेचा बाजारही सुरूच राहील-आपल्याकडे फक्त एकच पर्याय उरलाय, कुणापुढेही न तुटता उद्याचा दिवस अंगावर घ्यायचा.`,
-  "bhonga-reel": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
+  "bhonga-reel": `<b>भोंग्यापासून रीलपर्यंत: प्रचार बदलला, प्रश्न बदलले का?</b>
 
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
+पंधरा वर्षांपूर्वी गावात निवडणूक लागली की प्रचाराची चाहूल आधी आवाजातून लागायची. धुळीने माखलेली जीप वेशीत शिरायची. छतावरचे भोंगे उमेदवाराचं नाव पुन्हा पुन्हा सांगायचे. संध्याकाळी पारावर सभा भरायची. भाषण संपल्यावर खरा कार्यक्रम सुरू व्हायचा—कोणीतरी पाण्याचा प्रश्न काढायचा, कुणी रस्त्याबद्दल विचारायचं, तर एखादा शेतकरी मागच्या वर्षीच्या आश्वासनाची आठवण करून द्यायचा.
 
-## EDITORIAL CONTROL
+त्या काळातलं राजकारण आदर्श होतं असं नाही. गावात जातीय समीकरणं होती, स्थानिक दबाव होता, आणि भोंग्याचा आवाज म्हणजे लोकशाहीचा पुरावा नव्हता. पण प्रचारात नेत्याला लोकांसमोर थांबावं लागायचं. प्रश्न विचारणारा माणूस समोर दिसायचा.
 
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
+आज उमेदवार गावात येतो तेव्हा त्याच्यासोबत कार्यकर्त्यांइतकेच कॅमेरे दिसतात. ड्रोन, गिम्बल आणि मोबाईलवर शूट झालेली भेट काही तासांत रील बनून हजारो स्क्रीनवर पोहोचते. नेत्याने घरात बसून भाकरी खाल्ली, शेतात माती हातात घेतली किंवा वृद्ध महिलेची विचारपूस केली—प्रत्येक क्षणाला एक फ्रेम, एक संगीताचा तुकडा आणि एक कॅप्शन मिळतं.
 
----
+यात वाईटच आहे असं म्हणता येणार नाही. छोट्या गावातल्या उमेदवाराला कमी खर्चात मोठ्या प्रेक्षकांपर्यंत पोहोचता येतं. एखाद्या स्थानिक प्रश्नाचा व्हिडिओ प्रशासनापर्यंत पोहोचू शकतो. आधी मुख्य प्रवाहातील माध्यमांत जागा न मिळणाऱ्या आवाजांनाही डिजिटल माध्यमांनी व्यासपीठ दिलं आहे.
 
-<b>गावच्या पारावर बसून नेत्याच्या डोळ्याला डोळा भिडवून प्रश्न विचारण्याची सवय महाराष्ट्रातून हळूहळू गायब होतेय आणि तिची जागा तीस सेकंदांच्या स्लो-मोशन कॅमेऱ्यांनी घेतली आहे.</b>
+मग अडचण नेमकी कुठे आहे?
 
----
+अडचण तेव्हा सुरू होते, जेव्हा भेटीचा व्हिडिओ हा कामाचा पुरावा बनतो. नेत्याने एखाद्या घरात जेवण केलं, याचा अर्थ त्या घरापर्यंत पाणी पोहोचलं असा होत नाही. शेतकऱ्याच्या हातातली माती कॅमेऱ्यात दिसते; पण त्याच्या पिकाला बाजारभाव मिळाला का, याचं उत्तर त्या रीलमध्ये नसतं.
 
-पंधरा-वीस वर्षांपूर्वी महाराष्ट्रातल्या कुठल्याही तालुक्याच्या गावात निवडणूक लागली की आधी भोंग्याचा आवाज कानावर यायचा. पांढऱ्या रंगाची जुनी जीप धूळ उडवत वेशीवरून आत शिरायची, छतावर बांधलेल्या दोन भोंग्यांतून उमेदवाराच्या नावाची घरघरती घोषणा घुमायची. दुपार टळली की गावच्या पारावरचा दगडी कट्टा गजबजून जायचा.
+पूर्वी गावातल्या कार्यकर्त्याला लोकांच्या रोजच्या अडचणी माहीत असायच्या. तो सतरंजी टाकायचा, सभा जमवायचा, घरोघरी निरोप द्यायचा. त्याच्या कामात राजकीय निष्ठा होती, कधी स्वार्थही होता; पण गावाशी त्याचा रोजचा संबंध होता. आता डिजिटल प्रचारासाठी बाहेरची एजन्सी, कंटेंट क्रिएटर आणि सोशल मीडिया टीम काम करतात. हे व्यावसायिक काम आहे. त्यांना चांगला व्हिडिओ बनवता येतो. पण गावातल्या नळाला तीन दिवस पाणी का येत नाही, हे त्यांना माहीत असेलच असं नाही.
 
-कुणी बाकड्यावर बसून पितळी कपबशीतून वाफाळलेला चहा प्यायचं, कुणी ग्रामपंचायतीच्या पाण्याच्या टाकीवर चुना-गेरूने रंगवलेलं चिन्ह पाहत हिशेब मांडायचं. संध्याकाळी पिवळ्या बल्बच्या उजेडात जेव्हा सभा जमायची, तेव्हा नेत्याचं भाषण ऐकण्याइतकाच कळीचा भाग असायचा तो गावकऱ्यांच्या थेट नजरेचा. मागच्या निवडणुकीत ओढ्यावरचा बंधारा वाहून गेला तेव्हा कुठे होतात, असा साधा प्रश्न एखाद्या शेतकऱ्याने भर चौकात उभं राहून विचारला की अख्ख्या सभेचा नूर पालटून जायचा. खोटं बोलायचं तरी समोर बसलेल्या शंभर डोळ्यांचा संकोच वाटायचा.
+रीलची मर्यादा तिच्या लांबीपेक्षा तिच्या निवडीमध्ये आहे. कॅमेऱ्याला जे दाखवायचं आहे ते दाखवता येतं. प्रश्न विचारणारा आवाज कट करता येतो. उत्तर अडखळलं तर दुसरा टेक घेता येतो. पोस्टखाली टीका आली तर ती दुर्लक्षित करता येते किंवा तिच्यावर वाद सुरू करता येतो. प्रत्यक्ष सभेत मात्र प्रश्न विचारणारा माणूस तुमच्यासमोर उभा असतो.
 
-आता निवडणुका तशा लागत नाहीत. आता प्रचाराचा मुहूर्त गावच्या वेशीवर नाही, तर मुंबईतल्या किंवा पुण्यातल्या एखाद्या काचेच्या कार्यालयात होतो. नेत्याने सकाळी कोणत्या रंगाचा फेटा बांधावा आणि गाडीतून उतरताना कॅमेऱ्याचा अँगल खालून वर कसा असावा, याचं वेळापत्रक आठवडाभर आधी ठरलेलं असतं.
+तरीही दोष फक्त सोशल मीडियाचा नाही. प्रेक्षक म्हणून आपणही प्रचाराला मनोरंजनासारखं पाहू लागलो आहोत. नेत्याचा फेटा, गाडी, भाषणातला पंच आणि विरोधकावरची टीका यांची क्लिप पुढे पाठवतो. पण त्याच नेत्याने मागच्या निवडणुकीत दिलेल्या आश्वासनांची यादी शोधून पाहतो का? जिल्हा परिषद शाळेचं छप्पर, ग्रामीण रुग्णालयातील बंद मशीन किंवा गावाला जोडणारी एसटी—या प्रश्नांवर त्याला सार्वजनिकरीत्या उत्तर द्यायला लावतो का?
 
----
+डिजिटल प्रचाराला विरोध करून जुन्या भोंग्यांकडे परत जाण्याचा प्रश्न नाही. साधनं बदलणारच. प्रश्न एवढाच आहे की साधनं बदलताना उत्तरदायित्व कमी होता कामा नये.
 
-तालुक्यातल्या एखाद्या वाडीत उमेदवार पोहोचतो, तेव्हा त्याच्यासोबत स्थानिक कार्यकर्त्यांपेक्षा जास्त मोबाईल गिमबल आणि ड्रोन कॅमेरे फिरताना दिसतात. एखाद्या झोपडीवजा घरात जमिनीवर बसून चुलीवरची भाकरी मोडताना दोन-तीन कोनांतून शूट होतं. नेत्याची गाडी वेशीबाहेर पडायच्या आत पुण्यातला व्हिडिओ एडिटर त्या क्लिपवर काळजाला भिडणारं बॅकग्राऊंड म्युझिक चढवतो. संध्याकाळी सात वाजेपर्यंत लाखो लोक आपल्या खिशातल्या स्क्रीनवर तोच ‘साधेपणा’ पाहत बसतात.
+रीलमध्ये दिसणारी भेट आणि प्रत्यक्षात पूर्ण झालेलं काम यांच्यात फरक ठेवायला हवा. उमेदवाराने गावात येऊन काय बोललं, त्याने कोणतं आश्वासन दिलं आणि ते पूर्ण करण्यासाठी पुढे काय केलं—याची नोंद सार्वजनिक असायला हवी. पक्षांनी प्रचाराच्या व्हिडिओइतक्याच गांभीर्याने कामाचा अहवालही प्रसिद्ध केला पाहिजे. मतदारांनीही व्हायरल क्लिपपेक्षा स्थानिक कामाचा हिशेब मागायला हवा.
 
-पण ज्या घरात बसून ती भाकरी खाल्ली, त्या घरातल्या मुलीला दहावीनंतर तालुक्याच्या कॉलेजला जायला रोजची एसटी का मिळत नाही, यावर एक मिनिटही कॅमेरा थांबत नाही.
+आजही महाराष्ट्रातले पार आणि कट्टे रिकामे झालेले नाहीत. अनेक गावांत लोक तिथे बसून राजकारणावर बोलतात. फक्त आता त्यांच्या हातात चहाचा कप आणि मोबाईल दोन्ही आहेत.
 
-या बदलामुळे गावागावांतला जुना राजकीय कार्यकर्ताही बाजूला फेकला गेलाय. पूर्वी सतरंज्या टाकणारा, घरोघरी चिठ्ठ्या पोहोचवणारा कार्यकर्त्यांचा एक थर असायचा; त्याला लोकांच्या रोजच्या अडचणींची नस सापडलेली असायची. आज त्याची जागा पगारी डिजिटल एजन्सीज आणि तासावर काम करणाऱ्या स्थानिक ‘कंटेंट क्रिएटर्स’नी घेतली आहे. ज्याची पोस्ट जास्त फिरते, तो पक्षातला मोठा नेता ठरतो—गावातल्या कुणाच्या घरात पाणी येत नाही, याची त्याला पर्वा नसते.
+भोंग्याचा आवाज कमी झाला. रीलचा आवाज वाढला. पण लोकशाहीचा खरा आवाज अजूनही तोच आहे—नेत्याला समोर बसवून विचारलेला साधा प्रश्न: “मागच्या वेळी जे सांगितलं होतं, त्याचं काय झालं?”`,
+  "radhanagari-samata": `<b>शाहू महाराज: समतेचा विचार आणि त्यामागची उभारलेली व्यवस्था</b>
 
----
+२६ जुलै १९०२ रोजी कोल्हापूर संस्थानाच्या गॅझेटमध्ये एक सरकारी आदेश प्रसिद्ध झाला. संस्थानातील मागासवर्गीयांसाठी सरकारी सेवेतल्या रिक्त जागांपैकी पन्नास टक्के जागा राखीव ठेवण्याचा तो निर्णय होता. आज आरक्षणावरील चर्चा करताना आपण या आदेशाचा उल्लेख करतो; पण त्यामागचा विचार समजून घेतला तर शाहू महाराजांचं काम केवळ एका ऐतिहासिक टक्केवारीपुरतं मर्यादित राहत नाही.
 
-या नव्या प्रचाराचा नेत्यांना मिळालेला सगळ्यात मोठा फायदा वेगळाच आहे: इथे कुणालाच प्रतिप्रश्न विचारता येत नाही. कट्ट्यावर समोरासमोर बसून बोलताना माणूस अडखळतो, तोंडावर ऐकवून घेतो, वेळेप्रसंगी माघारही घेतो. रीलमध्ये तो अडथळाच उरलेला नाही. तुम्हाला जेवढं दाखवायचंय तेवढंच कापून-छाटून पडद्यावर येतं. खाली कमेंट बॉक्समध्ये कोणी खरं शंका विचारली, तर त्याला गप्प बसवायला चोवीस तास जागणारी सायबर फौज बसलेली असते.
+त्या आदेशात एक साधा प्रश्न होता: शिक्षण घेण्याची संधी दिली, पण उच्च शिक्षणानंतर सरकारी सेवेत प्रवेशच मिळत नसेल, तर त्या शिक्षणाचा उपयोग कोणाला? कोल्हापूरच्या प्रशासनात काही मोजक्या सामाजिक गटांचं वर्चस्व होतं. शिक्षण आणि नोकरी यांच्यातील दुवा तुटलेला असेल, तर वंचित समाजाला केवळ शाळेत प्रवेश देऊन समान संधी निर्माण होत नाही.
 
-जिल्हा परिषद शाळेचं पावसाळ्यात गळणारं छत किंवा ग्रामीण रुग्णालयात सहा महिन्यांपासून बंद असलेली एक्स-रे मशीन—हे विषय तीस सेकंदांच्या उभ्या व्हिडिओत बसत नाहीत. कारण मोबाईलच्या अल्गोरिदमला आकडेवारी नको असते. त्याला तात्पुरता राग लागतो, किंवा प्रतिस्पर्ध्याची खिल्ली उडवणारा दोन ओळींचा पंच लागतो. म्हणूनच गेल्या काही वर्षांत महाराष्ट्रातल्या राजकीय सभांमधून धोरणांची चर्चा झपाट्याने आटली आहे. नेते आता जनतेचा मूड समजून घेण्यापेक्षा क्लिप कशी ‘व्हायरल’ होईल, याचा विचार आधी करतात.
+शाहू महाराजांनी म्हणूनच नोकरीतील प्रतिनिधित्वाचा प्रश्न थेट हाताळला. १९०२ च्या आदेशाने सर्व जातींच्या रिक्त पदांपैकी पन्नास टक्के जागा त्या काळी ‘मागासवर्गीय’ म्हणून वर्गीकृत केलेल्या समाजघटकांसाठी राखीव ठेवल्या. प्रत्येक विभागाने नियुक्त्यांचा अहवाल सादर करावा, अशी अटही होती. म्हणजे निर्णय जाहीर करून थांबायचं नव्हतं; त्याची अंमलबजावणी तपासायची होती.
 
----
+पण सरकारी नोकरीत जागा राखून ठेवली म्हणून गावातला विद्यार्थी कोल्हापुरात येऊ शकत नव्हता. त्याच्याकडे प्रवासाचा खर्च नसेल, राहण्याची सोय नसेल, जेवणाची व्यवस्था नसेल, तर शिक्षणाचा दरवाजा कागदावर उघडा राहतो. शाहू महाराजांनी वसतिगृहांच्या उभारणीला महत्त्व दिलं. विविध जाती आणि समुदायांतील विद्यार्थ्यांसाठी वसतिगृहं सुरू झाली. मिस क्लार्क बोर्डिंग त्यापैकी एक होतं. शिक्षणाच्या संधीला निवारा आणि अन्नाची जोड देणं, हा त्यांच्या धोरणाचा महत्त्वाचा भाग होता.
 
-या सगळ्यात मतदारही नकळत प्रेक्षकाच्या भूमिकेत शिरलाय. आपण मतदान करतोय की एखाद्या क्रिकेट मॅचचे हायलाईट्स पाहून टाळ्या वाजवतोय, याचा फरक पुसट होत चाललाय. नेत्याचा ‘लूक’, त्याची चालण्याची ढब आणि मागचं संगीत यावर चर्चा होते—पण पाच वर्षांपूर्वी दिलेल्या एकाही आश्वासनाची जुनी क्लिप कोणी काढून ठेवत नाही.
+त्यांच्या सुधारणांचा आवाका शिक्षण आणि नोकरीपुरता नव्हता. ग्रामीण प्रशासनातील पिढीजात वतनव्यवस्था, अस्पृश्यतेच्या प्रथा आणि सामाजिक बहिष्कार यांवर त्यांनी हस्तक्षेप केला. या प्रत्येक निर्णयाचा तपशील वेगळा अभ्यासण्यासारखा आहे; मात्र त्यामागचा समान धागा स्पष्ट दिसतो—सत्तेच्या आणि ज्ञानाच्या साधनांवर काही घराण्यांची मक्तेदारी राहू नये.
 
-आजही संध्याकाळी महाराष्ट्रातल्या गावागावांत पार आणि कट्टे भरतात. फक्त पूर्वी तिथे पाच माणसं एकमेकांच्या तोंडाकडे पाहून गावच्या कारभाराचे वाभाडे काढायची; आज त्यातले चार जण मान खाली घालून आपापल्या स्क्रीनवर बोटं सरकवत असतात—एकमेकांच्या शेजारी बसून, पण प्रत्येकाच्या खिशात वेगळाच प्रचार सुरू असतो.
+राधानगरी धरणाची कल्पना आणि उभारणीही याच व्यापक विकासदृष्टीचा भाग होती. भोगावती नदीवरील या प्रकल्पाची सुरुवात शाहू महाराजांच्या काळात झाली. १९०७ मध्ये प्रकल्पाची आखणी पुढे आली आणि १९०९ मध्ये बांधकामाला सुरुवात झाली. महाराजांच्या आयुष्यात धरण पूर्ण झालं नाही; पाणी साठवण्याचं काम १९५४ मध्ये सुरू झालं. त्यामुळे आजचा जलसाठा हा एका राजाच्या एकट्या कार्यकाळाचा परिणाम नसून अनेक दशकांच्या सार्वजनिक कामाचा वारसा आहे. तरीही एवढ्या दीर्घकालीन सिंचन प्रकल्पाचा विचार त्या काळात सुरू करणं हे त्यांच्या आर्थिक आणि प्रशासकीय दृष्टिकोनाचं उदाहरण आहे.
 
-<p />`,
-  "radhanagari-samata": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
+शाहू महाराज आणि डॉ. बाबासाहेब आंबेडकर यांचं नातंही या विचाराला मानवी संदर्भ देतं. १९२० मध्ये माणगाव येथे झालेल्या बहिष्कृत वर्गांच्या परिषदेत शाहू महाराज उपस्थित होते. त्यांनी आंबेडकरांच्या नेतृत्वाचं सार्वजनिक कौतुक केलं. ‘मूकनायक’ सुरू करण्यासाठी त्यांनी आर्थिक मदत केली, असे ऐतिहासिक लेखनात नमूद आहे. ही मदत केवळ एका वृत्तपत्राला दिलेली मदत नव्हती; वंचित समाजाला स्वतःचा आवाज आणि सार्वजनिक व्यासपीठ मिळावं, यासाठीचा पाठिंबा होता.
 
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
+शाहू महाराजांच्या कार्याकडे पाहताना त्यांना दोषरहित महामानव बनवण्याची गरज नाही. ते त्यांच्या काळातील सामाजिक आणि राजकीय मर्यादांमध्ये काम करणारे संस्थानिक होते. पण त्यांनी आपल्या अधिकाराचा वापर विद्यमान सामाजिक श्रेणी जशीच्या तशी ठेवण्यासाठी केला नाही. त्यांनी प्रशासन, शिक्षण, निवारा आणि पायाभूत सुविधा यांत बदल घडवण्याचा प्रयत्न केला.
 
-## EDITORIAL CONTROL
+आज त्यांच्या नावाने चौक, स्मारकं आणि योजना आहेत. त्या स्मरणाला अर्थ तेव्हाच येतो, जेव्हा त्यांच्या कामामागचा प्रश्न आपण पुन्हा विचारतो: ज्यांच्याकडे शिक्षण, नोकरी, निवारा आणि निर्णयप्रक्रियेत प्रवेश नाही, त्यांच्यासाठी व्यवस्था प्रत्यक्षात काय बदलते?
 
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
+समता भाषणात जाहीर करता येते. ती टिकवण्यासाठी नियम, संस्था, शाळा, वसतिगृहं आणि पायाभूत सुविधा उभ्या कराव्या लागतात. शाहू महाराजांच्या वारशाचा सर्वात महत्त्वाचा भाग कदाचित हाच आहे.`,
+  "multiplex-voice": `<b>मल्टिप्लेक्सच्या चौथ्या स्क्रीनवरचा मराठी सिनेमा</b>
 
----
+शुक्रवारी संध्याकाळी पुण्यातल्या एखाद्या मल्टिप्लेक्समध्ये जा. लॉबीच्या मध्यभागी मोठ्या हिंदी किंवा दक्षिण भारतीय चित्रपटाचा कटआऊट उभा असेल. पॉपकॉर्नच्या काउंटरवर रांग असेल. त्याच वेळी मराठी चित्रपटाचा शो कदाचित लहान स्क्रीनवर, कमी सोयीच्या वेळेला ठेवलेला असेल.
 
-<b>राजर्षी शाहू महाराजांचं आधुनिकपण पुस्तकी व्याख्यानांमधून आलेलं नव्हतं ते कोल्हापूरच्या धरणाच्या खडकातून, वसतिगृहांच्या भाकरीतून आणि सत्तेची मक्तेदारी मोडणाऱ्या एका सहीतून घडलं होतं. </b>
+या दृश्यावरून मराठी सिनेमाला प्रेक्षक नाहीत असा निष्कर्ष काढणं सोपं आहे. पण तो अपुरा आहे. प्रश्न प्रेक्षकांचा आहेच; त्याचबरोबर वितरण, जाहिरात, शोचे वेळापत्रक आणि निर्मात्यांची जोखीम उचलण्याची क्षमता यांचाही आहे.
 
----
+मराठी सिनेमाची ताकद मोठ्या सेटमध्ये किंवा महागड्या दृश्यांमध्ये कधीच नव्हती. श्वासने एका कुटुंबाच्या संकटातून प्रेक्षकाला आरोग्यव्यवस्थेच्या प्रश्नासमोर उभं केलं. हरिश्चंद्राची फॅक्टरीने भारतीय चित्रपटाच्या सुरुवातीची गोष्ट सांगितली. फँड्रीने जात आणि अपमान यांचा अनुभव एका मुलाच्या नजरेतून दाखवला. कोर्टने न्यायव्यवस्थेच्या दैनंदिन प्रक्रियेतून समाजातील असमानता उघड केली.
 
-२६ जुलै १९०२. लंडनमधल्या एका हॉटेलच्या खोलीत कोल्हापूर संस्थानाचा अठ्ठावीस वर्षांचा तरुण राजा बसलेला होता. बाहेर इंग्लंडचा थंडगार पाऊस पडत होता आणि या राजाच्या हातातल्या शाईतून एक असा सरकारी हुकूम उतरत होता, ज्याने भारतीय समाजव्यवस्थेच्या हजारो वर्षांच्या कोरीव दगडाला तडा दिला.
+२०१६ मध्ये सैराटने मराठी सिनेमाला मोठा व्यावसायिक आणि सांस्कृतिक क्षण दिला. त्याच्या यशाने दाखवून दिलं की स्थानिक बोली, ग्रामीण परिसर आणि जातीय वास्तव यांवर आधारित कथा व्यापक प्रेक्षकांपर्यंत पोहोचू शकतात. पण सैराटच्या यशाला फक्त कमी बजेट आणि दुःखाचा मसाला म्हणून समजून घेतलं, तर त्याच्या कथाकथनाची ताकदच दुर्लक्षित होते.
 
-‘करवीर गॅझेट’मधून निघालेल्या त्या एका जाहीरनाम्याने कोल्हापूर संस्थानाच्या प्रशासकीय नोकऱ्यांमध्ये मागासवर्गीयांसाठी थेट पन्नास टक्के जागा राखीव ठेवल्या.
+अलीकडच्या काळातही मराठी सिनेमाने वेगवेगळ्या प्रकारांत प्रयोग केले आहेत. वाळवीने काळ्या विनोदातून थ्रिलर उभा केला. आत्मपॅम्फ्लेटने एका शाळकरी मुलाच्या अनुभवातून सामाजिक बदलांकडे पाहिलं. स्थळने लग्नाच्या बाजारातील स्त्रीच्या अनुभवावर शांत पण अस्वस्थ करणारी नजर टाकली. या चित्रपटांची भाषा, लय आणि विषय वेगवेगळे आहेत. त्यांना एका ‘मराठी सिनेमाच्या शैली’त बसवण्याची गरज नाही.
 
-आज शंभर-सवाशे वर्षांनंतर आपल्याला हा निर्णय सोपा वाटतो. १९०२ मध्ये तो केवळ सामाजिक धाडस नव्हता—तो स्वतःच्याच दरबाराविरुद्ध पुकारलेला बंड होता. कोल्हापूरमधल्या ज्या पारंपरिक वर्गाच्या हातात पिढ्यानपिढ्या कारभार आणि लेखणी एकवटलेली होती, त्यांच्याकडून थेट अस्वस्थता आणि कडवट विरोध उफाळून आला. पण शाहू महाराजांना पक्कं ठाऊक होतं की ज्यांच्या हातात कागद आणि खुर्ची नाही, त्यांच्यासाठी समतेच्या गप्पा म्हणजे केवळ तोंडाची वाफ असते.
+मग चांगले चित्रपट थिएटरमध्ये टिकत का नाहीत?
 
----
+पहिला अडथळा वितरणाचा आहे. मोठ्या निर्मितीसंस्थांकडे जाहिरातींसाठी मोठा निधी, देशभरातील वितरणसाखळी आणि थिएटरशी वाटाघाटी करण्याची ताकद असते. लहान मराठी चित्रपटाला अनेकदा मर्यादित स्क्रीन आणि कमी शो मिळतात. पहिल्या आठवड्यात प्रेक्षक कमी दिसले की शो कमी होतात; शो कमी झाले की प्रेक्षकांना चित्रपट पाहणं आणखी कठीण होतं. हा एक दुष्टचक्र आहे.
 
-पण फक्त नोकरीत जागा देऊन भागणार नव्हतं. खेड्यापाड्यातला पोरगा कोल्हापुरात शिकायला येणार कसा? त्याला शहरात भाकरी कुठे मिळणार आणि डोक्यावर छत कोण देणार?
+दुसरा अडथळा प्रमोशनचा आहे. चांगला चित्रपट बनवणं आणि तो योग्य प्रेक्षकांपर्यंत पोहोचवणं ही दोन वेगळी कामं आहेत. छोट्या निर्मात्याकडे ट्रेलर, मुलाखती, शहरनिहाय प्रचार आणि प्रदर्शनानंतरचा संवाद यासाठी पुरेसा पैसा नसेल, तर चित्रपटाबद्दल माहितीच पसरत नाही.
 
-महाराजांनी या प्रश्नाचं उत्तर भाषणातून नाही, तर विटा-सिमेंटमधून दिलं. १९०१ मध्ये सुरू झालेल्या व्हिक्टोरिया मराठा बोर्डिंगपासून त्यांनी कोल्हापुरात वसतिगृहांची एक अख्खी साखळीच उभी केली. जैन, लिंगायत, मुस्लिम, शिंपी, सोनार आणि तत्कालीन अस्पृश्य समजल्या जाणाऱ्या विद्यार्थ्यांसाठी त्यांनी मिस क्लार्क बोर्डिंगसारखी स्वतंत्र वसतिगृहे उभारली. पोरांच्या जेवणाची आणि निवाऱ्याची चिंता मिटली की त्यांच्यातला न्यूनगंड गळून पडतो, हे त्यांना जमिनीवरच्या अनुभवाने कळलं होतं.
+तिसरा भाग प्रेक्षकांच्या सवयींचा आहे. आपण मोठ्या हिंदी चित्रपटासाठी महागडं तिकीट काढतो; पण मराठी चित्रपटाबद्दल “ओटीटीवर येईल तेव्हा पाहू” असं म्हणतो. ओटीटीवर पाहणं चुकीचं नाही. मात्र प्रत्येक चित्रपटाला थिएटरमधील पहिल्या आठवड्याची कमाई आणि प्रेक्षकांचा प्रतिसाद महत्त्वाचा असतो. आपण चित्रपटाला संधीच दिली नाही, तर त्याच्या पुढच्या निर्मितीला पैसा मिळणं कठीण होतं.
 
-१९१७ मध्ये त्यांनी संस्थानात मोफत आणि सक्तीचं प्राथमिक शिक्षण जाहीर केलं. गावोगावच्या देवळांत आणि चावड्यांवर शाळा भरू लागल्या. आणि १९१८ मध्ये त्यांनी एक घाव दोन तुकडे करत गावपातळीवरचं पिढीजात ‘कुलकर्णी वतन’च रद्द करून टाकलं. गावच्या जमिनीचे उतारे आणि महसुली नोंदी एका ठराविक घराण्याच्या ताब्यात राहण्याऐवजी त्यांनी पगारी तलाठी नेमले—ज्यामध्ये सर्व जातींतल्या तरुणांना संधी मिळाली. सामाजिक सुधारणा नेमकी गावच्या पारावर जाऊन कशी राबवायची असते, याचा तो धडा होता.
+याचा अर्थ प्रत्येक मराठी चित्रपट चांगलाच असतो असं नाही. कमकुवत पटकथा, घाईघाईने केलेलं लेखन, साचेबद्ध विनोद आणि प्रमोशनमध्ये अतिरेक हे दोष मराठी सिनेमातही आहेत. भाषेच्या नावाखाली प्रत्येक निर्मितीला पाठिंबा देणं हा उपाय नाही. प्रेक्षकांनी दर्जाची मागणी करावी; निर्मात्यांनीही विषय, पटकथा आणि तांत्रिक कामात गुंतवणूक करावी.
 
----
+मराठी चित्रपटसृष्टीला फक्त भावनिक पाठिंबा नको. तिला चांगल्या वितरणाची, पारदर्शक शो-डेटाची, दीर्घकाळ टिकणाऱ्या थिएटर भागीदारीची आणि जोखीम वाटून घेणाऱ्या गुंतवणुकीची गरज आहे. त्याच वेळी प्रेक्षकांनीही चित्रपटाला त्याच्या भाषेमुळे नव्हे, तर त्याच्या कामगिरीमुळे संधी द्यायला हवी.
 
-त्यांचं आर्थिक शहाणपण तर त्याहूनही चकित करणारं होतं. आज पश्चिम महाराष्ट्रातल्या कोल्हापूर-सांगलीच्या पट्ट्यात जो हिरवागार ऊस डोलतोय, त्याचं मूळ १९०७ मध्ये भोगावती नदीवर महाराजांनी सुरू केलेल्या <b>राधानगरी धरणाच्या</b> बांधकामात आहे.
+मल्टिप्लेक्सच्या चौथ्या स्क्रीनवर लागलेला मराठी चित्रपट हा कमी महत्त्वाचा नाही. पण तो तिथेच राहू नये, यासाठी केवळ अभिमान पुरेसा नाही. चांगल्या चित्रपटाला प्रेक्षक, योग्य शो आणि टिकून राहण्याची संधी मिळाली पाहिजे.
 
-कोल्हापूर काही निजामासारखं किंवा बडोद्यासारखं अफाट खजिना असलेलं संस्थान नव्हतं. धरणाचं काम सुरू झालं खरं, पण पहिल्या महायुद्धाच्या काळात सरकारी तिजोरी आटली. पैशांची चणचण इतकी वाढली की बांधकाम वर्षानुवर्षे रेंगाळलं—प्रत्यक्षात हा प्रकल्प पुढे १९५० च्या दशकात जाऊन पूर्ण झाला. तरीही शंभर वर्षांपुढचा दुष्काळ रोखण्याचं स्वप्न त्यांनी त्या काळात पाहिलं होतं. इतकंच नाही, तर कोल्हापुरात शाहू स्पिनिंग मिल सुरू करून आणि चहा-कॉफीच्या लागवडीला चालना देऊन त्यांनी शेतीला उद्योगाशी जोडायचा प्रयत्न केला.
+भाषेचा सिनेमा तेव्हाच वाढतो, जेव्हा त्याला फक्त आपलेपणाने नाही तर प्रेक्षक म्हणूनही साथ दिली जाते.`,
+  "black-soil-account": `<b>काळ्या मातीचा हिशेब</b>
 
----
+बांधावरच्या लिंबाखाली बसलो आहे. तळहातावर सुकलेल्या काळ्या मातीचे कण चिकटलेत. समोर सोयाबीनची ओळ पिवळी पडतेय. आकाशात ढग नाहीत. दुपारच्या उन्हात शेताकडे पाहताना एक प्रश्न पुन्हा डोक्यात येतो—शहरातल्या माणसाला कांद्याचा भाव वाढला की त्याची बातमी होते; पण तोच कांदा शेतकऱ्याला दोन रुपये किलोने विकावा लागला, तर त्या दिवशी कोण बातमी करतो?
 
-या सगळ्या प्रवासाचा सगळ्यात जिवंत क्षण १९२० मध्ये माणगावच्या परिषदेत पाहायला मिळाला. ज्या काळात अस्पृश्य समजल्या जाणाऱ्या समाजातल्या तरुणाशी लोक बोलतही नव्हते, त्या काळात या करवीरच्या छत्रपतींनी भर सभेत तरुण भीमराव आंबेडकरांच्या खांद्यावर कौतुकाने हात ठेवून जाहीर केलं—“तुम्हाला तुमचा खरा पुढारी सापडला आहे. हा माणूस एक दिवस अख्ख्या हिंदुस्थानचं नेतृत्व करेल.” डॉ. आंबेडकरांचं ‘मूकनायक’ वृत्तपत्र आर्थिक अडचणीत आलं, तेव्हा कोणताही गाजावाजा न करता मदत पाठवणारा हातही शाहूंचाच होता.
+शेतकरी कर्जमाफी मागतो, हमीभाव मागतो, विम्याची भरपाई मागतो, असं आपण वारंवार ऐकतो. पण या मागण्यांच्या मागे असलेला हिशेब क्वचित पाहतो. बियाणं, खत, औषधं, डिझेल, मजुरी, पाणी, वाहतूक—पेरणीपासून बाजारापर्यंत प्रत्येक टप्प्यावर खर्च ठरलेला असतो. पीक हातात येईपर्यंत हवामान आणि बाजारभाव या दोन्हींची जोखीम शेतकऱ्याने उचललेली असते.
 
-आज शंभर वर्षांनंतर राधानगरीच्या धरणातलं पाणी तेच आहे, आणि चौकाचौकांत राजर्षी शाहूंचे पुतळेही दिमाखात उभे आहेत. फक्त महाराजांनी ज्या जातींच्या तटबंदीला सत्तेचा चाबूक वापरून सुरुंग लावला होता, आज नेमक्या त्याच जातींच्या नावाखाली सत्तेची नवी दुकाने सजली आहेत. पुतळ्याला हार घालायला आज कुणीच मागे राहात नाही—पण त्या पुतळ्याने ज्या एका सहीसाठी अख्ख्या व्यवस्थेशी वैर घेतलं होतं, तो जमिनीवरचा निर्भीडपणा मात्र कुणालाच नकोसा झालाय.
+माल विकायला गेला की चित्र बदलतं.
 
----
+शहरात कांद्याचे भाव वाढले की ग्राहकांच्या बजेटची चिंता रास्त आहे. सरकारवर किंमत कमी करण्याचा दबाव येतो. निर्यात धोरण बदललं जातं, साठ्यांवर निर्बंध येतात किंवा आयातीचा पर्याय वापरला जातो. या उपायांचा उद्देश ग्राहकांना दिलासा देणं असतो; पण त्याचा फटका शेतकऱ्याच्या विक्रीभावावर पडू शकतो. दुसरीकडे, भाव कोसळले की शेतकऱ्याला नुकसान भरून काढण्यासाठी तितक्याच वेगाने मदत मिळेल याची खात्री नसते.
 
-<p />`,
-  "multiplex-voice": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
+ग्राहक आणि शेतकरी यांना एकमेकांविरुद्ध उभं करणं चुकीचं आहे. शहरातला ग्राहकही महागाईने त्रस्त असतो. पण अन्नधान्याच्या किंमतीवर नियंत्रण ठेवताना उत्पादन करणाऱ्या माणसाचा खर्च आणि उत्पन्न यांचाही विचार झाला पाहिजे. अन्यथा स्वस्त अन्नाचा फायदा ग्राहकाला मिळेल, पण शेती टिकवण्याची किंमत शेतकरी एकटाच भरेल.
 
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
+निसर्गाची जोखीम वेगळी. कधी पेरणीनंतर पाऊस थांबतो. कधी काढणीच्या वेळी अतिवृष्टी होते. कधी कीड येते, कधी बाजारात एकाच वेळी मोठ्या प्रमाणात माल येतो. पीक विमा या जोखमीचा काही भाग कमी करू शकतो; पण दावा नोंदवण्याची प्रक्रिया, नुकसान मोजण्याची पद्धत आणि भरपाई मिळण्याचा कालावधी यावर शेतकऱ्यांचा विश्वास टिकला पाहिजे. दोनशे रुपयांची भरपाई आणि पिकाच्या प्रत्यक्ष नुकसानीत मोठी तफावत असेल, तर योजनेचा उद्देश कागदावरच राहतो.
 
-## EDITORIAL CONTROL
+शेतकरी कर्जमाफीची मागणी करतो, तेव्हा त्याला आळशी किंवा आर्थिकदृष्ट्या बेजबाबदार ठरवणं सोपं असतं. पण शेतीतील उत्पन्न अनिश्चित असताना कर्ज हे अनेकदा पुढच्या हंगामासाठी आवश्यक भांडवल असतं. कर्जमाफी हा कायमस्वरूपी उपाय नाही; ती संकटातून बाहेर काढणारी तात्पुरती मदत असू शकते. दीर्घकालीन उत्तरासाठी सिंचन, साठवणूक, प्रक्रिया उद्योग, बाजारपेठेपर्यंत पोहोच, पीक विविधीकरण आणि विश्वासार्ह किंमत-व्यवस्था आवश्यक आहेत.
 
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
+घरातला प्रश्न याहून कठीण आहे. माझा पंचवीस वर्षांचा मुलगा पुण्याला नोकरी शोधायला गेला. निघताना म्हणाला, “बाबा, या मातीत तुझं अर्धं आयुष्य गेलं. माझं इथे जाऊ देऊ नकोस.” त्याला शेतीचा तिरस्कार नाही. पण त्याला स्थिर उत्पन्न, स्वतःच्या पायावर उभं राहण्याची संधी आणि भविष्याची खात्री हवी आहे. गावातल्या अनेक तरुणांसमोर हाच प्रश्न आहे.
 
----
+शेतीत राहणं म्हणजे मागे पडणं, आणि शहरात जाणं म्हणजे यश—अशी विभागणी आपण तयार केली आहे. प्रत्यक्षात शेतीत आधुनिक तंत्रज्ञान, प्रक्रिया, साठवणूक, बाजारजोड आणि उद्योजकतेच्या संधी असू शकतात. पण त्या उभ्या करण्यासाठी पायाभूत सुविधा आणि स्थिर धोरण हवं. तरुणाला शेतीत राहण्याचा निर्णय आर्थिकदृष्ट्या शक्य वाटला पाहिजे.
 
-<b>तीनशे कोटींच्या हिंदी अ‍ॅक्शनपटांच्या कटआऊट्समागे दबूनही मराठी सिनेमाची खरी ताकद टिकून आहे ती भव्य सेटमध्ये नाही, तर आपल्याच घरातल्या अस्वस्थ प्रश्नांना हात घालण्याच्या धाडसात आहे.</b>
+संध्याकाळ होत आली आहे. फवारणी बाकी आहे. मोटार सुरू करायची आहे. उद्या बाजारात भाव काय असेल, पुढचा पाऊस कधी येईल, विम्याचा दावा कधी मंजूर होईल—यापैकी काहीच माझ्या हातात नाही.
 
----
+मला कुणाची सहानुभूती नको. माझ्या मालाला उत्पादनखर्चाचा विचार करून रास्त किंमत मिळावी, नुकसान झालं तर भरपाई वेळेवर मिळावी आणि पुढच्या हंगामासाठी कर्ज घेताना माझं घर धोक्यात पडू नये, एवढी अपेक्षा आहे.
 
-शुक्रवारच्या संध्याकाळी पुण्यातल्या किंवा दादरमधल्या कुठल्याही मल्टिप्लेक्सच्या लॉबीत पाऊल टाका. समोर मुख्य जागेवर तीनशे कोटींच्या हिंदी किंवा साऊथ अ‍ॅक्शन सिनेमाचा अवाढव्य पुठ्ठ्याचा कटआऊट उभा असतो. पॉपकॉर्नच्या काउंटरवर गर्दी उसळलेली असते. आणि बाजूच्या तिकीट खिडकीवर विचारलं, तर एखादा अस्सल मराठी सिनेमा स्क्रीन नंबर चारमध्ये सकाळी सव्वा दहाच्या किंवा दुपारी दीडच्या शोला टाकलेला असतो—जिथे जेमतेम वीस-पंचवीस खुर्च्या भरलेल्या असतात.
-
-वरकरणी पाहिलं तर हा असमान सामना वाटतो. एका हिंदी सिनेमाच्या एका आयटम साँगवर जेवढा खर्च होतो, तेवढ्या पैशांत इकडे अख्खा मराठी चित्रपट तयार होतो. तरीही गेल्या दोन दशकांत भारतीय चित्रपटसृष्टीला ज्या सिनेमांनी खऱ्या अर्थाने थबकवलं, त्यातला मोठा वाटा याच कमी बजेटच्या मराठी सिनेमांचा राहिला आहे.
-
-मराठी सिनेमाची ताकद कधीच बर्फाळ शिखरांवरच्या रोमँटिक गाण्यांमध्ये नव्हती. तो जेव्हा-जेव्हा उभा राहिला, तेव्हा आपल्याच मातीतल्या नकोशा वाटणाऱ्या प्रश्नांचा हात धरून उभा राहिला.
-
----
-
-२०१६ मध्ये नागराज मंजुळेंच्या <i>सैराट</i>ने तर बॉक्स ऑफिसची सगळी गणितंच उलथवून टाकली. चार कोटींच्या आसपासच्या खर्चात बनलेल्या एका सिनेमाने शंभर कोटींपलीकडे मजल मारली, तेव्हा मुंबईतल्या ट्रेड विश्लेषकांचे डोळे विस्फारले होते. करमाळा-जेऊरच्या रस्त्यावरचा ट्रॅक्टर, गावातल्या पाण्याच्या टाकीवरची भेट आणि जातीच्या भिंतींवर आदळून फुटणारी दोन कोवळी स्वप्नं—कोणत्याही फिल्मी मेकअपशिवाय पडद्यावर आली आणि कोल्हापूरपासून जळगावपर्यंत सिंगल स्क्रीन थिएटर्स हाऊसफुल्ल झाली.
-
-पण <i>सैराट</i> अचानक आभाळातून पडला नव्हता. त्याआधी <i>श्वास</i> आणि <i>हरिश्चंद्राची फॅक्टरी</i>ने साध्या माणसाची गोष्ट जागतिक पातळीवर नेऊन ठेवली होती. पुढे <i>फँड्री</i> आणि <i>कोर्ट</i>ने तर कॅमेऱ्याची नजर अधिक टोकदार केली. कोणताही भपका न माजवता, फक्त कोर्टाच्या एका खोलीत बसून किंवा गावकुसाबाहेरच्या डुकराच्या मागे धावणाऱ्या पोराचा पाठलाग करून अख्ख्या समाजव्यवस्थेचा एक्स-रे काढता येतो, हे या चित्रपटांनी सिद्ध केलं.
-
-हाच प्रवाह अलीकडच्या काळात आणखी प्रयोगशील झालाय. एकीकडे <i>वाळवी</i>सारखा काळा विनोदी थ्रिलर प्रेक्षकांना शेवटपर्यंत गुंगवून ठेवतो, तर दुसरीकडे <i>आत्मपॅम्फ्लेट</i> सारखा सिनेमा एका शाळकरी मुलाच्या नजरेतून आपल्या सामाजिक-राजकीय बदलांवर मिश्कील आणि तितकंच बोचरं भाष्य करतो. जयंत सोमलकरांचा <i>स्थळ</i> तर अगदी मोजक्या खर्चात बनला—आणि तरीही गावाकडच्या 'बघण्याच्या कार्यक्रमात' मुलींची होणारी कुचंबणा पाहताना थिएटरमधला प्रेक्षक अस्वस्थ होऊन खाली मान घालतो.
-
----
-
-इतका कसदार आशय असतानाही मग अनेक चांगले मराठी सिनेमे थिएटरमध्ये आठवडाभर का टिकत नाहीत? याचं अर्धं कारण वितरणाच्या गणितात आहे, तर अर्धं कारण आपल्या स्वतःच्या प्रेक्षकपणात दडलं आहे.
-
-मराठी चित्रपटसृष्टीकडे आजही मोठ्या बॉलिवूड स्टुडिओंसारखी देशभरातली वितरण साखळी नाही. कित्येकदा उत्तम चित्रपट केवळ प्रमोशनला पैसा नसल्यामुळे प्रेक्षकांपर्यंत पोहोचतच नाहीत. शुक्रवारची संध्याकाळ आणि शनिवार-रविवारचे प्राइम टाइम शो बड्या हिंदी चित्रपटांसाठी अडवले जातात, आणि मराठी निर्मात्याला प्रेक्षक नसलेल्या सकाळच्या वेळांवर समाधान मानावं लागतं.
-
-पण आपल्या शहरी मराठी प्रेक्षकांचंही एक वेगळंच दुटप्पीपण आहे. आपण एका हिंदी चित्रपटाच्या सुमार सिक्वेलसाठी सहकुटुंब दोन हजार रुपये तिकिटांवर आणि पॉपकॉर्नवर सहज खर्च करतो. पण एखाद्या गंभीर किंवा प्रयोगशील मराठी सिनेमाचं तिकीट काढायची वेळ आली, की लगेच “दोन महिन्यांत ओटीटीवर येईलच ना, तेव्हा घरी पाहू” अशी सोयीची सबब पुढे केली जाते. आणि मग तीच मंडळी सोशल मीडियावर लिहितात की हल्ली मराठीत चांगले विषयच येत नाहीत!
-
----
-
-दुसऱ्या बाजूला, मराठी सिनेसृष्टीच्या आतही एक सापळा तयार होतोय. <i>सैराट</i>च्या यशानंतर अनेक निर्मात्यांना वाटलं की फक्त ग्रामीण पार्श्वभूमी आणि दुःखाचा तडका लावला की सिनेमा चालतो; तर काहींनी कमी खर्चाच्या नावाखाली सवंग नाटकी विनोदपटांचा रतीब घातला. या दोन्ही टोकांच्या मध्ये उभा असलेला प्रामाणिक, अभ्यासपूर्ण लेखक आजही निर्मात्यांच्या दाराबाहेर फाइल घेऊन उभा दिसतो.
-
-आजही दर शुक्रवारी एखादा तरुण दिग्दर्शक वीस-पंचवीस दिवसांच्या धावपळीच्या शुटिंगमधून आपला पहिला सिनेमा थिएटरपर्यंत आणतो. स्क्रीन नंबर चारच्या कोपऱ्यातला तो शो रिकामा राहणार की भरलेल्या घरातून बाहेर पडताना प्रेक्षक दोन मिनिटं गप्प राहणार—हे दर आठवड्याला पुन्हा नव्याने ठरतंय. मराठी सिनेमाची भूक अजून मेलेली नाही, फक्त त्याला स्वतःचा प्रेक्षक मिळवण्यासाठी रोज नव्याने लढावं लागतंय.
-
----`,
-  "black-soil-account": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
-
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
-
-## EDITORIAL CONTROL
-
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
-
----
-
-<b>शहरात कांदा पन्नास रुपये किलो झाला की एका रात्रीत निर्यातबंदी येते आणि तोच कांदा जेव्हा दोन रुपयांनी रस्त्यावर टाकावा लागतो, तेव्हा आमच्या पोरांच्या फीचं कोण विचारतं?</b>
-
----
-
-बांधावरच्या लिंबाखाली बसलोय. हाताच्या तळव्यावर सुकलेल्या काळ्या मातीचे पापुद्रे धरलेत, आणि समोर पाण्याअभावी पिवळी पडत चाललेली सोयाबीनची ओळ उभी आहे. दुपारचं रखरखतं ऊन अंगावर येतंय.
-
-रात्री टीव्हीवर चर्चा चालतात, तेव्हा आमचा उल्लेख कधी ‘बळीराजा’ असा होतो, तर कधी कुणीतरी शहरी अभ्यासक चष्मा सरकवत शांतपणे विचारतो “शेतकऱ्यांना दर काही वर्षांनी कर्जमाफीच का लागते? हे लोक कर भरतात का? शेती परवडत नसेल, तर दुसरा व्यवसाय का करत नाहीत?”
-
-आज रागाच्या भरात नाही, पण अगदी समोर बसून एक सरळ प्रश्न विचारावासा वाटतोय या काळ्या आईची मशागत करून आम्ही नेमका कोणता गुन्हा केलाय?
-
-पहाटे पाच वाजता कडाक्याच्या थंडीत अंगात पातळ स्वेटर चढवून, विंचू-काट्याची पर्वा न करता शेतात मोटार सुरू करायला जाणारा माणूस कधी आळशी असू शकतो का? घरात सण असला तरी ऐन वेचणीला आलेला कापूस भिजेल म्हणून रात्री उशिरापर्यंत ताडपत्री ओढणारा माणूस कामचोर कसा ठरवला जातो? तुमच्या डायनिंग टेबलवर संध्याकाळी जी गरमागरम पोळी आणि डाळ येते, ती कुठल्या सॉफ्टवेअरमधून डाऊनलोड होत नाही—तिच्यामागे कुणाच्या तरी तीन महिन्यांचं उन्हातान्हातलं जागरण असतं.
-
----
-
-आम्ही कधीच फुकटची मदत किंवा भीक मागितली नाही. हा शहरी गैरसमज कुठून पसरवला गेलाय, हेच कळत नाही. आम्हाला फक्त आमच्या घामाचा रास्त दर हवा असतो.
-
-पण बाजाराचं सगळं गणितच उलटं मांडलेलं आहे. आम्ही जेव्हा पेरणीला निघतो, तेव्हा बियाण्याच्या पिशव्यांपासून ते खतांच्या गोण्यांपर्यंत प्रत्येक वस्तूचे दर आधीच ठरलेले असतात. गेल्या तीन वर्षांत खतं, कीटकनाशकं आणि ट्रॅक्टरचं डिझेल कुठल्या कुठे गेलं. त्या प्रत्येक बिलावर आम्ही मुकाट्याने जीएसटी भरतोच की! तिथे आमची एक रुपयाचीही घासाघीस चालत नाही—आणि माल खरा निघेल की बोगस बियाणं अंगाशी येईल, याचीही शाश्वती नसते.
-
-मग सहा महिने जीव तोडून कांदा, कापूस किंवा तूर हातात येते, तेव्हा मात्र बाजाराचे नियम एका रात्रीत बदलतात.
-
-शहरात कांद्याचे भाव चाळीस-पन्नास रुपयांच्या वर सरकले की टीव्हीवर ‘सर्वसामान्यांचं बजेट कोलमडलं’ म्हणून टाहो फोडला जातो. ताबडतोब निर्यातबंदीचा आदेश निघतो किंवा परदेशातून स्वस्त माल उतरवला जातो. परिणाम काय होतो? आमच्या लासलगाव किंवा पिंपळगावच्या बाजारात कांद्याचा भाव एका दिवसात आठ-दहा रुपयांवर येऊन आपटतो. आणि जेव्हा हाच कांदा दोन रुपये किलोनेही कुणी उचलत नाही आणि आम्हाला जनावरांसमोर ओतावा लागतो, तेव्हा मात्र कुठल्याच शहरी ग्राहकाची किंवा मंत्रालयातल्या सचिवाची झोप उडत नाही.
-
----
-
-दुसरं निसर्गाचं संकट तर कधीच सांगून येत नाही. कधी सप्टेंबरच्या ऐन काढणीत असा काही मुसळधार पाऊस कोसळतो की शेतात उभ्या सोयाबीनला शेंगांतच कोंब फुटतात. तर कधी महिनाभर ढग फक्त आकाशातून पलीकडे निघून जातात आणि दुबार पेरणीची वेळ येते.
-
-या सगळ्यात पीक विम्याचे पैसे वेळेवर कधी हातात पडतात, हे गेल्या दहा वर्षांत तरी आम्ही पाहिलेलं नाही. कधीकधी इतका त्रास करून, कागदपत्रं जोडून शेवटी खात्यावर दोनशे-पाचशे रुपये जमा होतात जणू काही आमची चेष्टा चालवली आहे. ज्या दिवशी आमच्या शेतमालाला उत्पादन खर्चावर आधारित रास्त हमीभाव मिळेल आणि हवामानाच्या नुकसानीची भरपाई प्रामाणिकपणे वेळेवर हातात पडेल, त्या दिवशी महाराष्ट्रातला एकही शेतकरी सोसायटीच्या किंवा बँकेच्या पायरीवर कर्जमाफीची यादी बघत बसणार नाही.
-
----
-
-घरातली अस्वस्थता तर कोणालाच दिसत नाही. माझा पंचवीस वर्षांचा मुलगा गेल्या महिन्यात पुण्याला निघून गेला—स्पर्धा परीक्षा किंवा कुठली तरी लहानमोठी खाजगी नोकरी शोधायला. जाण्याआधी तो मला म्हणाला, “बाबा, या मातीत तुझं अर्धं आयुष्य गेलं, आता माझं नको घालवू.”
-
-गावात आज अनेक तरुण पोरांची लग्नं होत नाहीत, कारण दारात चार एकर कोरडवाहू शेती असलेल्या मुलाचा हात धरायला आज कुठलाही बाप आपली मुलगी द्यायला तयार नसतो. शेती करणाऱ्या घरातली प्रतिष्ठाच आपण सगळ्यांनी मिळून संपवून टाकली आहे.
-
-दुपारचा वारा सुटलाय आणि लिंबाची सावली कलली आहे. शेतातल्या कपाशीची उरलेली फवारणी संध्याकाळच्या आत संपवायची आहे. बांधावरची चप्पल पुन्हा पायात सरकवताना मनात येतं—शहरांत बसलेल्या लोकांशी आमचं वैर नाही, पण आपल्या स्वतःच्या अन्नाची किंमत कोणाच्या घामातून मोजली जातेय, याचा विचार कधी होणार? उद्या पुन्हा पहाटे पाचला शेताचा रस्ता धरावा लागणार आहे; कारण या मातीशी भांडण रोजचं आहे, पण ती सोडून नेमकं जायचं कुठे, हे अजूनही कुणालाच सुचलेलं नाही.`,
+शहराच्या ताटातली पोळी आणि शेतातल्या माणसाचा हिशेब वेगळा ठेवता येत नाही. अन्न स्वस्त हवं असेल, तर ते पिकवणारा माणूस टिकेल अशी व्यवस्था करावी लागेल.`,
   "the-mirror": `<b>THE MIRROR</b>
 
 <italic>Feature film · Psychological crime thriller · Portfolio concept</italic>
