@@ -451,669 +451,227 @@ PMPML च्या ताफ्याबाबत अलीकडील वृ�
 शहराची खरी प्रगती त्याच्या स्कायलाइनवरून मोजता येत नाही. ती मोजायची असेल, तर एखाद्या नागरिकाला कामावर पोहोचायला किती वेळ लागतो, घरात पाणी किती नियमित येते, पावसाळ्यात रस्ता चालण्यायोग्य राहतो का आणि तक्रारीला उत्तर मिळते का—हे पाहावे लागेल.
 
 पुणे अधिक मोठे होत राहील. प्रश्न एवढाच आहे की ते अधिक राहण्यायोग्यही होईल का?`,
-  "range-rover-the-chase": `<callout icon="📣" color="yellow_bg">
-<b>BRAND CAMPAIGN · CREATIVE & PRODUCTION HANDOFF</b>
+  "range-rover-the-chase": `<b>RANGE ROVER SPORT SV — “THE CHASE”</b>
 
-Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
-</callout>
+<text>40-second speculative film · Independent, unaffiliated concept</text>
 
- CAMPAIGN CONTROL
+<b>EXT. CITY — NIGHT</b>
 
-- <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
-- <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
-- <b>Brand integration:</b> Ensure the product or brand is essential to the story—not an interchangeable logo reveal.
-- <b>Script & storyboard:</b> Check sequence, dialogue, visual continuity, pacing, supers, voice-over and call to action.
-- <b>Production direction:</b> Specify performance, camera language, locations, art direction, lighting, sound and transitions where relevant.
-- <b>Edit & delivery:</b> Check music and footage rights, brand assets, legal copy, spelling, aspect ratios, platform cut-downs and final export.
+Rain has emptied the streets. A black Range Rover Sport SV waits beneath the last working light of an old industrial block.
 
----
+Inside a nearby building, a lift indicator begins to descend.
 
-<quote>
-<b>Brand:</b> Range Rover Sport SV <i>(Luxury Speculative Campaign)</i>
+A man steps out onto the pavement. He looks across the street. No one follows him. He gets in.
 
-<b>Format:</b> 40-Second Cinematic Commercial <i>(8 Shots × 5 Seconds)</i>
+The engine starts. Not with a roar, but with a low, controlled note.
 
-<b>Setting:</b> Rain-soaked European streets & industrial waterfront, 2:00 AM
+<b>THE DRIVE</b>
 
-<b>Vehicle:</b> All-black Range Rover Sport SV
+The city opens in fragments: a wet tunnel, a narrow turn beneath a railway bridge, a long curve along the waterfront. The vehicle moves quickly, but never looks hurried. Water breaks across the bonnet. The suspension settles after a sharp change in road surface.
 
-<b>Genre:</b> Luxury · Action · Performance
+A motorcycle appears in the rear-view mirror. Then another. The driver checks once, changes lane and takes the next exit.
 
-<b>Music & Sound:</b> Original ticking percussion, low brass textures, deep twin-turbo V8 growl vs. dead cabin silence
+No impossible jumps. No reckless near-misses. The tension comes from precision.
 
-<b>Status:</b> Independent Speculative Concept
-</quote>
+<b>THE REVEAL</b>
 
----
+The road ends at a quiet overlook above the harbour. The man steps out. The motorcycles pass the junction below and disappear into the city.
 
+He looks at the vehicle, then at the empty road ahead. There was no finish line. He simply wanted the drive.
 
----
+<b>SUPER</b>
 
- <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE PLUNGE</b>
+RANGE ROVER SPORT SV
 
-<b>Camera & Lighting:</b> Cold open on a pitch-black screen. A deep sub-bass pulse launches an extreme high-altitude drone shot over a misty European city. Neon reflections shimmer across rain-slicked asphalt. Camera plunges vertically down a narrow canyon of dark stone facades, arresting smoothly inches above the wet street.
+<b>VOICEOVER</b>
 
-<b>Action:</b> The street sits empty, glistening with rain. Pale steam drifts up from a sewer grate.
+“Power is easy to announce. Control is harder to earn.”
 
-<b>Sound Design:</b> Tight, suspenseful ticking percussion, rising wind, and the distant rumble of a V8 approaching.
+<b>END FRAME</b>
 
-<b>Dialogue / VO:</b> None.
+Range Rover. Above and beyond.`,
+  "apple-big-cinema": `<b>APPLE — “BIG CINEMA. SMALL CAMERA.”</b>
 
----
+<text>45-second speculative film · iPhone 18 Pro Max · Independent, unaffiliated concept</text>
 
- <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — THE CHARGE</b>
+<b>INT. EMPTY SOUNDSTAGE — NIGHT</b>
 
-<b>Camera & Lighting:</b> Ultra-low tracking shot skimming just above the road surface. Razor-sharp LED headlights slice through the night fog.
+A production crew is preparing what looks like an expensive action sequence. A rain rig hangs overhead. A stunt car waits under hard white lights. A camera assistant checks a monitor.
 
-<b>Action:</b> An all-black <b>Range Rover Sport SV</b> charges straight toward the lens on a controlled closed-course stunt set, throwing dramatic arcs of water off both front tyres. Just as the dark grille fills the frame, the camera drops cleanly beneath the front bumper line.
+The director calls for quiet.
 
-<b>Sound Design:</b> Deep twin-turbo V8 roar, tyres shearing through standing water, punctuated by one sharp percussion hit.
+<b>DIRECTOR</b>
 
-<b>Dialogue / VO:</b> None.
+“Ready. And… action.”
 
----
+The car tears through the rain. Headlights flare. Water hits the lens. The shot ends.
 
- <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE WHIP-PAN</b>
+<b>DIRECTOR</b>
 
-<b>Camera & Lighting:</b> High-speed macro tracking shot hovering inches beside the rear wheel. Red brake calipers glow fiercely behind dark carbon wheels.
+“Again. We lost the reflection.”
 
-<b>Action:</b> As the Range Rover rockets past, the lens snaps into a rapid 180-degree ground-level whip-pan—revealing two unmarked black pursuit sedans tailing hard behind, their xenon headlights carving through the rain.
+The crew resets. A grip adjusts a flag. The rain starts once more.
 
-<b>Sound Design:</b> Tyre hiss on wet stone, surging engine notes, driving rhythmic percussion.
+At the edge of the set, a young assistant has been watching. She takes out her iPhone and frames the same car through the gap between two pieces of equipment.
 
-<b>Dialogue / VO:</b> None.
+One take. No crew call. No reset.
 
----
+She shows the director.
 
- <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — THE ALLEY DRIFT</b>
+He watches it twice.
 
-<b>Camera & Lighting:</b> High-angle tracking shot chasing the vehicles into a tight, historic stone alleyway lit by iron streetlamps.
+<b>DIRECTOR</b>
 
-<b>Action:</b> Reaching a sharp 90-degree blind corner, the Range Rover executes a controlled four-wheel drift across wet cobblestones—threading cleanly past stone pillars, snapping straight, and rocketing out of frame. Behind it, the lead black sedan washes wide, loses its line, and skids to an abrupt stop inches from an iron bollard.
+“Where was that camera?”
 
-<b>Sound Design:</b> Wet tyre squeal, heavy water spray, a brief metallic scrape, and a dropping sub-bass swell.
+She raises the phone.
 
-<b>Dialogue / VO:</b> None.
+<b>CUT TO:</b>
 
----
+The footage fills the screen. The image is not presented as magic; we see the phone in her hand, the rain on the case, the small adjustment she makes to keep the car in frame.
 
- <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE SILENCE IN THE STORM</b>
+<b>SUPER</b>
 
-<b>Camera & Lighting:</b> Match cut straight inside the Range Rover’s cabin. Piercing white high-beams strobe intermittently across dark tinted glass. Inside, warm amber ambient light reveals stitched dark leather and brushed carbon-fibre trim.
+BIG CINEMA. SMALL CAMERA.
 
-<b>Action:</b> One gloved or bare hand rests effortlessly at nine o’clock on the steering wheel. On the centre console, a <b>matte-black espresso tumbler</b> sits completely still—not a ripple escaping the lid. The driver flicks one calm glance toward the rear-view mirror. Outside is chaos; inside, total composure.
+<b>END FRAME</b>
 
-<b>Sound Design:</b> Exterior rain and engine roar drop 90% instantly—leaving only hushed cabin insulation, the soft <i>tick-tock</i> of a turn signal, and one steady breath.
+Shot on iPhone.
 
-<b>Dialogue / VO:</b> None.
+Apple logo.`,
+  "amazon-neighborhood-route": `<b>AMAZON — “MAPLE LANE”</b>
 
----
+<text>35-second speculative brand film · Independent, unaffiliated concept</text>
 
- <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE BRIDGE CONFRONTATION</b>
+<b>EXT. MAPLE LANE — MORNING</b>
 
-<b>Camera & Lighting:</b> Low side-profile tracking shot racing across a massive steel suspension bridge suspended over a dark river. Industrial sodium lamps smear across wet asphalt.
+Sarah, a delivery driver, turns onto a quiet suburban street. She knows the route by heart.
 
-<b>Action:</b> The <b>second black sedan</b> surges up alongside the Range Rover. Effortlessly, the Range Rover unleashes a clean burst of acceleration, pulling away across a razor-thin, controlled slow-motion near-miss as spray erupts across the frame. The Range Rover never breaks its line.
+A dog waits behind a gate. Sarah leaves a parcel, then gives him the quick scratch behind the ears he expects.
 
-<b>Sound Design:</b> Crisp mechanical downshift, twin-turbo surge, and a deep cinematic impact.
+At the next house, an older woman opens the door before Sarah reaches the bell. They exchange a small wave. No conversation; this is part of the morning.
 
-<b>Dialogue / VO:</b> None.
+A child at the third house is waiting for a birthday present. Sarah hands over the box. The child looks at the label, then at Sarah.
 
----
+<b>CHILD</b>
 
- <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — THE VANISHING</b>
+“You came!”
 
-<b>Camera & Lighting:</b> Wide drone shot pulling rapidly skyward above the deserted waterfront highway.
+Sarah smiles. “I said I would.”
 
-<b>Action:</b> The Range Rover streaks down the wet multi-lane expanse alone, twin red LED taillight blades slicing cleanly through the mist before dissolving into the dark horizon.
+<b>EXT. MAPLE LANE — EVENING</b>
 
-<b>Sound Design:</b> Percussion resolves cleanly. The V8 fades smoothly into distance, leaving a single lingering low synth note.
+The last delivery is done. Sarah returns to her van and finds a paper bag on the passenger seat. Inside: a travel mug and a folded note.
 
-<b>Dialogue / VO:</b> None.
+<b>NOTE</b>
 
----
+“For the early starts. From your neighbours.”
 
- <b>SHOT 8 </b><i><b>(0:35–0:40)</b></i><b> — THE REVEAL</b>
+Sarah looks back at the row of lit windows. One curtain moves. Someone gives a small wave.
 
-<b>Camera & Lighting:</b> Hard cut to a pitch-black minimalist studio.
+She takes the mug with her.
 
-<b>Action:</b> Out of pure darkness, the sharp silhouette of the Range Rover Sport SV emerges. Headlights flare softly, illuminating the <b>RANGE ROVER SPORT</b> badging.
+<b>VOICEOVER</b>
 
-<b>On-Screen Super:</b>
+“Some deliveries become part of the neighbourhood.”
 
-> <b>OUTRUN EVERYTHING. FEEL NONE OF IT.</b>
+<b>END FRAME</b>
 
-<b>Sound Design:</b> Subtle electronic ignition hum followed by one final, clean bass thud.
+Amazon.`,
+  "amul-yeh-apna-hai": `<b>AMUL — “YEH APNA HAI”</b>
 
-<quote>
-<b>VOICEOVER</b> <i>(composed, dry British baritone)</i>:
+<text>50-second speculative masterbrand film · Independent, unaffiliated concept</text>
 
-<i>“Range Rover Sport. Untouchable.”</i>
-</quote>
+<b>INT. FAMILY HOME — MORNING</b>
 
----`,
-  "apple-big-cinema": `<callout icon="📣" color="yellow_bg">
-<b>BRAND CAMPAIGN · CREATIVE & PRODUCTION HANDOFF</b>
+The kitchen is already busy. Tea boils over. Someone is searching for a missing school shoe. A lunchbox refuses to close.
 
-Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
-</callout>
+A mother puts butter on a hot paratha. Her son asks for more. She gives him the smaller piece and pretends not to notice when he swaps it for the bigger one.
 
- CAMPAIGN CONTROL
+<b>INT. OFFICE CANTEEN — AFTERNOON</b>
 
-- <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
-- <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
-- <b>Brand integration:</b> Ensure the product or brand is essential to the story—not an interchangeable logo reveal.
-- <b>Script & storyboard:</b> Check sequence, dialogue, visual continuity, pacing, supers, voice-over and call to action.
-- <b>Production direction:</b> Specify performance, camera language, locations, art direction, lighting, sound and transitions where relevant.
-- <b>Edit & delivery:</b> Check music and footage rights, brand assets, legal copy, spelling, aspect ratios, platform cut-downs and final export.
+A man opens his tiffin at a corner table. A colleague arrives with nothing to eat.
 
----
+The man moves the box between them. Neither makes a point of it. They eat while looking at the day's messages.
 
-<quote>
-<b>Brand:</b> Apple <i>(iPhone 18 Pro Max — “Shot on iPhone” Spec Campaign)</i>
+<b>EXT. SCHOOL GROUND — LATE AFTERNOON</b>
 
-<b>Format:</b> 45-Second Cinematic Technology Commercial <i>(9 Shots)</i>
+Two friends split a cheese sandwich. One has brought it; the other has brought the cold drink. A third child appears. The sandwich gets divided again.
 
-<b>Creative Territory:</b> Technology · Cinematography · Product Innovation
+<b>INT. FAMILY HOME — NIGHT</b>
 
-<b>Structure:</b> Part 1: The Fake-Out Automotive Film <i>(0:00–0:25)</i> → Part 2: The Rig Reveal <i>(0:25–0:45)</i>
+The family watches the final over of a cricket match. The room is silent. India wins. No one jumps up. Everyone exhales at once.
 
-<b>Status:</b> Independent Speculative Concept
-</quote>
+A father disappears into the kitchen and returns with bowls of ice cream. His mother says she does not want any. He puts a spoon in her hand anyway.
 
----
+She takes one bite. Then another.
 
+<b>FINAL IMAGE</b>
 
----
+The empty bowl is passed from one hand to another. The spoon makes one small sound against the glass.
 
- <b>PART 1 — THE CINEMA </b><i><b>(0:00–0:25)</b></i>
+<b>SUPER</b>
 
- <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE ULTRA-WIDE CINEMATIC PLUNGE</b>
+Yeh apna hai.
 
-<b>Camera & Lighting:</b> Aerial view of a rain-soaked European city at night. Camera dives smoothly between tall stone buildings, revealing an all-black Range Rover Sport SV slicing through empty wet streets.
+Amul.`,
+  "nerolac-rang-badalte": `<b>KANSAI NEROLAC — “RANG BADALTE HAIN”</b>
 
-<b>Action:</b> The vehicle sweeps through the frame as neon and streetlamp reflections stretch across slick asphalt.
+<text>55-second speculative film · Independent, unaffiliated concept</text>
 
-<b>On-Screen Text:</b> ULTRA-WIDE CINEMATIC VIDEO
+<b>INT. OLD HOUSE — AFTERNOON, 1980s</b>
 
-<b>Sound Design:</b> Deep cinematic ambience, subtle ticking rhythm, and the distant rumble of a V8 engine.
+A father is painting the living-room wall. His young son sits nearby, holding the newspaper over the floor to protect it from drips.
 
- <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — LOW-LIGHT DETAIL</b>
+The boy is impatient.
 
-<b>Camera & Lighting:</b> Tight close-ups on the SUV’s headlights, rain beading across dark metallic bodywork, and neon reflections gliding over tinted glass.
+<b>BOY</b>
 
-<b>Action:</b> Camera tracks alongside the vehicle down a dimly lit alleyway. Shadow texture, wet stone, and specular highlights stay razor-clean despite minimal practical street lighting.
+“Kitna time lagega?”
 
-<b>On-Screen Text:</b> LOW-LIGHT VIDEO
+<b>FATHER</b>
 
-<b>Sound Design:</b> Subtle electronic pulse layered over crisp tyre-on-water ambience.
+“Jab tak achha na lage.”
 
- <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE HIGH-SPEED DRIFT</b>
+The boy watches the brush move. A drop of paint lands on his thumb. He hides it.
 
-<b>Camera & Lighting:</b> Low tracking angle hovering beside the rear wheel as the SUV attacks a slick corner.
+<b>MATCH CUT — SAME WALL, YEARS LATER</b>
 
-<b>Action:</b> On a controlled closed-course set, the vehicle throws a clean four-wheel drift. At the exact apex, the image ramps into buttery slow motion—suspending droplets of spray and spinning carbon spokes in mid-air.
+The boy is now a father. He is repainting his own home. His daughter sits nearby, holding a paint chart upside down.
 
-<b>On-Screen Text:</b> 4K HIGH-FRAME-RATE VIDEO
+<b>DAUGHTER</b>
 
-<b>Sound Design:</b> Engine revs climb sharply, then drop into a deep, resonant underwater-like hush as the frame slows.
+“Yeh wala?”
 
- <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — ACTION MODE</b>
+He looks at the colour she has chosen. It is brighter than anything in the old house.
 
-<b>Camera & Lighting:</b> Rapid, visceral tracking shots chasing the vehicle through a sequence of sharp S-turns.
+<b>FATHER</b>
 
-<b>Action:</b> Cuts seamlessly across a rear chase angle, a tight side profile, and a bumper-skimming road-level perspective. Despite wet cobblestones and aggressive speed, the horizon stays locked and rock-steady.
+“Tumhara room hai. Tum choose karo.”
 
-<b>On-Screen Text:</b> ACTION MODE
+<b>MATCH CUT — PRESENT DAY</b>
 
-<b>Sound Design:</b> Percussion accelerates into a tight, driving pulse.
+The older father visits. The room is finished. He runs his hand lightly over the wall, then looks at the paint tin.
 
- <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE COLOUR</b>
+<b>OLDER FATHER</b>
 
-<b>Camera & Lighting:</b> Motion freezes cleanly mid-chase. A vertical wipe sweeps across the frame—revealing flat, muted <b>Log</b> capture on the left transforming into rich, theatrical colour grading on the right.
+“Achha rang hai.”
 
-<b>Action:</b> The rainy European street blooms with deep blacks, preserved headlight highlights, and cinematic skin/metal tones.
+<b>SON</b>
 
-<b>On-Screen Text:</b> APPLE LOG 2
+“Pasand aaya?”
 
-<b>Sound Design:</b> Music briefly drops away. A subtle digital whoosh marks the colour-grade transformation.
+A pause.
 
----
+<b>OLDER FATHER</b>
 
- <b>PART 2 — THE REVEAL </b><i><b>(0:25–0:45)</b></i>
+“Ghar jaisa lag raha hai.”
 
- <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE CAMERA RIG</b>
+<b>SUPER</b>
 
-<b>Camera & Lighting:</b> Resumes the final low-angle tracking shot behind the speeding Range Rover—and slowly begins pulling backward.
+Rang badalte hain. Bharosa nahi.
 
-<b>Action:</b> Edges of matte carbon-fibre rods, hydraulic dampeners, and a gyroscopic pursuit arm creep into frame. The audience realizes they are no longer watching the finished ad—they are pulling back off the camera car itself.
+<b>END FRAME</b>
 
-<b>Sound Design:</b> Music drops out almost completely, leaving wind and tyres so the reveal lands clean.
-
- <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — THE REVEAL</b>
-
-<b>Camera & Lighting:</b> Camera widens just enough to show the full professional stunt-rig setup mounted to the pursuit vehicle.
-
-<b>Action:</b> Right at the heart of the precision gimbal—surrounded by pro cinema rigging—sits an <b>iPhone 18 Pro Max</b> locked inside a protective metal camera cage, actively rolling the exact chase footage we just watched.
-
-<b>Sound Design:</b> A restrained, triumphant musical swell begins.
-
- <b>SHOT 8 </b><i><b>(0:35–0:40)</b></i><b> — THE PLAYBACK</b>
-
-<b>Camera & Lighting:</b> Cut to a dark, minimalist colourist/DIT studio.
-
-<b>Action:</b> A cinematographer scrubs through the rainy chase sequence on a calibrated reference monitor—every raindrop crisp and graded—then cuts to a clean close-up of the iPhone 18 Pro Max sitting beside the colour wheels.
-
-<b>On-Screen Text:</b> A CINEMA EXPERIENCE. IN YOUR HANDS.
-
- <b>SHOT 9 </b><i><b>(0:40–0:45)</b></i><b> — THE HERO FRAME</b>
-
-<b>Camera & Lighting:</b> Pitch-black studio backdrop. A single razor-thin beam of light carves out the profile of the <b>iPhone 18 Pro Max</b> (e.g., Burgundy or Black finish).
-
-<b>Action:</b> The phone rotates slowly into its final hero angle.
-
-<b>On-Screen Text:</b>
-
-<quote>
-<b>BIG CINEMA. SMALL CAMERA.</b>
-
-<i>Shot on iPhone 18 Pro Max.</i>
-
-<i>(Apple logo appears)</i>
-</quote>
-
-<b>Sound Design:</b> One clean, restrained piano/synth chord. Silence.
-
----`,
-  "amazon-neighborhood-route": `<callout icon="📣" color="yellow_bg">
-<b>BRAND CAMPAIGN · CREATIVE & PRODUCTION HANDOFF</b>
-
-Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
-</callout>
-
- CAMPAIGN CONTROL
-
-- <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
-- <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
-- <b>Brand integration:</b> Ensure the product or brand is essential to the story—not an interchangeable logo reveal.
-- <b>Script & storyboard:</b> Check sequence, dialogue, visual continuity, pacing, supers, voice-over and call to action.
-- <b>Production direction:</b> Specify performance, camera language, locations, art direction, lighting, sound and transitions where relevant.
-- <b>Edit & delivery:</b> Check music and footage rights, brand assets, legal copy, spelling, aspect ratios, platform cut-downs and final export.
-
----
-
-<quote>
-<b>Brand:</b> Amazon <i>(International Community Speculative Film)</i>
-
-<b>Format:</b> 35-Second Emotional Brand Film <i>(7 Shots × 5 Seconds)</i>
-
-<b>Market:</b> North America / International
-
-<b>Creative Territory:</b> Community · Human Connection · Everyday Presence
-
-<b>Music:</b> Warm indie-folk acoustic guitar and light hand percussion, building softly with subtle strings at dusk
-
-<b>Status:</b> Independent Speculative Concept
-</quote>
-
----
-
-
----
-
- <b>SHOT 1 </b><i><b>(0:00–0:05)</b></i><b> — THE MORNING ROUTE</b>
-
-<b>Camera & Lighting:</b> Warm golden morning sunlight slants across a quiet, tree-lined suburban street. Crisp autumn leaves drift across asphalt. An <b>Amazon</b> delivery van rolls calmly down the block.
-
-<b>Action:</b> <b>Sarah</b>, an approachable, unhurried delivery driver in her Amazon vest, taps through her morning route on the mounted handheld scanner inside the cab. She gives the steering wheel a light, upbeat tap before pulling to the curb.
-
-<b>Sound Design / Music:</b> Warm acoustic guitar begins, joined by light, steady hand percussion.
-
----
-
- <b>SHOT 2 </b><i><b>(0:05–0:10)</b></i><b> — THE FAMILIAR FACE</b>
-
-<b>Camera & Lighting:</b> Medium tracking shot following Sarah up the walkway toward a house with a white picket fence.
-
-<b>Action:</b> A Golden Retriever waits eagerly behind the fence. Sarah smiles, reaches over to scratch briefly behind its ears, sets a parcel neatly at the doorstep, and scans the delivery.
-
-> <b>SARAH</b> <i>(easy smile)</i>: <i>“Morning, boy.”</i>
-
-<b>Sound Design:</b> Acoustic guitar continues; one soft, happy bark blends naturally into the rhythm.
-
----
-
- <b>SHOT 3 </b><i><b>(0:10–0:15)</b></i><b> — THE NEIGHBOR</b>
-
-<b>Camera & Lighting:</b> Cut to an elderly woman watering potted geraniums on her front porch in warm mid-morning sun.
-
-<b>Action:</b> Sarah carries a fresh grocery box up the steps. Recognizing her immediately, the woman lifts a warm hand in greeting. Sarah returns an effortless two-finger salute before heading back down the path.
-
-<b>Sound Design:</b> A gentle, melodic layer enters beneath the guitar; the street feels genuinely lived-in.
-
----
-
- <b>SHOT 4 </b><i><b>(0:15–0:20)</b></i><b> — THE LITTLE CUSTOMER</b>
-
-<b>Camera & Lighting:</b> Medium shot of a six-year-old boy perched eagerly on a front step.
-
-<b>Action:</b> Sarah hands over a smaller box. Grinning, the boy initiates a practiced two-part fist bump—she nails it without missing a beat.
-
-> <b>CHILD:</b> <i>“Thanks, Sarah!”</i>
-
-Sarah laughs softly and walks on down the sidewalk.
-
-<b>Sound Design:</b> Music turns slightly lighter and more playful.
-
----
-
- <b>SHOT 5 </b><i><b>(0:20–0:25)</b></i><b> — THE LAST DELIVERY</b>
-
-<b>Camera & Lighting:</b> Time-lapse tonal shift into cool, golden-blue late afternoon. Porch lamps flicker on along the quieter street.
-
-<b>Action:</b> Sarah sets down her final parcel of the day, checks off her route on the handheld device, and starts turning back toward the steps. Behind a sheer living-room curtain nearby, a neighbor quietly watches her walk back out.
-
-<b>Sound Design:</b> The acoustic guitar slows slightly, growing warmer and more reflective.
-
----
-
- <b>SHOT 6 </b><i><b>(0:25–0:30)</b></i><b> — THE SURPRISE</b>
-
-<b>Camera & Lighting:</b> Tight close-up on the porch railing: a sleek insulated <b>thermal mug</b> wrapped simply with a bow of kitchen twine, a handwritten card propped right beside it.
-
-<b>Action:</b> Sarah notices the mug sitting by the steps and stops. She reads the card:
-
-> <b>“FOR SARAH — FROM ALL OF US ON MAPLE LANE.”</b>
-
-Her tired shoulders drop into a quiet, genuinely moved smile. Picking up the mug and card, she glances once toward the lit house window as she walks back toward her parked van.
-
-<b>Sound Design:</b> Music softens; a warm, understated string layer blooms beneath the guitar.
-
----
-
- <b>SHOT 7 </b><i><b>(0:30–0:35)</b></i><b> — MORE THAN A DELIVERY</b>
-
-<b>Camera & Lighting:</b> Dusk. Sarah sits inside the cab of her <b>parked</b> Amazon van, warm amber streetlights glowing through the windshield.
-
-<b>Action:</b> Unscrewing the lid of the gifted mug—<b>faint steam rising from fresh hot coffee waiting inside</b>—she takes a slow, grateful sip and looks out down Maple Lane, the card propped on the dashboard.
-
-Camera pulls gently backward away from the van and cuts cleanly to a deep navy end card.
-
-<quote>
-<b>VOICEOVER</b> <i>(warm, grounded)</i>:
-
-<i>“Connecting more than just addresses. Amazon.”</i>
-</quote>
-
-<b>On-Screen Super:</b> Amazon logo.
-
-<b>Sound Design:</b> Guitar and strings resolve onto one warm, lingering acoustic chord.`,
-  "amul-yeh-apna-hai": `<callout icon="📣" color="yellow_bg">
-<b>BRAND CAMPAIGN · CREATIVE & PRODUCTION HANDOFF</b>
-
-Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
-</callout>
-
- CAMPAIGN CONTROL
-
-- <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
-- <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
-- <b>Brand integration:</b> Ensure the product or brand is essential to the story—not an interchangeable logo reveal.
-- <b>Script & storyboard:</b> Check sequence, dialogue, visual continuity, pacing, supers, voice-over and call to action.
-- <b>Production direction:</b> Specify performance, camera language, locations, art direction, lighting, sound and transitions where relevant.
-- <b>Edit & delivery:</b> Check music and footage rights, brand assets, legal copy, spelling, aspect ratios, platform cut-downs and final export.
-
----
-
-<quote>
-<b>Brand:</b> Amul <i>(Masterbrand — Milk, Butter, Cheese, Ice Cream)</i>
-
-<b>Duration:</b> \~50–60 Seconds
-
-<b>Tone:</b> Warm, unhurried, lived-in
-
-<b>Music:</b> Soft harmonium + tabla, fading in and out organically
-
-<b>Dialogue:</b> Minimal; driven by ambient household sound
-</quote>
-
----
-
- <b>MORNING — KITCHEN</b>
-
-6:30 AM. The kitchen is barely awake.
-
-Chai is boiling. Mother pours <b>Amul Milk</b>—some spills onto the counter; she wipes it effortlessly with the corner of her dupatta.
-
-Dadi sits at the small table, half-asleep, warming her hands around a hot steel glass.
-
-Father rushes in, shirt half-tucked, patting his pockets for his phone.
-
-Kids are bickering over the last paratha.
-
-Mother drops a slab of <b>Amul Butter</b> onto it—too much—it melts everywhere.
-
-No one complains. They just eat.
-
-🎵 <i>Mother begins humming softly under her breath.</i>
-
----
-
- <b>AFTERNOON — OFFICE CANTEEN</b>
-
-Father is eating alone. Leftover sabzi from morning.
-
-A colleague pulls up a chair next to him without asking.
-
-<b>Looks</b> at the open tiffin.
-
-Father quietly pushes the dabba toward the middle. Doesn’t say a word.
-
-The colleague takes a bite. Nods once. They eat in comfortable silence.
-
-🎵 <i>The humming continues faintly underneath the canteen clatter.</i>
-
----
-
- <b>AFTER SCHOOL — PARK BENCH</b>
-
-Two kids. Heavy school bags dropped in the dirt.
-
-Sharing a crushed sandwich—<b>Amul Cheese</b> sticking slightly to the foil wrapper.
-
-One kid talks non-stop. The other just listens and chews.
-
-A crow hops up nearby. They toss it a corner of crust.
-
-A distant bell rings. They scramble up and run off.
-
-🎵 <i>The humming fades out.</i>
-
----
-
- <b>EVENING — LIVING ROOM</b>
-
-Lights are dim. Ceiling fan whirring at full speed.
-
-Mother folds laundry. Father flips silently through channels.
-
-Kids lie on their stomachs doing homework on the floor—one peeking off the other’s notebook.
-
-Dadi walks in holding a plate of cut fruit nobody asked for.
-
-She sets it down without a word and sits.
-
-Everyone reaches for a piece without looking up.
-
-🎵 <i>Soft harmonium rises gently.</i>
-
----
-
- <b>NIGHT — TERRACE</b>
-
-India’s batting. Last over.
-
-Father, mother, dadi, kids—all squeezed onto one charpai under the open sky, crowding around a single phone screen.
-
-India wins.
-
-No one jumps or screams. Everyone just exhales together.
-
-Father gets up and goes downstairs.
-
-<b>Comes back</b> carrying <b>Amul Ice Cream</b>—four bowls, one big spoon.
-
-Dadi hesitates, glancing down at her stomach.
-
-Father holds the spoon out anyway.
-
-She takes the first bite. Everyone laughs—not loud, just easy.
-
-🎵 <i>Mother’s humming returns, warm and close.</i>
-
----
-
- <b>FINAL SHOT</b>
-
-<b>Close-up:</b>
-
-Dadi’s wrinkled hand holding the spoon.
-
-Father’s hand steadying it.
-
-The kid’s small fingers reaching in.
-
-All on the same spoon.
-
-<b>SUPER (fades in slowly):</b>
-
-<i><b><u>Yeh apna hai.</u></b></i>
-
-<b>BRAND CLOSE:</b>
-
-The <b>Amul</b> logo appears cleanly.
-
-No voiceover. Just the quiet sound of a spoon scraping the bottom of the bowl.
-
-<p />`,
-  "nerolac-rang-badalte": `<callout icon="📣" color="yellow_bg">
-<b>BRAND CAMPAIGN · CREATIVE & PRODUCTION HANDOFF</b>
-
-Speculative portfolio concept unless the project page explicitly identifies commissioned work. The creative idea, audience insight and brand role should remain clear throughout execution.
-</callout>
-
- CAMPAIGN CONTROL
-
-- <b>Brief integrity:</b> Confirm the communication objective, audience, market, format and intended duration.
-- <b>Insight & idea:</b> Keep the human insight specific and the central creative idea expressible in one sentence.
-- <b>Brand integration:</b> Ensure the product or brand is essential to the story—not an interchangeable logo reveal.
-- <b>Script & storyboard:</b> Check sequence, dialogue, visual continuity, pacing, supers, voice-over and call to action.
-- <b>Production direction:</b> Specify performance, camera language, locations, art direction, lighting, sound and transitions where relevant.
-- <b>Edit & delivery:</b> Check music and footage rights, brand assets, legal copy, spelling, aspect ratios, platform cut-downs and final export.
-
----
-
-<quote>
-<b>Brand:</b> Kansai Nerolac Paints
-
-<b>Duration:</b> 50–60 Seconds
-
-<b>Tone:</b> Warm, nostalgic, restrained
-
-<b>Music:</b> Soft piano with light flute
-</quote>
-
----
-
- <b>SCENE 1 — SOMEWHERE IN THE PAST </b><i><b>(Black & White)</b></i>
-
-A man paints a living-room wall.
-
-Not in a hurry. He takes his time.
-
-The brush moves slowly. Up. Down.
-
-A small boy sits cross-legged nearby, watching.
-
-Not asking anything. Just watching.
-
-An old ceiling fan clicks rhythmically overhead.
-
-Window open. Afternoon light spilling across the floor.
-
-<b>MATCH CUT:</b>
-
-The brush glides cleanly across the wall…
-
-…and as it passes, <b>colour bleeds slowly into the frame.</b>
-
----
-
- <b>SCENE 2 — YEARS LATER </b><i><b>(Soft, Warm Colour)</b></i>
-
-The same wall.
-
-The boy is a man in his thirties now.
-
-He’s the one holding the brush—painting his own home.
-
-A small child sits on the floor nearby, watching him the exact same way.
-
-He pauses mid-stroke for a second. Looks at the wall, remembering.
-
-Then smiles slightly and continues.
-
-<b>MATCH CUT:</b>
-
-The stroke pulls across the frame.
-
-The colours turn crisp and modern.
-
----
-
- <b>SCENE 3 — PRESENT DAY </b><i><b>(Full Natural Colour)</b></i>
-
-A newer, brighter apartment.
-
-The walls are already half-painted.
-
-Professional painters are doing the work now—faster, smoother, rollers gliding evenly.
-
-The child from Scene 2—now a young man—stands quietly by the doorway, observing. Not interfering.
-
-An older man (his father, the boy from Scene 1) walks in slowly.
-
-Stops beside the fresh coat.
-
-Runs his palm lightly over the smooth wall.
-
-He asks, almost casually:
-
-> <i>“Kaunsa paint lagaya?”</i>
-
-The young man doesn’t even turn fully.
-
-He just nods toward the <b>Nerolac paint bucket</b> resting near the drop cloth.
-
-A small, quiet smile:
-
-> <i>“Wahi… jo ghar mein hamesha se lagta aaya hai.”</i>
-
-The camera lingers softly on the <b>Nerolac</b> tin.
-
----
-
- <b>FINAL MOMENT</b>
-
-All three generations—grandfather, son, and the newest little kid—stand quietly in the bright room for a beat.
-
-No big speeches. No forced hugs. Just looking at the wall together.
-
-<b>SUPER:</b>
-
-<i>Rang badalte hain… bharosa nahi.</i>
-
-<b>VOICEOVER (warm, calm):</b>
-
-<i>“Nerolac.”</i>`
+Kansai Nerolac Paints.`
 });
