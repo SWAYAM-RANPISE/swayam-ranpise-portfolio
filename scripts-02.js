@@ -292,7 +292,7 @@ PMPML च्या ताफ्याबाबत अलीकडील वृ�
 पुणे अधिक मोठे होत राहील. प्रश्न एवढाच आहे की ते अधिक राहण्यायोग्यही होईल का?`,
   "range-rover-the-chase": `<b>RANGE ROVER SPORT SV — “THE CHASE”</b>
 
-<text>40-second speculative film · Independent, unaffiliated concept</text>
+<i>40-second speculative film · Independent, unaffiliated concept</i>
 
 <b>EXT. CITY — NIGHT</b>
 
@@ -331,7 +331,7 @@ RANGE ROVER SPORT SV
 Range Rover. Above and beyond.`,
   "apple-big-cinema": `<b>APPLE — “BIG CINEMA. SMALL CAMERA.”</b>
 
-<text>45-second speculative film · iPhone 18 Pro Max · Independent, unaffiliated concept</text>
+<i>45-second speculative film · iPhone 18 Pro Max · Independent, unaffiliated concept</i>
 
 <b>INT. EMPTY SOUNDSTAGE — NIGHT</b>
 
@@ -380,7 +380,7 @@ Shot on iPhone.
 Apple logo.`,
   "amazon-neighborhood-route": `<b>AMAZON — “MAPLE LANE”</b>
 
-<text>35-second speculative brand film · Independent, unaffiliated concept</text>
+<i>35-second speculative brand film · Independent, unaffiliated concept</i>
 
 <b>EXT. MAPLE LANE — MORNING</b>
 
@@ -419,7 +419,7 @@ She takes the mug with her.
 Amazon.`,
   "amul-yeh-apna-hai": `<b>AMUL — “YEH APNA HAI”</b>
 
-<text>50-second speculative masterbrand film · Independent, unaffiliated concept</text>
+<i>50-second speculative masterbrand film · Independent, unaffiliated concept</i>
 
 <b>INT. FAMILY HOME — MORNING</b>
 
@@ -456,7 +456,7 @@ Yeh apna hai.
 Amul.`,
   "nerolac-rang-badalte": `<b>KANSAI NEROLAC — “RANG BADALTE HAIN”</b>
 
-<text>55-second speculative film · Independent, unaffiliated concept</text>
+<i>55-second speculative film · Independent, unaffiliated concept</i>
 
 <b>INT. OLD HOUSE — AFTERNOON, 1980s</b>
 
