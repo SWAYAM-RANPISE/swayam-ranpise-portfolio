@@ -43,214 +43,53 @@ First came a screen identity that travelled. Then came a production company and 
 That is the more useful way to understand Shah Rukh Khan's business story. Not as an actor who stopped being an actor, and not as a man who somehow turned every film into a billion-dollar investment. He built a career in which the performance was the centre of the brand, while the business around it grew increasingly diversified.
 
 The films made people look. Ownership gave him something to keep after the lights came up.`,
-  "india-growth-reality": ` SCRIPT NAVIGATION
+  "india-growth-reality": `Sochiye, ek taraf Mumbai ke kisi luxury tower mein ek naya apartment launch ho raha hai. Lobby mein marble hai, parking mein imported cars, aur brochure mein rooftop pool. Usi desh ke doosre hisse mein ek student online lecture dekhne ke liye ghar ke bahar signal dhoondh raha hai.
 
+Dono tasveerein India ki hain. Aur dono ko samajhne ke liye sirf GDP ka number kaafi nahi hai.
 
----
+IMF ke October 2026 World Economic Outlook ke mutabik, India ka nominal GDP 2026 mein lagbhag 4.06 trillion dollar project kiya gaya hai. Lekin isi dataset mein per-capita GDP lagbhag 2,750 dollar hai. Aur ek correction zaroori hai: is estimate ke hisaab se India duniya ki chauthi nahi, chhathi sabse badi nominal economy hai. Germany aur Japan India se aage hain; UK bhi is estimate mein aage hai.
 
- <b>COLD OPEN</b>
+Yeh number chhota nahi hai. Lekin ek national economy ka size aur uske gharon ki financial security do alag cheezein hain.
 
-<b>\[EDIT / VISUAL\]</b>
+GDP batata hai ki economy mein total production aur services ki value kitni hai. Per-capita GDP us output ko population se divide karke ek average deta hai. Dono indicators useful hain, lekin koi bhi yeh nahi batata ki ek particular family ko roz kitna paani milta hai, bachcha kitna seekh raha hai, ya hospital ka bill bharne ke baad kitni savings bachi.
 
-<i>Start tight on bright, unforgiving afternoon sunlight beating down on a dusty rural road. A teenager holds a budget smartphone with a cracked screen high in the air, squinting at a spinning buffer icon while trying to load an online lecture.</i>
+Isliye India ki growth ko samajhne ke liye do sawaal saath rakhne honge: desh kitna produce kar raha hai, aur us growth se logon ki zindagi mein kya badal raha hai?
 
-<b>\[VO — calm, observational, grounded Hinglish\]</b>
+Inequality ka data is gap ko aur saaf karta hai. World Inequality Lab ke 2022–23 estimates ke mutabik, India ke top one per cent ke paas national income ka lagbhag 23.3 per cent aur total wealth ka kareeb 40.1 per cent hissa tha. Yeh estimates hain, perfect measurement nahi; researchers khud India ke income aur wealth data ki limitations note karte hain. Phir bhi, concentration ka scale nazarandaz nahi kiya ja sakta.
 
-Kahin ek chhote se gaon mein, dopahar ki tez dhoop mein ek ladka khet ke kinare phone upar uthaye khada hai—sirf isliye taaki ek bar mobile network ka signal pakad le aur uska online class buffer hona band ho jaaye.
+Iska matlab yeh nahi ki har ameer aadmi ki kamai kisi gareeb se chheen kar aayi hai. Sawal zyada basic hai: jab economy grow karti hai, toh us growth ke mauke, assets aur bargaining power kin logon tak pahunchte hain?
 
-Aur usi waqt, wahan se hazaar kilometer door, Mumbai aur Bengaluru ke tech corridors mein naye access-controlled expressways, record-breaking luxury apartment launches, aur duniya ke sabse fast real-time payment volumes par corporate conferences mein taaliyan baj rahi hain.
+India ne pichhle kuch saalon mein physical aur digital infrastructure mein real progress ki hai. Highways, airports, metro corridors, digital payments aur direct benefit transfers ne desh ke kaam karne ka tareeka badla hai. In achievements ko dismiss karna bhi galat hoga.
 
-Dono tasveerein ek hi desh ki hain—ek hi din ki.
+Jal Jeevan Mission iska ek example hai. August 2019 mein rural households mein tap-water connection coverage 16.72 per cent thi. 15 December 2026 tak sarkari data ke mutabik yeh 82.73 per cent tak pahunchi. Yeh bada expansion hai. Lekin connection lagna aur rozana paryapt, surakshit paani milna ek hi baat nahi. Mission ke agle phase mein functionality, water quality, source sustainability aur maintenance par zor diya ja raha hai. Yahi implementation ka asli test hai.
 
-<b>\[EDIT / VISUAL\]</b>
+Infrastructure ke saath human capital ka sawaal aata hai. School mein bachcha enrolled hai, yeh zaroori hai. Lekin woh padh kya pa raha hai?
 
-<i>Clean split-screen data graphic using IMF World Economic Outlook (October 2026) estimates: India’s nominal GDP at approximately $4.06 trillion and GDP per capita at approximately $2,750 in 2026. Do not add a per-capita rank unless the same dataset and year are cited.</i>
+ASER 2024 ke rural survey mein Standard V ke 48.8 per cent bachche hi Standard II level ka text padh paaye. Isi group mein 30.7 per cent bachche basic division problem solve kar paaye. 2022 ke muqable improvement hui hai; isliye data ko sirf failure ki kahani banana bhi galat hoga. Lekin aadhe se zyada bachche grade ke hisaab se expected reading level tak nahi pahunch pa rahe, toh enrollment ke saath learning par bhi dhyan dena hoga.
 
-<b>\[VO\]</b>
+Employment ka data bhi ek hi headline se samajhna mushkil hai.
 
-Global economic trackers aur IMF ke mutabik, India aaj duniya ki top four economies mein enter kar chuka hai—lagbhag chaar trillion dollar se upar ki economy, aur major economies mein sabse fast growth rate.
+ILO aur Institute for Human Development ki India Employment Report 2024 ke mutabik, 2022 mein total unemployed population ka 82.9 per cent hissa youth ka tha. Iska matlab yeh nahi ki 83 per cent Indian youth unemployed the. Dono measures alag hain. Report yeh bhi batati hai ki total unemployed logon mein educated youth ka share badha hai. Saath hi, government ke Periodic Labour Force Survey ne 15–29 age group ke unemployment rate mein 2017–18 ke 17.8 per cent se 2023–24 mein 10.2 per cent tak girawat report ki. Ek responsible analysis ko dono numbers saath dikhane chahiye: youth unemployment rate mein girawat hui, lekin jo log unemployed hain unmein youth ka share bahut bada hai.
 
-Naye international airports ban rahe hain, national highways ka network double speed se expand ho raha hai, aur modern metro lines tier-two aur tier-three cities tak pahunch rahi hain.
+Yeh distinction important hai. Policy ka sawaal sirf kitne logon ko job mili nahi, balki kis tarah ki job mili, kitni stable hai, aur kya education un jobs ke liye taiyar kar rahi hai.
 
-Phir bhi, jab hum grassroot basic facilities dekhte hain—chahe district hospitals hon, municipal schools hon, ya youth jobs—toh lagta hai jaise do alag India parallel tracks par chal rahe hain.
+Healthcare mein bhi picture mixed hai. Ministry of Health ke National Health Accounts 2022–23 ke mutabik, government health expenditure GDP ka 1.43 per cent tha. Out-of-pocket expenditure total health expenditure ka 43.4 per cent tha. Dono figures ek saath padhne chahiye: public spending badhi hai, aur gharon ko apni jeb se kharch karna ab bhi ek bada bojh hai. Ayushman Bharat jaise schemes kuch hospitalisation costs cover karte hain, lekin primary care, medicines, diagnostics aur local health facilities ki quality bhi utni hi zaroori hai.
 
-Yeh video kisi ek political party ko criticize karne ya blind PR karne ke liye nahi hai.
+Ek family ke liye iska matlab spreadsheet mein dikhne wale percentage se zyada seedha hota hai. Ek emergency, ek operation, ya regular medicines ka kharcha savings ko kha sakta hai. Financial security tabhi banti hai jab healthcare ka access sirf hospital ke darwaze tak nahi, balki treatment afford karne tak ho.
 
-Yeh samajhne ke liye hai ki jab kisi desh ke macro numbers itni tezi se record tod rahe hon, tab ground reality mein ek aam parivar ki basic security utni hi speed se kyun nahi badal rahi.
+Toh phir growth aur everyday security ke beech ka gap kyun bana rehta hai?
 
----
+Iska ek hissa governance ka hai. Bade infrastructure projects ki visibility hoti hai. Unka inauguration hota hai, unki photographs circulate hoti hain. Lekin municipal water distribution, school learning, local clinics, sewage treatment aur public transport ki daily maintenance mein political glamour kam hai. In services ka result tab dikhta hai jab kuch galat hota hai.
 
- <b>ACT 1: GROWTH VS. DEVELOPMENT KA ASLI GAP</b>
+Doosra hissa responsibility ka hai. Central government, state governments, municipalities, panchayats aur private providers—sabki alag roles hain. Agar local body ke paas funds, trained staff ya planning capacity nahi, toh national scheme ka promise ward aur gaon ke level par kamzor pad sakta hai. Policy announce karna aur service reliably deliver karna alag kaam hain.
 
-<b>\[EDIT / VISUAL\]</b>
+Iska matlab yeh nahi ki expressway banana band kar diya jaye aur sirf schools par paisa lagaya jaye. Ek desh ko dono chahiye. Roads aur logistics markets ko jodte hain; schools aur health systems logon ko productive aur secure banate hain. Problem tab hoti hai jab visible capital projects ko progress ka substitute samajh liya jata hai.
 
-<i>Simple visual scale showing "GDP Growth (Total National Output)" vs. "GDP Per Capita (~$2,750, 2026 IMF estimate)". Contrast a sleek luxury SUV showroom launch with rural household purchasing-power constraints.</i>
+India ki growth real hai. Uski limitations bhi real hain. IMF ka GDP estimate ek macroeconomic snapshot hai; ASER, ILO, National Health Accounts aur Jal Jeevan Mission alag-alag systems ki ground picture dete hain. Inhe ek hi metric mein ghola nahi ja sakta. Lekin saath padhne par ek baat saaf hoti hai: national wealth badhna apne aap universal security mein convert nahi hota.
 
-<b>\[VO — clear, analytical pace\]</b>
+Asli test yeh nahi ki India kitne trillion dollar ka ho gaya. Asli test yeh hai ki us growth ke saath ek school ka bachcha kitna seekhta hai, ek gaon ke ghar tak paani kitni regularity se pahunchta hai, ek young worker ko kitni stable job milti hai, aur ek family hospital jaane ke baad karz mein doobti hai ya nahi.
 
-Sabse pehle ek basic economic distinction samajhna zaroori hai, jahan zyadatar primetime debates confuse ho jaati hain: <b>Economic Growth aur Human Development ek cheez nahi hote.</b>
-
-Growth ka matlab hai desh ke andar total goods aur services ki monetary value badhna—yaani aapka overall aggregate GDP bada ho raha hai.
-
-Lekin Development ka matlab hai ek average household ke andar clean drinking water, quality primary schooling, accessible healthcare, aur steady disposable income kitni secure hui.
-
-India mein aaj sabse bada contradiction yahi hai:
-
-Humara total national GDP duniya mein top four mein khada hai. Lekin jab aap usi chaar trillion dollar ko ek sau chaalees crore citizens mein baant-te ho, toh India ki per capita income abhi bhi lagbhag do hazaar aath sau se teen hazaar dollar ke aas-paas aati hai—yaani global per-capita rankings mein hum ek sau paintis se bhi niche khade hain.
-
-Aur is chhote pie ka distribution aur bhi concentrated hai.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Motion graphic: World Inequality Lab data breakdown. A pyramid showing India’s Top 1% capturing \~22.6% of national income and over 40% of total wealth.</i>
-
-<b>\[VO\]</b>
-
-World Inequality Lab ki landmark study—jisme Thomas Piketty aur leading Indian economists shamil the—ne reveal kiya ki India ke top one percent ke paas desh ki lagbhag baees percent income aur chaalees percent se zyada total wealth concentrated hai.
-
-Ground level par iska manifestation bilkul visible hai:
-
-Ek taraf teen-chaar crore ke luxury apartments aur high-end vehicles record breaking waiting periods par bik rahe hain. Aur doosri taraf mass-market budget housing aur rural entry-level consumption continuously pressure mein rehti hai.
-
-Economists isse <b>K-shaped economic recovery</b> kehte hain—jahan formal sector aur upper income bracket tezi se grow karta hai, jabki unorganized sector wahi flatline ho jaata hai.
-
----
-
- <b>ACT 2: INFRASTRUCTURE AAYA, LEKIN HUMAN CAPITAL PEECHE CHHOOT GAYA</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Split contrast: A smooth, eight-lane expressway with flying drone shots -> cutting inside a modest government primary school classroom. Show key findings of the ASER education report cleanly on screen.</i>
-
-<b>\[VO — balanced, nuanced journalism\]</b>
-
-Ab ek fair reality maanni padegi—pichle ek decade mein physical infrastructure aur welfare delivery mechanisms mein genuine structural improvements hue hain.
-
-1980s mein former Prime Minister Rajiv Gandhi ka famous statement tha ki Delhi se ek rupiya chalta hai toh aam gareeb tak sirf pandrah paise pahunchte hain. Us administrative leakage ko Aadhaar, Jan Dhan, aur Direct Benefit Transfer (DBT) ne fundamentally cut down kiya hai.
-
-Jal Jeevan Mission ke launch ke waqt, August 2019 mein, sirf 16.72% rural households ke paas tap-water connection tha. 15 December 2026 tak yeh coverage 82.73% tak pahunchi. Lekin connection hona aur rozana adequate, regular, safe water milna ek hi cheez nahi—functionality aur maintenance ab bhi important challenges hain.
-
-Lekin yahan aati hai sabse badi policy vulnerability:
-
-Highways, flyovers, aur pipelines concrete aur steel se banti hain. Schools, research labs, aur high-wage jobs <b>human capital</b> se bante hain. Aur wahan hum consistently underperform kar rahe hain.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Infographic of ASER reading & math metrics + ILO/IHD India Employment Report stats: 83% of total unemployed are youth.</i>
-
-<b>\[VO\]</b>
-
-ASER—Annual Status of Education Report—ka ground data dekhiye.
-
-Positive side yeh hai ki school enrollment rates ninety-eight percent cross kar chuke hain—yaani lagbhag har bachha school tak pahunch raha hai.
-
-Ab data ka alarming pehlu dekhiye:
-
-Fifth standard mein padhne wale aadhe se zyada bachhe aaj bhi second standard ki simple textbook theek se nahi padh paate, aur basic subtraction solve karne mein struggle karte hain.
-
-Bachhe classrooms mein physical attendance laga rahe hain—lekin foundational learning deliver nahi ho rahi.
-
-Aur jab wahi young generation bina practical cognitive ya technical skills ke college degrees lekar market mein aati hai, toh kya hota hai?
-
-ILO aur Institute for Human Development ki India Employment Report ka sabse serious data yahi hai:
-
-India ke total unemployed population mein <b>lagbhag terasi percent share youth ka hai</b>. Aur usme se educated youth—jinhone minimum secondary education ya formal graduation complete ki hai—unka share lagbhag do-tihai tak pahunch chuka hai.
-
-Humare paas duniya ka sabse bada young demographic dividend hai. Lekin humara lagbhag paintalis percent workforce aaj bhi low-productivity agriculture par dependent hai, kyunki high-productivity manufacturing aur formal jobs us scale par create nahi ho paaye.
-
----
-
- <b>ACT 3: HEALTHCARE AUR MIDDLE-CLASS KA SILENT DAR</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Simple, high-contrast visual: An empty hospital corridor at night -> a stark bar chart comparing India’s public healthcare budget (\~1.8–2% of GDP) against the National Health Policy target (2.5%) and global emerging-market peers.</i>
-
-<b>\[VO — grounded human emotion, zero sensationalism\]</b>
-
-Is systemic gap ka sabse khamosh aur brutal impact padta hai healthcare spending par.
-
-India ka total public expenditure on health aaj bhi national GDP ke lagbhag ek point eight se do percent ke beech ghoom raha hai—jabki humari apni National Health Policy ne two point five percent ka minimum benchmark set kiya tha.
-
-Ayushman Bharat jaise institutional health insurance schemes ne tertiary hospitalizations mein low-income parivaron ko safety cushion zaroor diya hai. Lekin primary district health centers mein specialist doctors, diagnostics, aur medical staff ki chronic shortages abhi bhi unaddressed hain.
-
-Result yeh hota hai ki India mein total healthcare expenses ka lagbhag chaalees se saintalis percent hissa aaj bhi aam nagrik <b>apni personal savings ya karz lekar (out-of-pocket)</b> bear karte hain.
-
-<i>(Optional Channel CTA: "Agar aapko Indian economy aur policy ke unvarnished, data-backed breakdowns pasand hain, toh channel ko subscribe zaroor karein—hum hype ke peeche ki ground reality har hafte expose karte hain.")</i>
-
-Iska real-life matlab kya hota hai?
-
-Ek lower-middle-class parivar das saal tak pie-pie jodkar, ek-ek kharcha kaatkar poverty line se bahar nikalta hai. Aur ghar ke kisi ek family member ka sudden medical emergency ya ICU admission poori family ko ek jhatke mein wapas debt trap mein dhakel deta hai.
-
----
-
- <b>ACT 4: TOH GAP BHAR KAUN SAKTA HAI — AUR KYUN NAHI BHAR RAHA?</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Three-pillar policy diagram: Local Municipal Capacity & Panchayats -> Foundational Primary Education & Labor-Intensive Manufacturing -> Primary Healthcare Infrastructure.</i>
-
-<b>\[VO — sharp, constructive analysis\]</b>
-
-Toh fundamental sawal yeh banta hai: agar India ke paas tax revenues hain, massive private talent hai, aur advanced technology stack hai—toh yeh basic foundations solve kyun nahi ho rahe?
-
-Iska sabse bada reason political incentives aur municipal governance ka structure hai.
-
-Bade infrastructure projects—jaise eight-lane expressways, modern train sets, ya international convention centers—visible hote hain. Unki ribbon-cutting ceremonies hoti hain, unpar grand political speeches banti hain, aur woh media headlines capture karte hain.
-
-Lekin ek municipal government ka sewage management upgrade karna, sarkari school ke primary teachers ki pedagogy modernize karna, ya block-level primary health centers mein cold-storage facilities ensure karna—isme na flashy photo-ops hote hain, na viral social media reels banti hain.
-
-Iske alawa humari city municipalities aur local panchayats ke paas administrative autonomy aur independent taxation powers bohot weak hain.
-
-Jab tak state capitals aur Delhi se har centralized scheme micro-manage hogi aur local institutions ko financially empower nahi kiya jayega, tab tak mega projects time par launch honge—lekin basic human services ground par compromise hoti rahengi.
-
----
-
- <b>CONCLUSION</b>
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Return gently to the opening visual: the young boy in the village lowering his phone as dusk falls, stepping quietly down an unpaved lane, while in the distance, high-voltage electrical towers cut across the darkening sky.</i>
-
-<b>\[VO — unhurried, thoughtful ending\]</b>
-
-India ki economic expansion fake nahi hai.
-
-Jo industrial capacity build ho rahi hai, jo world-class digital payment infrastructure khada hua hai, aur jo crore-on citizens extreme destitution se bahar nikale gaye hain—woh real achievements hain.
-
-Lekin Economic Growth sirf gaadi ka accelerator hoti hai; Human Development uska steering wheel.
-
-Jab tak fifth class ka bachha ek simple paragraph padh nahi paata.
-
-Jab tak ek middle-class baap ek hospital bill ke darr se raat ko chain se so nahi paata.
-
-Aur jab tak us gaon ke student ko basic education ke liye dhoop mein mobile signal dhoondhna padta hai...
-
-Tab tak hum duniya ki chaar-trillion ya paanch-trillion dollar ki headline economy zaroor kehla sakte hain—lekin ek genuinely developed, secure society nahi ban sakte.
-
-Asli national victory GDP ranking mein nahi hai.
-
-Asli test yeh hai ki top ke das percent privileged India aur baaki ke nabbe percent aam India ke beech ka yeh structural gap agli ek generation mein bridge hota hai—ya aur gehra ho jaata hai.
-
-<b>\[EDIT / VISUAL\]</b>
-
-<i>Fade slowly to black.</i>
-
----
-
- <b>VIDEO PACKAGING & ASSETS (For the Creative Team)</b>
-
- <b>Title Options:</b>
-
-1. India’s Growth vs Reality: Why Macro Numbers Boom While Basics Struggle
-2. The \$4 Trillion Economy Paradox: Two Indias Moving in Opposite Directions
-3. Is India’s Economic Boom Leaving 90% Behind? The Real Data
-
- <b>Thumbnail Concept:</b>
-
-- <b>Visual:</b> High-contrast graphic split. On the left: A sleek bullet train and gleaming glass skyscrapers with a bold green banner reading: "\$4 TRILLION GDP". On the right: A rural student studying under a dim bulb next to a cracked government school blackboard with red text: "~$2,750 PER CAPITA".
-- <b>Top Badge:</b> "THE ECONOMIC AUTOPSY"
-- <b>Bold Text Overlay:</b> WHO IS WINNING?`,
+GDP desh ka size batata hai. Development batata hai ki us size ka faayda logon ki zindagi mein kitna utara hai.`,
   "modern-men-loneliness": `It is late. A young man has returned to his rented room after work. His phone is still in his hand. There are messages in the college group, a few reels from friends, maybe a missed call from home. He scrolls for a while, puts the phone down, then picks it up again.
 
 Nothing dramatic has happened. That is part of the problem.
