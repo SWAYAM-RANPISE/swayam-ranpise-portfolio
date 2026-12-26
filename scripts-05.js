@@ -154,7 +154,7 @@ NFL
 
 Where the next generation begins.
 
-<caption>Production note: Use licensed NFL footage only if the concept is developed with the league. The fictional player sequence should be cast and filmed independently.</caption>`
+<i>Production note: Use licensed NFL footage only if the concept is developed with the league. The fictional player sequence should be cast and filmed independently.</i>`
 ,
 
   "bold-care-stop-blaming-the-pitch": String.raw`<b>BOLD CARE — “STOP BLAMING THE PITCH”</b>
@@ -203,7 +203,7 @@ He takes off the cap.
 
 BOLD CARE
 
-<caption>Keep the humour affectionate and adult. The product's approved benefit claims and any medical language must be cleared before production.</caption>`
+<i>Keep the humour affectionate and adult. The product's approved benefit claims and any medical language must be cleared before production.</i>`
 ,
 
   "cred-credit-score-kundli": String.raw`<b>CRED — “THE REAL KUNDLI”</b>
@@ -256,6 +256,6 @@ The bride, listening from the next room, hides a smile.
 
 CRED
 
-<caption>Speculative concept. Do not imply CRED issues or guarantees a credit score; use approved partner/product language and a verified score display in any production version.</caption>`
+<i>Speculative concept. Do not imply CRED issues or guarantees a credit score; use approved partner/product language and a verified score display in any production version.</i>`
 
 });
