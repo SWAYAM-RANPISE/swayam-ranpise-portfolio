@@ -180,62 +180,35 @@ Built around a father-and-son birthday ritual, <i>“Apno Ka Saath”</i> explor
 
 - <b>Preferred Tagline:</b> <i>“Apno ka saath kabhi nahi chhoot-ta… bas samay ke saath badal jaata hai.”</i>
 - <b>Alternate Tagline:</b> <i>“Rishta wahi rehta hai. Bas use nibhane wale badal jaate hain.”</i>`,
-  "end-a-war": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
+  "end-a-war": `Every capital on earth knows how to price an artillery shell, count interceptor missiles and map a drone corridor. Ask how a war might end and the language becomes strangely vague. We hear about resolve, leverage and red lines. The actual terms of a settlement are usually left for another day.
 
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
+That imbalance is not just a failure of imagination. Modern states have built elaborate institutions for preparing to fight and far weaker ones for preparing to stop.
 
-## EDITORIAL CONTROL
+A war can begin with a decision. Ending it is a negotiation among people who may no longer trust one another, whose public promises have hardened into political commitments, and whose definition of victory may be incompatible. The battlefield changes those calculations, but it rarely resolves them on its own.
 
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
+The first mistake is to treat peace as the opposite of war: a quiet moment that arrives when the shooting stops. A ceasefire can stop the immediate violence without settling the questions that produced it. It can freeze a front line, give armies time to rearm, or leave civilians trapped in a new arrangement of checkpoints and restrictions. Peace is not a pause in the conflict. It is a political order that has to survive the incentives that made the conflict possible.
 
----
+The history of negotiations is full of settlements that were imperfect, humiliating or incomplete. Some endured because the parties had reasons to keep them. Others collapsed because the agreement asked people to accept a future they could not defend at home.
 
-<b>Every capital on earth knows how to price an artillery shell and map a drone corridor. Peace, by contrast, has been demoted from a political craft to a naive embarrassment.</b>
+Consider the difference between a battlefield objective and a negotiable outcome. A commander may be ordered to capture territory. A government may need that territory to claim that the war was not fought in vain. The opposing government may be unable to concede it without risking its own survival. A mediator can propose a line on a map, but the line is not a settlement until the people who must live with it have a reason to uphold it.
 
----
+This is where domestic politics enters the room. Leaders negotiate with an enemy while also negotiating with their own public, military, coalition partners and institutions. A concession that looks rational in private can become politically impossible once it is described as surrender. The language used to sell a war can become a prison when the time comes to end it.
 
-Spend an hour watching any prime-time foreign-policy panel in late 2026 and listen to the vocabulary. Guests rattle off interceptor depletion rates, 155mm shell output per month, glide-bomb kits, and maritime insurance premiums through choked straits as effortlessly as baseball commentators quoting batting averages. When the host asks how a war might actually end, though, the room shifts awkwardly in its leather chairs. Someone clears a throat. Someone mutters about “political will” or “long-term deterrence,” and the segment cuts to a commercial.
+The problem is compounded by the way modern conflict is financed and supplied. Weapons arrive through alliances. Sanctions create long-term economic costs. Security guarantees involve other governments. A settlement may therefore require decisions from actors who are not formally at war but have become essential to its continuation. The more parties involved, the more difficult it becomes to design an agreement that each can defend.
 
-Over the last quarter-century, violence kept its prestige as a serious technical discipline while peace got demoted to mood music. Defence ministries publish multi-year procurement roadmaps down to the decimal point. Peace is what beauty-pageant contestants wish for, or what politicians invoke right before approving another supplemental arms package.
+None of this means negotiations are futile. It means that a serious negotiation needs more than a photograph of leaders shaking hands. It needs a credible account of what happens after the announcement: who monitors the ceasefire, how violations are investigated, what happens to prisoners and displaced people, how reconstruction is funded, and what political process can address the claims left unresolved.
 
-You can see the bill coming due across half the map. Wars in the mid-2020s rarely end in treaties; they rot into permanent weather. In battered cities from Kharkiv to Khartoum, grey concrete dust settles into kettle spouts and nobody expects a clean ending anymore, only longer blackouts and thinner bread rations. Entire classes of schoolchildren now know the specific whine of an incoming quadcopter better than they know what a quiet Tuesday night sounds like.
+It also needs a way to deal with the people who have suffered most. A settlement designed only around the security concerns of governments can leave communities with no meaningful protection. A ceasefire may be necessary to save lives; it is not, by itself, justice or reconciliation.
 
----
+The public debate often treats diplomacy as a reward that should be offered only after one side has achieved enough on the battlefield. That can be a useful negotiating position. It can also become an excuse to avoid defining what “enough” would look like. If the goal keeps moving, military success has no clear point at which it can be converted into a political result.
 
-At the centre of this paralysis sits a single soothing word: <i>deterrence</i>. Every general staff on earth swears its latest purchase exists strictly to prevent bloodshed. Order two more air-defence batteries and run a live-fire naval drill fifty miles off a neighbour’s coast—do that loudly enough, the doctrine promises, and nobody fires a shot.
+There is a harder question beneath the familiar language of victory: what outcome would make renewed fighting less attractive than keeping the agreement?
 
-Deterrence feels hard-headed because it looks like arithmetic. In practice, it works more like storing petrol cans beside a faulty boiler so your neighbour thinks twice before striking a match. Fear can freeze a frontline for five years, or fifteen, yet it never drains the anger underneath it; it just ensures that when someone misreads a radar blip at three in the morning, the blast takes out three provinces instead of one village.
+The answer will rarely satisfy everyone. It may involve guarantees that are difficult to enforce, compromises that remain unpopular, or arrangements that look untidy beside the certainty of a military slogan. But a durable settlement is judged less by how triumphant it sounds on the day it is signed than by whether people have reasons to preserve it years later.
 
-Worse is the neat distance built into modern war-planning. Inside carpeted briefing rooms thousands of miles from any trench, violence gets scrubbed into clean syllables: “attrition curves,” “escalation dominance,” “acceptable thresholds.” Nobody puts a line item in a defence spreadsheet for a mother stretching half a loaf of stale flatbread across three bowls, or the middle-aged electrician who still dives under a dining table when a lorry backfires ten years after a ceasefire.
+War is organised around the possibility of imposing costs. Peace requires a different kind of power: the ability to make restraint credible, to give opponents a place inside a political arrangement, and to build institutions that can absorb disputes without returning to violence.
 
----
-
-If waging war requires factories, logistics clerks, and dry-eyed planners, ending one requires an equally unsentimental craft. Yet whenever diplomats sit down today, they keep confusing peace with total moral victory.
-
-Look at the settlements that actually held across modern history. Almost none of them felt clean. In 1648, envoys dragged out miserable negotiations across two German towns for four years to halt the Thirty Years' War, signing a patchwork deal that left bitter religious hatreds unresolved and still gave central Europe room to breathe. Three and a half centuries later, the 1998 Good Friday Agreement forced lifelong enemies in Belfast into the same cramped government corridors while men convicted of bombings walked out of prison gates early. Victims wept. Hardliners screamed betrayal. Still, children grew up in Belfast without checking under their parents' cars for wire.
-
-Insisting on unconditional surrender from nuclear-armed capitals or entrenched militias plays wonderfully on cable news. On muddy ground, it usually just guarantees another five winters of nineteen-year-olds feeding artillery craters while leaders wait for a miracle breakthrough that never arrives.
-
----
-
-Even when negotiators do manage a signature under hotel chandeliers, treaties rot fast if ordinary life stays broken. People rarely go back to war out of abstract devotion to a constitution; they pick rifles back up when winter hits an unheated apartment block and nobody has work. Getting grain barges moving past sunken hulls and patching bombed transformer stations before January frost matter more to a ceasefire's survival than any photograph of presidents shaking hands. Give a twenty-two-year-old demobilised rifleman an honest paycheque at a port crane, and he is considerably less eager to answer a warlord's WhatsApp message.
-
-That kind of practical repair faces a simpler obstacle inside domestic politics: nobody builds a heroic statue of the prime minister who settled for a crooked border line. Calling for escalation costs a politician nothing at a rally. Asking an anxious crowd what happens the morning <i>after</i> victory—or admitting that a despised enemy will probably survive across the river—invites accusations of treason before the evening news wraps.
-
----
-
-Arms plants run night shifts and deterrence theorists collect think-tank fellowships, while regional wars settle into a dull hum that capitals treat like seasonal weather until exhaustion finally drags the survivors into a windowless conference room.
-
-Real peace leaves everyone half-furious. War criminals die peacefully in bed, while bereaved families stare at crooked border lines and wonder what their sons died for. That ugliness is precisely why modern states keep postponing the table—preferring the clean, thrilling certainty of another missile order until there is little left on the ground worth defending.
-
----`,
+We have become very good at measuring the machinery of war. The harder work is deciding what political future that machinery is supposed to produce—and recognising when it cannot produce one on its own.`,
   "robert-pattinson": `<callout icon="📝" color="gray_bg">
 <b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
 
