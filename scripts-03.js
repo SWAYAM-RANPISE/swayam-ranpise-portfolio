@@ -209,62 +209,35 @@ The answer will rarely satisfy everyone. It may involve guarantees that are diff
 War is organised around the possibility of imposing costs. Peace requires a different kind of power: the ability to make restraint credible, to give opponents a place inside a political arrangement, and to build institutions that can absorb disputes without returning to violence.
 
 We have become very good at measuring the machinery of war. The harder work is deciding what political future that machinery is supposed to produce—and recognising when it cannot produce one on its own.`,
-  "robert-pattinson": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
+  "robert-pattinson": `For years, Robert Pattinson seemed to be doing something unusual for a young actor with global fame: trying to make himself less recognisable.
 
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
+The world first knew him as Cedric Diggory in Harry Potter and the Goblet of Fire. Then Twilight arrived, and Edward Cullen turned him into one of the most recognisable faces of his generation. The films made enormous money. They also made it easy to imagine the rest of his career as a long extension of the same image: pale, romantic, impossibly composed.
 
-## EDITORIAL CONTROL
+Pattinson did not take that route.
 
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
+After the Twilight series ended, he began choosing projects that seemed designed to unsettle the audience's expectations. In David Cronenberg's Cosmopolis, he played a young billionaire whose journey across Manhattan becomes a study in money, alienation and control. In The Rover, he was a damaged young man moving through a brutal Australian landscape. In James Gray's The Lost City of Z, he disappeared into a supporting role behind a beard, mud and period costume.
 
----
+The turning point for many viewers was Good Time, the 2017 film by Josh and Benny Safdie. Pattinson plays Connie Nikas, a small-time criminal whose frantic attempts to rescue his brother pull him deeper into trouble. The performance is restless and often unpleasant. Connie is not a character asking to be liked. Pattinson lets the audience stay close to him without asking for sympathy.
 
-<b>For nearly twenty years, Hollywood’s strangest leading man treated his own beauty like an embarrassment. Now Amazon MGM has handed him James Bond.</b>
+Then came The Lighthouse. Robert Eggers placed Pattinson opposite Willem Dafoe in a black-and-white film about two keepers trapped on a remote island. The story becomes increasingly strange, but the performances remain physical and immediate. Pattinson's character is proud, frightened, angry and unreliable. The film gave him room to be ridiculous and disturbing in the same scene.
 
----
+The important thing about these choices is not that they were all obscure films. It is that they gave him different problems to solve. He worked with directors whose methods and visual languages were distinct. He accepted roles where vanity could be dismantled, where the character could be foolish or frightening, and where the audience had to work to understand what was happening.
 
-The announcement arrived in November 2026 without the usual pomp of a Pinewood press call, just a clean corporate release from Amazon MGM Studios confirming what odds-makers had stopped believing two summers ago: Robert Pattinson is the seventh James Bond. Denis Villeneuve is directing. Steven Knight is writing the script.
+That experience did not push him away from studio cinema. It made his return to it more interesting.
 
-Put that next to a photograph from 2008 and the whole enterprise looks slightly deranged. Every previous 007—Sean Connery, George Lazenby, Roger Moore, Timothy Dalton, Pierce Brosnan, Daniel Craig—entered the role carrying some legible brand of mid-century masculinity, even when the scripts sent it up. Pattinson walked into global fame through a different door entirely. He was twenty-two, powdered chalk-white in suburban Oregon drizzle, playing a century-old teenager whose skin glittered in direct sunlight.
+In Christopher Nolan's Tenet, Pattinson played Neil, a character whose lightness and dry humour offered a counterweight to the film's elaborate mechanics. In Matt Reeves's The Batman, he approached Bruce Wayne as a withdrawn young man, more comfortable in the shadows than in the public rituals of wealth. The film was a major studio production, but the performance was deliberately inward.
 
-That sort of early fame usually fossilizes an actor. You spend your thirties begging British costume-drama directors to let you grow a beard and speak in clipped vowels until the Academy forgets the lunchboxes. Pattinson skipped the apology tour and spent his twenties hunting for roles that turned his own jawline into a punchline.
+His later work continued to move between scales and genres. Bong Joon-ho's Mickey 17 put him at the centre of a science-fiction story about disposable labour and identity. He appeared in The Drama, The Odyssey and Dune: Part Three, while Primetime gave him a role based on television presenter Chris Hansen. The range is striking, though range alone does not guarantee that every project will work.
 
----
+Now Amazon MGM has confirmed him as the next James Bond. Denis Villeneuve will direct, Steven Knight will write, and the film will be the first Bond project made under Amazon MGM's creative control. It is a major commercial appointment, but it is also a strange fit in the best sense. Bond is one of cinema's most recognisable institutions. Pattinson's career has been built, in part, on refusing to let a recognisable image become a permanent identity.
 
-Barnes, the leafy corner of southwest London where Pattinson grew up, produces plenty of lawyers and television producers, not many feral character actors. Born in 1986, he drifted into the Barnes Theatre Company at thirteen mostly because someone told him girls hung around after rehearsals. Nobody groomed him for stardom. His first real brush with studio machinery came at nineteen as Cedric Diggory in <i>Harry Potter and the Goblet of Fire</i>—tall and polite in a Hogwarts scarf, built to die neatly before the final reel, the exact kind of decent English boy casting directors keep on speed dial.
+There is a risk in the casting. Bond is not simply another role. The character comes with decades of audience expectation, a familiar visual grammar and a commercial machine that has to serve several markets at once. A director can make the films colder, stranger or more introspective, but the franchise still has to deliver the pleasures people associate with 007.
 
-Then <i>Twilight</i> hit in late 2008 and locked him inside a \$3.3 billion glass vitrine. For four years, paparazzi camped outside London pubs and Vancouver service doors waiting for him to stumble out of a cab. Teenage fans wept at steel barricades. Watching old junket footage from those years, what stands out is how visibly queasy he looked inside the machinery—slumped in hotel armchairs, speaking about Edward Cullen with the dry bewilderment of a man stuck inside someone else's prank. Most actors caught in that kind of mania either vanish once the teens graduate high school or cling desperately to the golden handcuffs. Pattinson waited for the last premiere carpet to roll up in 2012 and immediately got into the back of a stretch limousine with David Cronenberg.
+Pattinson's advantage is that he knows what it is like to be trapped inside an image. He has already lived through the kind of fame that can reduce an actor to a poster. His response was not to reject popular cinema, but to keep changing the kinds of films in which he appeared.
 
----
+The Bond role may turn out to be his biggest transformation yet, or it may pull him back into a familiar kind of stardom. No one can know before the film exists. What makes the choice compelling is the contradiction: an actor who spent years escaping a global franchise is now being asked to carry another one.
 
-<i>Cosmopolis</i> baffled the people who had bought Tiger Beat posters. Almost the entire film unfolds inside a soundproofed white limo creeping across Manhattan while a twenty-eight-year-old billionaire watches his fortune evaporate and recites Don DeLillo prose that sounds like concrete scraping glass. It bombed at the box office. Pattinson barely blinked. Next came David Michôd’s <i>The Rover</i>, in which he played a half-concussed simpleton with rotten teeth wandering the Australian outback. Then James Gray’s <i>The Lost City of Z</i>, where he disappeared behind a thick ginger beard and wire-rimmed spectacles so completely that half the audience checked the credits twice.
-
-In 2017, Josh and Benny Safdie handed him a bottle of bleach and a stained grey hoodie. For ninety minutes in <i>Good Time</i>, Pattinson tears through Queens strip malls and hospital corridors as Connie Nikas, a petty crook who burns through everyone within arm's reach while genuinely believing he is the only decent guy in the room. Connie never begs for your warmth. He stays wired and greasy around the collar, eyes darting for the nearest fire exit.
-
-Two years later came <i>The Lighthouse</i>. Robert Eggers stranded Pattinson and Willem Dafoe on a nineteenth-century rock off New England in stark, claustrophobic 1.19:1 black-and-white. By the second hour, Pattinson is drinking lamp kerosene cut with honey and beating a seagull senseless against a stone cistern. Somewhere between <i>High Life</i>—Claire Denis’s bleak, bodily sci-fi film—and that storm-lashed rock, the <i>Twilight</i> kid had been scrubbed out of existence.
-
----
-
-Plenty of former idols escape into eccentric character work and stay there, happily earning union scale in thirty-seat art houses. The weird trick Pattinson pulled was dragging that feral indie instinct straight back into nine-figure studio budgets.
-
-Watch him in <i>Tenet</i> (2020), sauntering through Christopher Nolan’s knotty temporal mechanics with the breezy, slightly crooked warmth of a man who knows a joke the script won't tell you. Watch him two years later in <i>The Batman</i>. Every modern Bruce Wayne before him leaned on billionaire smirk as armour; Pattinson played the guy like a sleep-deprived shut-in who hadn't opened his curtains since October, listening to Kurt Cobain in smeared eyeliner under fluorescent morgue lights. Warner Bros. wrote a check for a vigilante blockbuster and got back an uncomfortably quiet study in rich-kid agoraphobia.
-
-By the middle of this decade, that contrarian streak had hardened into something closer to a method. After playing disposable, dying clones in Bong Joon-ho’s <i>Mickey 17</i> in 2025, his 2026 slate looked like someone throwing darts at incompatible genres just to see what stuck. He spiralled darkly opposite Zendaya in A24’s <i>The Drama</i> and turned up as a venomous, preening Antinous in Nolan’s <i>The Odyssey</i>. Stranger still was <i>Primetime</i>, which he produced under his own wonderfully unmarketable banner, Icki Eneo Arlo, playing <i>To Catch a Predator</i> host Chris Hansen for director Lance Oppenheim. This month he steps into Denis Villeneuve’s <i>Dune: Part Three</i> as Scytale, a shapeshifting Face Dancer assassin.
-
----
-
-Put Scytale next to James Bond and the Amazon MGM gamble starts making a sharper, stranger kind of sense. After Daniel Craig spent five films turning 007 into a bruised, aging bureaucrat who finally blew himself up on an island to escape his own mythology, the studio spent five noisy years staring at a dead hero and an empty casting sheet. Play it safe with a square-jawed thirty-something in bespoke Tom Ford and Bond turns into an airport duty-free display—heritage luggage with a licence to kill.
-
-Pattinson is forty now, though he still moves on screen like someone ready to bolt through a side exit. He wears confidence like a borrowed jacket that pinches under the arms, letting you catch the vanity or the panic underneath the posture. Pairing him with Villeneuve—a director drawn to cold architecture and quiet dread—suggests nobody at the studio wants a cosy nostalgia tour.
-
-Still, Bond is the most relentlessly policed corporate property in British cinema. Five years of boardroom caution went into choosing him, and billion-dollar IP has a long history of sanding down the very oddness it hires for spice. Pattinson has spent twenty years pulling tidy leading men apart to see which screws come loose first. Now he has to walk onto a Pinewood soundstage carrying sixty years of corporate furniture on his shoulders, and nobody—least of all the people signing the cheques—knows which one gives out first.`,
+The interesting question is not whether Pattinson can look like James Bond. It is whether the people making the film will let him bring the parts of his career that made him an unexpected choice in the first place.`,
   "windowless-hallway": ` EDITORIAL CONTROL
 
 DOCUMENTARY SCRIPT · PRODUCTION HANDOFF
@@ -288,56 +261,35 @@ Outsiders watching from quiet kitchens always seem puzzled why ordinary men here
 Last Tuesday night around 9:14, the ceiling bulb blinked violently and stayed lit for twenty minutes. My boy cheered as if we had qualified for the World Cup, spinning around the narrow rug just because he could see both of us clearly without a flashlight. By ten to ten the street went black again, and nobody in any history department will ever write a footnote about those twenty minutes of yellow electricity.
 
 The sirens went quiet an hour before dawn, though none of us bothered taking off our coats before lying down. My wife pulled two damp wool blankets over the tiles. Our son fell asleep with his cheek jammed against my greasy work sleeve, still wearing his glued-up sneakers in case a whistle blows before sunrise. In an hour I will walk four blocks and lift my garage shutter just high enough to duck underneath, hoping somebody on this street still needs a punctured inner tube patched before noon.`,
-  "washington-gravity-well": `<callout icon="📝" color="gray_bg">
-<b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
+  "washington-gravity-well": `The 2026 midterms did something American politics had been threatening to do for years: they changed the balance of power in Washington without changing the occupant of the White House.
 
-Standalone editorial manuscript. Preserve the author's thesis, voice and structure; use the checks below to strengthen clarity, evidence and reader progression without flattening the writing.
-</callout>
+Democrats won control of both chambers of Congress. By the time the new Congress convenes in January, they are expected to hold a 56–44 Senate majority and a substantial majority in the House. Hakeem Jeffries is positioned to become Speaker. Donald Trump remains president, but the second half of his term will be fought under divided government.
 
-## EDITORIAL CONTROL
+That result matters for the ordinary reasons. A Democratic Congress can block legislation, scrutinise administration decisions, investigate executive agencies and make confirmation battles more difficult. Budgets become negotiations rather than routine exercises. The White House will have to decide which fights are worth having and which can be avoided.
 
-- <b>Thesis:</b> Identify the central argument or narrative question early and ensure the ending meaningfully advances it.
-- <b>Structure:</b> Check the opening, section sequence, transitions, paragraph logic and conclusion for a coherent reading arc.
-- <b>Evidence:</b> Verify factual claims, dates, names, quotations, statistics and attributions. Distinguish established fact, interpretation and speculation.
-- <b>Voice:</b> Preserve the piece's distinctive tone while removing ambiguity, repetition and unsupported certainty.
-- <b>Reader experience:</b> Explain specialist context where needed; keep paragraphs purposeful and transitions clear.
-- <b>Final copy edit:</b> Check grammar, punctuation, spelling, headline accuracy, names, links, citations and consistency of style.
+But the midterms also changed the political calendar. Trump has been elected president twice, in 2016 and 2024. The Twenty-Second Amendment bars him from being elected to the office again. The 2028 election will therefore be a succession contest for Republicans, not another referendum on whether Trump should return to the White House.
 
----
+That creates a problem for a movement whose strength has been closely tied to one person. The question is not simply who inherits Trump's voters. It is whether the coalition can remain together when the candidate is no longer the central figure.
 
-<b>The November 2026 blue wave broke Donald Trump’s hold on Congress. Now comes the messier problem neither party knows how to solve: an election with nobody’s name at the centre.</b>
+The early Republican conversation has centred on Vice President JD Vance, Secretary of State Marco Rubio and Florida Governor Ron DeSantis, among others. Polls taken in December show Vance and Rubio competing near the top of the field, with the exact order changing by pollster and sample. None of this is a settled nomination race. The candidates have not all declared, and a national poll taken this far from the primaries is better read as a measure of recognition and preference than a forecast.
 
----
+Vance has the advantage of proximity to the administration and a clear claim to the populist politics that powered Trump's rise. Rubio offers a different profile: a foreign-policy record, experience in government and a style that may appeal to Republicans who want continuity without the same daily turbulence. DeSantis has already tested a national campaign and remains part of the conversation, though his position is weaker in current polling. The contest is not just about personalities. It is about which parts of the Republican coalition a successor can hold together.
 
-By Wednesday morning after November 3, 2026, the arithmetic on Capitol Hill was ugly enough that even friendly morning-show hosts stopped trying to massage it. Democrats swept well past a bare majority—flipping more than forty seats to put Hakeem Jeffries in line for the Speaker’s gavel and taking nine Senate seats, assembling a 56-seat caucus that gives the party its widest Senate margin since Barack Obama rode into office in 2008.
+Democrats face a different problem. Winning the midterms does not automatically produce a presidential candidate or a coherent national programme. The coalition that delivered the result included voters motivated by the cost of living, the Iran war, concerns about corruption and a desire for Congress to check the administration. Those voters may agree on what they want to stop without agreeing on what should come next.
 
-Inside the West Wing, that kind of defeat guarantees two years of trench warfare: subpoena binders stacking up on agency desks and bitter budget standoffs every quarter. Yet the deeper panic spreading through both parties has nothing to do with how much legislation gets stalled before January 2029. The real shock is the calendar.
+The party's potential presidential field includes governors, senators and figures who have already competed nationally. Kamala Harris, Gavin Newsom, Josh Shapiro, Pete Buttigieg and other Democrats are likely to be discussed. Progressive leaders will argue that the party should use its new strength to challenge concentrated wealth and corporate power. More centrist Democrats will warn that a message aimed at the activist base may not travel to the voters who decide close states.
 
-Because the Twenty-Second Amendment keeps Donald Trump off the 2028 ballot, November 3 also started a stranger clock. America is heading into its first presidential race since 2012 without Trump as the Republican nominee, and its first since 2016 with no incumbent running at all. Combine that with Joe Biden’s withdrawal in 2024, and the country hasn't gone through two consecutive open-seat cycles like this since 1884, when Chester A. Arthur sat in the White House and candidates still campaigned from train platforms. For more than ten years, every race in American politics acted as a referendum on a single man’s voice. Now both parties are staring at an empty stage.
+These are not yet campaign platforms. They are competing theories about why Democrats won and what the victory permits them to do. The difference will become clearer when the party has to choose priorities rather than slogans.
 
----
+For the rest of the world, divided government introduces another layer of uncertainty. Foreign governments will continue dealing with the president and his administration, but they will also watch Congress. Funding, sanctions, trade measures and military commitments can become subjects of more visible conflict. A president can still act, but a hostile Congress can raise the political and practical cost of sustaining a policy.
 
-For Republicans, the problem starts on a cold truth they have been trying to ignore since 2018. Trumpism has never travelled cleanly without Trump’s own name printed on the paper.
+Allies should not assume that every American commitment will disappear because the midterms changed control of Congress. Nor should they assume that Washington can speak with one voice. The executive branch and the legislature have different powers, different incentives and increasingly different political audiences.
 
-Early post-midterm polling already sketches a three-way fight inside the GOP. Vice President JD Vance sits at the head of the line as the fluent, Yale-educated inheritor of economic nationalism and culture-war populism, backed solidly by MAGA’s core activists. Behind him stands Secretary of State Marco Rubio, pitching steadier alliances to traditional conservatives who spent the last decade biting their tongues, while Florida Governor Ron DeSantis lingers in third—still testing whether anyone wants a sharper-edged version of 2023.
+This is the gravity well of American politics: even when the election is about domestic prices, jobs or public trust, its consequences pull foreign policy, markets and alliances into the same argument. Countries that depend on American security guarantees or access to its market have to plan for that volatility.
 
-Talk to county chairs in Michigan or Pennsylvania, though, and the polling loses its sheen. Vance can lay out a populist argument on a three-hour podcast with cleaner syntax than Trump ever bothered to learn, yet syntax never dragged irregular working-class voters off their couches on a Tuesday in November. Again and again over the past eight years, those voters showed up when Trump was on the ticket and stayed home when he wasn't. Turning a personality-driven movement into a durable governing coalition—one that actually brings down grocery receipts and mortgage rates rather than just winning cable-news clips—looks vastly harder once the showman leaves the marquee. If costs stay high and the base splinters between ideological purists and exhausted suburbanites, Vance and Rubio won't just be running against Democrats. They will be fighting over the wreckage of their own turnout model.
+The 2026 result did not settle the future of either party. It made the next stage harder to avoid. Republicans have to decide what Trumpism means without Trump on the ballot. Democrats have to show that an electoral coalition can become a governing programme. And both parties have to compete in a country where the cost of living and trust in institutions remain central political tests.
 
----
-
-Across the aisle, euphoria lasted barely seventy-two hours before old knives came back out. Winning an anti-incumbent wave when voters are furious about grocery prices and tariff chaos takes basic message discipline; agreeing on what that coalition actually believes once the smoke clears is another matter altogether.
-
-Barely days after the November balloons hit the floor, prospective 2028 Democrats were already turning up in Denver and early primary states, trailing donor lists and rival theories of why they had just won. The field splits cleanly along a familiar fault line. On the pragmatic side sits a crowded bench of governors and Washington veterans: Kamala Harris, Gavin Newsom, Josh Shapiro, Pete Buttigieg, Jon Ossoff, alongside centrist governors Mikie Sherrill and Abigail Spanberger. Across from them rises a restless progressive flank rallying behind New York Congresswoman Alexandria Ocasio-Cortez and an enormous small-dollar fundraising machine eager to pick fights with corporate donors.
-
-Behind the polite applause at donor dinners sits a nasty math problem. Independent voters didn't wake up on November 3 newly enchanted by Democratic orthodoxy; plenty simply pulled the emergency brake after two years of tariff shocks and stubbornly high grocery bills. If the party plays it safe in 2028 with a polished, corporate-friendly governor, grassroots organizers in Milwaukee and Atlanta may sit on their hands until November. Lean hard into Alexandria Ocasio-Cortez’s populist wing instead, and swing-county suburbanites outside Detroit or Pittsburgh could drift straight back toward JD Vance before the third debate.
-
----
-
-Outside the United States, the next twenty-four months look less like a tidy check-and-balance textbook and more like a prolonged power vacuum. Foreign ministries from Berlin to Tokyo, and from Riyadh to New Delhi, now have to deal with a Washington locked in permanent audition mode. A hostile Democratic House armed with subpoena power will spend two years dragging tariff exemptions and foreign deployments into public hearings, while an embattled White House scrambles to lock down legacy agreements before primary season swallows the calendar.
-
-That leaves American foreign policy unusually brittle right as real-world chokepoints—Black Sea grain routes and Middle Eastern backchannels—demand commitments nobody in Washington can honestly underwrite past 2028.
-
-For more than a decade, both parties organized their entire existence around one loud man—either defending him at every turn or promising to stop him. In two years, the ballot box won't have his name on it. What replaces him is anybody's guess, and right now nobody in either headquarters looks ready to run without the script.`,
+The next presidential race will not be a rerun of 2024. It will be a contest over what each party learned from it—and what it is willing to leave behind.`,
   "mi-jar-achanak": `<callout icon="📝" color="gray_bg">
 <b>EDITORIAL ARTICLE · READING & REVIEW NOTES</b>
 
