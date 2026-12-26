@@ -1,53 +1,39 @@
 /* Additional brand manuscripts supplied by the author; project keys match index.html. */
 Object.assign(window.SCRIPTS = window.SCRIPTS || {}, {
-  "durex-india-crazzy-ho-gaya": String.raw`<b>DUREX INDIA — “CRAZZY REGRET HO GAYA”</b>
-<i>Full 30-Second TVC</i>
+  "durex-india-crazzy-ho-gaya": String.raw`DUREX INDIA — CRAZZY REGRET HO GAYA
+30-second film · Speculative portfolio concept
 
-<b>Format:</b> 30-second brand advertisement
-<b>Market:</b> India
-<b>Concept:</b> A tender moment between a middle-aged couple is interrupted by their son’s loud online chess meltdown in the next room.
+A small Indian apartment at the end of a monsoon evening. The parents have finally got the living room to themselves. The television is off. Two cups of chai sit on the table.
 
----
+The husband puts on an old song from his phone. His wife gives him a look that says she remembers this one. He offers his hand. They begin a slightly awkward dance between the sofa and the centre table. Neither is particularly good at it. That is the charm.
 
-<b>THE SETUP (0:00–0:10)</b>
+From the next room, a voice erupts.
 
-Muted monsoon dusk. A middle-aged couple in their fifties, dressed in soft home cottons, share a rare, unhurried moment of intimacy. The husband gently sets aside her steel chai glass and pulls her into a slow, tender waltz. Their foreheads touch.
+SON (O.S.)
+“AREY BHAI! CRAZZY HO GAYA! QUEEN GAYI! CHAT, L SPAM KARO!”
 
-<b>Audio:</b> Soft acoustic guitar with a solo violin swelling underneath.
+The couple stop. They look at the closed bedroom door.
 
----
+Cut to their twenty-two-year-old son, headset on, streaming an online chess game. He is leaning so close to the monitor that the webcam barely catches his face.
 
-<b>THE WALL (0:10–0:18)</b>
+SON
+“Knight se fork maar diya! Bhai, game khatam hai iska!”
 
-Just as he leans in to kiss her forehead, a violent thump shakes the shared flat wall. Their framed wedding photograph tilts sideways. The violin cuts dead.
+His parents are visible in the doorway behind him. The father is still holding his wife's hand. She gently lets go, picks up her cold chai and walks back to the sofa.
 
-<b>SON (O.S., muffled through the wall):</b>
+A beat.
 
-“AREY BHAI BHAI BHAI! CRAZZY HO GAYA! QUEEN GAYI ISKI! ROOK BLUNDER KAR DIYA YAAR! CHAT ‘L’ SPAM KARO!”
+FATHER
+“Is ghar mein kisi ko privacy nahi milti.”
 
----
+The son does not hear him. He is already analysing the next move.
 
-<b>THE HARD CUT (0:18–0:24)</b>
+Cut to black.
 
-A hard cut into the next room, flooded by the cool glow of a monitor. Their 22-year-old son wears a red-and-black checked flannel shirt over a black tank top, messy hair and a bulky gaming headset. He clutches his skull, inches from his webcam, as live chat blurs past.
+SUPER: Protection costs less than regret.
+DUREX LOGO.
 
-<b>SON (LIVE):</b>
-
-“BHAI KNIGHT SE FORK MAAR DIYA YAAR! CHAT RESIGN KAREGA YEH ABHI! KHEL KHATAM HAI ISKA!”
-
----
-
-<b>THE AFTERMATH (0:24–0:30)</b>
-
-Back in the living room. The ceiling fan hums. The husband removes his reading glasses and stares at the floor in cosmic defeat. The wife picks up her cold chai with a dry half-smile. Blue RGB light flickers beneath the bedroom door.
-
-<b>VO (deadpan):</b>
-
-“Protection costs thirty rupees. Regret lives in the next room.”
-
-<b>SUPER:</b> DUREX
-
-<b>PRODUCTION NOTE:</b> The chess-stream dialogue and on-screen interface should be treated as fictional performance elements; clear any third-party marks or interface assets used in production.`,
+Sound: The old song returns for one second, then is swallowed by the son's excited commentary.`,
 
   "trojan-speculative-concept": String.raw`<b>TROJAN — “Hold the Line”</b>
 <i>Full 30-Second Shooting Script</i>
@@ -122,73 +108,34 @@ Back in the living room. The ceiling fan hums. The husband removes his reading g
 
 <b>SUPER:</b> TROJAN`,
 
-  "tubi-rediscover-the-joy-of-discovering": String.raw`<b>TUBI — “Sunday Morning”</b>
-<i>Full 30-Second Shooting Script</i>
+  "tubi-rediscover-the-joy-of-discovering": String.raw`TUBI — SUNDAY MORNING
+30-second film · Speculative, unaffiliated portfolio concept
 
-<b>Format:</b> 30-second emotion-first brand spot (Speculative / Unaffiliated Concept — Archive/Moodboard References Only)
-<b>Aspect Ratio:</b> 16:9 Broadcast Master (9:16 Social Safe-Zone Framing)
-<b>Voice-Over:</b> Soft, unhurried, nostalgic—like someone remembering a room they still love
-<b>Mix Notes:</b> Cool morning room tone and subtle lamp click; warm ceramic spoon clinks; archive/moodboard cartoon SFX tucked low; clean breath before the final logo hit.
+A Sunday morning, before the rest of the house wakes.
 
----
+A child pads into the living room in oversized pyjamas. The curtains are still drawn. He switches on the small lamp beside the sofa, climbs up, and pulls a blanket over his knees.
 
-<b>SCENE 1 — FIRST LIGHT (0:00–0:07)</b>
+The television takes a moment to warm up.
 
-<b>Shot:</b> Slow static wide across a quiet hardwood living room.
+A familiar cartoon theme begins.
 
-<b>Visual:</b> Cool morning light slants across the floorboards. One table lamp clicks on; the rest of the house stays asleep.
+He brings a bowl of cereal close, settles into the cushions and laughs at something on screen. We stay with him. No montage, no rush. The spoon taps the bowl. A stripe of sunlight moves across the carpet.
 
-<b>Audio:</b> Soft room tone, crisp lamp-switch click.
+A little later, an adult walks through the room carrying laundry. They pause at the doorway. For a moment, the child and the cartoon are reflected together in the dark window.
 
-<b>VO:</b> “Before anyone else wakes up on a Sunday morning, the house was yours.”
+The adult smiles. We understand that they remember this feeling too.
 
----
+The room has changed. The feeling hasn't.
 
-<b>SCENE 2 — PRIVATE KINGDOM (0:07–0:15)</b>
+VO:
+“Some mornings, you don't need a plan. You just need to find your way back to the things you loved.”
 
-<b>Shot:</b> Low-angle insert to medium close-up on the low coffee table.
+The child laughs again. The adult puts the laundry down and sits beside him.
 
-<b>Visual:</b> A bowl of cereal slides into frame. Brief, warm flashes of Looney Tunes and Scooby-Doo (archive/moodboard references) glow on the screen; a spoon clinks gently against ceramic.
+SUPER: Rediscover the joy of discovering.
+TUBI.
 
-<b>Audio:</b> Gentle ceramic clinks over muted, nostalgic cartoon beds.
-
-<b>VO:</b> “It felt like a private kingdom—when cartoons and cereal were the only reason to get out of bed.”
-
----
-
-<b>SCENE 3 — STILLNESS (0:15–0:21)</b>
-
-<b>Shot:</b> Hold on a tight medium close-up.
-
-<b>Visual:</b> The kid’s quiet grin holds as the morning light shifts from cool slate to warm gold.
-
-<b>Audio:</b> Cartoon audio softens into a warm room hum.
-
-<b>VO:</b> “That was what home felt like.”
-
----
-
-<b>SCENE 4 — THE SHADE OF IT (0:21–0:27)</b>
-
-<b>Shot:</b> Slow dissolve into a present-day living room at dusk.
-
-<b>Visual:</b> Someone settles onto the sofa with zero hesitation—no checkout screen, no price tag in sight.
-
-<b>Audio:</b> Low, comforting ambient bed; one unhurried exhale.
-
-<b>VO:</b> “You can’t buy that time back—but you can still sit in the shade of that feeling. You shouldn’t have to pay just to feel at home.”
-
----
-
-<b>SCENE 5 — SIGN-OFF (0:27–0:30)</b>
-
-<b>Shot:</b> Hold on the room settling into a soft, warm amber-and-gold glow (matching the dissolve continuity). The Tubi mark fades in cleanly.
-
-<b>Audio:</b> Warm tone resolves and holds.
-
-<b>VO:</b> “Tubi.”
-
-<b>SUPER:</b> TUBI — Free to watch.`,
+Sound: Let the cartoon audio remain recognisable as a mood reference, but use cleared material or an original equivalent in production. The music should feel like a memory returning, not a nostalgia montage.`,
 
   "nfl-two-minute-warning": String.raw`<b>NFL — “FROM FAN TO HERO”</b>
 <i>Full 30-Second Shooting Script</i>
