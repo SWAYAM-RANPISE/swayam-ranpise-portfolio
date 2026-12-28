@@ -35,47 +35,73 @@ DUREX LOGO.
 
 Sound: The old song returns for one second, then is swallowed by the son's excited commentary.`,
 
-  "trojan-speculative-concept": String.raw`<b>TROJAN — “HOLD THE LINE”</b>
+  "trojan-speculative-concept": String.raw`<b>TROJAN — “NO LEAKS”</b>
 
-30-second speculative digital film · Independent, unaffiliated concept
+30-second spec commercial · Independent, unaffiliated concept
 
-<b>INT. APARTMENT — NIGHT</b>
+<b>CREATIVE PREMISE</b>
 
-A couple in their late thirties have finally got the flat to themselves. A takeaway dinner sits open on the coffee table. They exchange a look, smile and head towards the bedroom.
+Casting Matt Damon as the lead elevates the spot from a clever historical gag to a sharp meta-parody, playing directly off his real-life role as Odysseus in Christopher Nolan’s <i>The Odyssey</i> (2026) and his dry, deadpan comedic timing.
 
-At the exact moment the door closes—
+<b>WHY MATT DAMON WORKS HERE</b>
 
-<b>ROOMMATE (O.S.)</b>
+<b>Instant cultural shorthand:</b> Audiences already associate him with ancient Greek warfare and the Trojan Horse, so the commercial does not need to spend ten seconds explaining the historical setting.
 
-“Quick question. Has anyone seen the extension cord?”
+<b>Deadpan delivery:</b> Damon’s intense, serious action-hero persona can collide with casual, modern-day logic, making the product joke land without changing the film’s epic tone.
 
-Silence.
+<b>Built-in self-awareness:</b> He can deliver the “Trojan” double entendre with complete sincerity, allowing the punchline to work on two levels.
 
-The door opens again. The roommate stands there holding a cable that has somehow tied itself into a knot.
+<b>CASTING</b>
+Matt Damon, in battered bronze armour and dust, looking as though he has just walked off an epic film set.
 
-<b>ROOMMATE</b>
+<b>0:00–0:06 | THE EPIC OPEN</b>
 
-“I only need five minutes.”
+Wide cinematic shot of a smoke-filled ancient courtyard at dusk. Matt Damon stands in full battle armour, sword drawn, staring up at a towering Wooden White Elephant wheeled in by the enemy to distract his guards while they hold the Queen hostage.
 
-The couple look at each other. One of them points silently towards the living room.
+<b>0:06–0:13 | THE LEAK</b>
 
-<b>CUT TO:</b>
+Damon walks slowly around the White Elephant, squinting with intense tactical focus.
 
-The roommate on the floor, untangling the cable. The couple's bedroom door closes. This time, it stays closed.
+Inside the dark wooden belly, a cramped enemy soldier panics, sweating heavily, and knocks over his water skin.
 
-A beat. The roommate's phone lights up: a message from the couple.
+<i>SFX: Drip... drip... drip.</i>
 
-<b>MESSAGE</b>
+A clear stream of liquid leaks between the wooden planks, splashing right onto Damon’s leather sandal.
 
-“Please. Five minutes.”
+<b>0:13–0:21 | THE REVERSAL</b>
 
-<b>END FRAME</b>
+Damon stops. Looks down at his wet sandal. Looks up at the belly of the elephant. He lets out a dry, unimpressed sigh and gives a casual two-finger wave.
 
-TROJAN
+Dozens of archers rise from the stone walls, arrows aimed straight at the White Elephant. The doors burst open; the enemy soldiers scramble out and surrender immediately. The Queen is freed.
+
+<b>0:21–0:30 | THE PUNCHLINE & END CARD</b>
+
+The defeated Enemy King is marched past in chains, furious:
+
+<b>ENEMY KING</b>
+“Impossible! How did you spot my decoy?!”
+
+Damon casually wipes his sandal on the dirt and pats the smooth, seamless, bone-dry flank of his own massive Wooden Trojan Horse parked beside the gate.
+
+<b>MATT DAMON (deadpan)</b>
+“Amateur craftsmanship. Yours leaked. Mine never does.”
+
+He turns toward the camera, raising an eyebrow.
+
+<b>MATT DAMON</b>
+“Always use a Trojan. Avoid the destruction caused by a leak.”
+
+<b>END CARD</b>
+Trojan helmet logo.
 
 <b>SUPER</b>
+TROJAN. No leaks. No accidents.
 
-Some things are worth planning for.`,
+<b>PRODUCTION & PITCHING NOTES</b>
+
+<b>Director’s note on tone:</b> Keep the cinematography, colour grading and orchestral score one hundred per cent serious, like a $200 million summer blockbuster, so Matt Damon’s casual, modern delivery feels completely unexpected.
+
+<b>Legal / spec disclaimer:</b> This is a speculative, unaffiliated portfolio concept. Matt Damon is not represented as signed to, associated with or endorsing Trojan. Any use of his name, likeness, performance or references to third-party film properties would require the relevant permissions and clearances before production.`,
 
   "tubi-rediscover-the-joy-of-discovering": String.raw`TUBI — SUNDAY MORNING
 30-second film · Speculative, unaffiliated portfolio concept
